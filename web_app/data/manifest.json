@@ -1,5 +1,5 @@
 {
-  "version": "20261219150325",
+  "version": "20261219151540",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -31,7 +31,21 @@
       "label": "English",
       "lang": "en",
       "tts": "en-IN",
-      "chapters": []
+      "chapters": [
+        {
+          "chapter_no": 8,
+          "title": "The Decision of the Panchayat",
+          "file": "data/english/ch08.json",
+          "updated_at": "2026-12-19 15:15",
+          "counts": {
+            "shabdarth": 9,
+            "vakya": 5,
+            "qa": 7,
+            "mcq": 0,
+            "blanks": 0
+          }
+        }
+      ]
     },
     "maths": {
       "label": "Mathematics",
