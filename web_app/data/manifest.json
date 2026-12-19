@@ -1,5 +1,5 @@
 {
-  "version": "20261219151540",
+  "version": "20261219160300",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -8,6 +8,7 @@
       "chapters": [
         {
           "chapter_no": 11,
+          "category": "book",
           "title": "हमारे ये कलामंदिर",
           "file": "data/hindi/ch11.json",
           "updated_at": "2026-12-19 11:07",
@@ -34,6 +35,7 @@
       "chapters": [
         {
           "chapter_no": 8,
+          "category": "book",
           "title": "The Decision of the Panchayat",
           "file": "data/english/ch08.json",
           "updated_at": "2026-12-19 15:15",
