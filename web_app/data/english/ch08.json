@@ -1,0 +1,100 @@
+{
+  "subject": "english",
+  "class_name": "Class 5",
+  "chapter_no": 8,
+  "title": "The Decision of the Panchayat",
+  "summary": "A hardworking farmer bought a well from his cunning neighbour to get a source of water for his fields. The next day, the neighbour tried to cheat him by refusing to let him take water, claiming he had only sold the well and not the water inside it. The worried farmer took his case to the village chief and the Panchayat. The Panchayat wisely judged that if the water still belonged to the neighbour, he must remove it or use it all up immediately, otherwise it would belong to the farmer.",
+  "shabdarth": [
+    {
+      "word": "prosper",
+      "meaning": "to be successful"
+    },
+    {
+      "word": "cunning",
+      "meaning": "clever in a dishonest or bad way"
+    },
+    {
+      "word": "summon",
+      "meaning": "instruct to be present"
+    },
+    {
+      "word": "adamant",
+      "meaning": "refusing to change one's mind"
+    },
+    {
+      "word": "panchayat",
+      "meaning": "the local governing body of a village"
+    },
+    {
+      "word": "relieve",
+      "meaning": "lessen or remove pain, difficulty or anxiety"
+    },
+    {
+      "word": "apologise",
+      "meaning": "express regret for a wrongdoing"
+    },
+    {
+      "word": "wisdom",
+      "meaning": "the quality of being wise"
+    },
+    {
+      "word": "judgement",
+      "meaning": "the ability to make sound decisions"
+    }
+  ],
+  "vakya": [
+    {
+      "word": "cunning",
+      "sentence": "The fox is known for its cunning tricks."
+    },
+    {
+      "word": "relieve",
+      "sentence": "The medicine will relieve my pain."
+    },
+    {
+      "word": "adamant",
+      "sentence": "He was adamant about his decision."
+    },
+    {
+      "word": "apologise",
+      "sentence": "We should apologise for our mistakes."
+    },
+    {
+      "word": "panchayat",
+      "sentence": "The panchayat works for the welfare of the villagers."
+    }
+  ],
+  "qa": [
+    {
+      "q": "Why did the farmer buy the well?",
+      "a": "The farmer bought the well to have a source of water for his field."
+    },
+    {
+      "q": "Why did the farmer become upset?",
+      "a": "The farmer became upset because his neighbour refused to let him take water from the well, claiming that the water still belonged to him."
+    },
+    {
+      "q": "How did the panchayat solve the problem?",
+      "a": "The panchayat solved the problem by reasoning that if the neighbour claimed the water was his, he must remove it from the farmer's well or it would belong to the farmer."
+    },
+    {
+      "q": "What was the final judgment given by the panchayat?",
+      "a": "The panchayat judged that if the neighbour had not sold the water, he must remove it from the well immediately, otherwise the water would belong to the farmer."
+    },
+    {
+      "q": "Who said these words to whom and why: \"I sold only the well to you, not the water.\"",
+      "a": "The neighbour said to the farmer because after selling the well to the farmer, the neighbour wanted to stop him from using the water for his crops and keep claiming the water still belonged to him."
+    },
+    {
+      "q": "Who said these words to whom and why: \"He is not letting me take the water.\"",
+      "a": "The farmer said to the village chief because the cunning neighbour stopped him from drawing water, claiming he had only sold the well and not the water inside."
+    },
+    {
+      "q": "Who said these words to whom and why: \"Remove the water or use it all up immediately.\"",
+      "a": "The village chief said to the cunning neighbour. The village chief ruled that if the water still belonged to the neighbour, he had no right to keep it in the farmer's well and had to take it out or use it all right away, otherwise it would belong to the well owner."
+    }
+  ],
+  "mcq": [],
+  "blanks": [],
+  "updated_at": "2026-12-19 15:15"
+}
