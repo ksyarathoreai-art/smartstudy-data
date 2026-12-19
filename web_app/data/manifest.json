@@ -1,0 +1,49 @@
+{
+  "version": "20261219144129",
+  "subjects": {
+    "hindi": {
+      "label": "हिन्दी",
+      "lang": "hi",
+      "tts": "hi-IN",
+      "chapters": [
+        {
+          "chapter_no": 11,
+          "title": "हमारे ये कलामंदिर",
+          "file": "data/hindi/ch11.json",
+          "updated_at": "2026-12-19 11:07",
+          "counts": {
+            "shabdarth": 10,
+            "vakya": 8,
+            "qa": 5,
+            "mcq": 5,
+            "blanks": 3
+          }
+        }
+      ]
+    },
+    "punjabi": {
+      "label": "ਪੰਜਾਬੀ",
+      "lang": "pa",
+      "tts": "pa-IN",
+      "chapters": []
+    },
+    "english": {
+      "label": "English",
+      "lang": "en",
+      "tts": "en-IN",
+      "chapters": []
+    },
+    "maths": {
+      "label": "Mathematics",
+      "lang": "en",
+      "tts": "en-IN",
+      "chapters": []
+    },
+    "evs": {
+      "label": "EVS",
+      "lang": "en",
+      "tts": "en-IN",
+      "chapters": []
+    }
+  }
+}
