@@ -1,0 +1,195 @@
+{
+  "subject": "english",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 9,
+  "title": "Vocation",
+  "summary": "The poem describes a young child who wishes to do the work of three people: a hawker, a gardener and a watchman. The child admires the hawker because he can walk freely along the road, the gardener because he can dig in the garden without being stopped, and the watchman because he walks through the streets at night. The child imagines the freedom and independence enjoyed by these workers.",
+  "summary_hi": "यह कविता एक छोटे बच्चे के बारे में है जो तीन लोगों—फेरीवाले, माली और चौकीदार—का काम करना चाहता है। बच्चा फेरीवाले को पसंद करता है क्योंकि वह सड़क पर स्वतंत्र रूप से घूमता है। उसे माली अच्छा लगता है क्योंकि वह बगीचे में खुदाई करता है और कोई उसे नहीं रोकता। वह चौकीदार को भी पसंद करता है क्योंकि वह रात में सड़कों पर घूमता रहता है। बच्चा इन लोगों की स्वतंत्रता की कल्पना करता है।",
+  "shabdarth": [
+    {
+      "word": "Vocation",
+      "meaning": "A strong feeling that you want to pursue a particular career.",
+      "hi": "किसी विशेष पेशे या काम को अपनाने की प्रबल इच्छा।"
+    },
+    {
+      "word": "Hawker",
+      "meaning": "A person who offers goods for sale in the street.",
+      "hi": "सड़क पर घूम-घूमकर सामान बेचने वाला व्यक्ति।"
+    },
+    {
+      "word": "Lane",
+      "meaning": "A narrow road.",
+      "hi": "एक संकरी सड़क या गली।"
+    },
+    {
+      "word": "Bangles",
+      "meaning": "Bracelets made of rigid material.",
+      "hi": "कड़े पदार्थ से बनी चूड़ियाँ।"
+    },
+    {
+      "word": "Spade",
+      "meaning": "A tool for digging, with a broad metal blade and a long handle.",
+      "hi": "खुदाई करने का औज़ार, जिसमें चौड़ी धातु की पत्ती और लंबा हत्था होता है।"
+    },
+    {
+      "word": "Digging",
+      "meaning": "Breaking up or turning over the earth.",
+      "hi": "मिट्टी को खोदना या पलटना।"
+    },
+    {
+      "word": "Lantern",
+      "meaning": "A lamp enclosed in a metal frame with transparent panels.",
+      "hi": "धातु के ढाँचे और पारदर्शी पट्टियों से ढका हुआ दीपक।"
+    },
+    {
+      "word": "Gardener",
+      "meaning": "A person who works in a garden.",
+      "hi": "बगीचे में काम करने वाला व्यक्ति या माली।"
+    },
+    {
+      "word": "Giant",
+      "meaning": "An imaginary being of superhuman size.",
+      "hi": "बहुत बड़े आकार का काल्पनिक प्राणी।"
+    },
+    {
+      "word": "Gong",
+      "meaning": "A metal disc that produces a loud sound when hit with a small hammer.",
+      "hi": "धातु की गोल थाली, जिसे छोटे हथौड़े से मारने पर तेज़ आवाज़ निकलती है।"
+    },
+    {
+      "word": "Watchman",
+      "meaning": "A man employed to guard a building.",
+      "hi": "किसी इमारत की रखवाली करने वाला चौकीदार।"
+    }
+  ],
+  "vakya": [
+    {
+      "word": "Watchman",
+      "sentence": "The watchman blows his whistle at night.",
+      "hi": "चौकीदार रात में अपनी सीटी बजाता है।"
+    },
+    {
+      "word": "Giant",
+      "sentence": "We saw a giant statue in the park.",
+      "hi": "हमने पार्क में एक विशाल मूर्ति देखी।"
+    },
+    {
+      "word": "Gardener",
+      "sentence": "The gardener waters the plants every day.",
+      "hi": "माली हर दिन पौधों को पानी देता है।"
+    },
+    {
+      "word": "Shadow",
+      "sentence": "My shadow follows me out in the sun.",
+      "hi": "धूप में मेरी परछाईं मेरे साथ चलती है।"
+    },
+    {
+      "word": "Lane",
+      "sentence": "The lane is very quiet in the morning.",
+      "hi": "सुबह के समय गली बहुत शांत रहती है।"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Who is the speaker in the poem?",
+      "a": "The speaker in the poem is a young child.",
+      "hi": "प्रश्न: कविता में बोलने वाला कौन है? उत्तर: कविता में बोलने वाला एक छोटा बच्चा है।"
+    },
+    {
+      "q": "Why does the speaker want to be a hawker?",
+      "a": "The speaker wants to be a hawker because the hawker is free to spend the day on the road, with no fixed schedule or rules to follow.",
+      "hi": "प्रश्न: बच्चा फेरीवाला क्यों बनना चाहता है? उत्तर: क्योंकि फेरीवाला बिना किसी निश्चित समय-सारणी या नियम के पूरे दिन सड़क पर घूम सकता है।"
+    },
+    {
+      "q": "What does the speaker like about the gardener?",
+      "a": "The speaker likes that the gardener can dig freely with his spade, soil his clothes with dust and work without anyone scolding him, even if he gets wet or sunburnt.",
+      "hi": "प्रश्न: बच्चे को माली की कौन-सी बात अच्छी लगती है? उत्तर: बच्चा पसंद करता है कि माली अपने फावड़े से स्वतंत्र रूप से खुदाई करता है और धूप या बारिश में काम करने पर भी कोई उसे डाँटता नहीं है।"
+    },
+    {
+      "q": "What does the speaker compare the street lamp to?",
+      "a": "The speaker compares the street lamp to a giant with one red eye in its head.",
+      "hi": "प्रश्न: बच्चा सड़क की बत्ती की तुलना किससे करता है? उत्तर: बच्चा सड़क की बत्ती की तुलना सिर में एक लाल आँख वाले दानव से करता है।"
+    },
+    {
+      "q": "On the basis of the poem, describe the daily schedule of the speaker.",
+      "a": "At ten in the morning, the speaker walks to school and sees the hawker. At four in the afternoon, the speaker returns from school and sees the gardener. In the evening, when it gets dark, the speaker is sent to bed and sees the watchman walking up and down the street.",
+      "hi": "प्रश्न: कविता के आधार पर बच्चे की दिनचर्या बताइए। उत्तर: सुबह दस बजे बच्चा स्कूल जाता है और फेरीवाले को देखता है। दोपहर चार बजे स्कूल से लौटते समय वह माली को देखता है। शाम को अँधेरा होने पर उसे सोने भेज दिया जाता है और वह चौकीदार को सड़क पर घूमते हुए देखता है।"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Who is the speaker in the poem?",
+      "options": [
+        "A gardener",
+        "A young child",
+        "A watchman",
+        "A hawker"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "What does the hawker sell?",
+      "options": [
+        "Flowers",
+        "Books",
+        "Crystal bangles",
+        "Vegetables"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "Which tool does the gardener use?",
+      "options": [
+        "A lantern",
+        "A spade",
+        "A whistle",
+        "A gong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "What does the watchman carry?",
+      "options": [
+        "A basket",
+        "A spade",
+        "A lantern",
+        "A schoolbag"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "When does the child see the gardener?",
+      "options": [
+        "At ten in the morning",
+        "At four in the afternoon",
+        "At midnight",
+        "At sunrise"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "The speaker in the poem is a young ____.",
+      "answer": "child"
+    },
+    {
+      "sentence": "The hawker cries, “Bangles, crystal ____!”",
+      "answer": "bangles"
+    },
+    {
+      "sentence": "The gardener digs the ground with his ____.",
+      "answer": "spade"
+    },
+    {
+      "sentence": "The street-lamp stands like a ____ with one red eye.",
+      "answer": "giant"
+    },
+    {
+      "sentence": "The watchman swings his ____ and walks.",
+      "answer": "lantern"
+    }
+  ],
+  "updated_at": "2026-12-21 09:53"
+}
