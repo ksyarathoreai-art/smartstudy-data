@@ -1,5 +1,5 @@
 {
-  "version": "20261219163612",
+  "version": "20261221095410",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -17,7 +17,27 @@
             "vakya": 8,
             "qa": 5,
             "mcq": 5,
-            "blanks": 3
+            "blanks": 3,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 1,
+          "category": "grammar",
+          "title": "हिंदी व्याकरण – संपूर्ण अभ्यास",
+          "file": "data/hindi/gr01.json",
+          "updated_at": "2026-12-21 09:54",
+          "counts": {
+            "shabdarth": 18,
+            "vakya": 24,
+            "qa": 18,
+            "mcq": 15,
+            "blanks": 15,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
           }
         }
       ]
@@ -26,7 +46,25 @@
       "label": "ਪੰਜਾਬੀ",
       "lang": "pa",
       "tts": "pa-IN",
-      "chapters": []
+      "chapters": [
+        {
+          "chapter_no": 11,
+          "category": "book",
+          "title": "ਪੰਛੀਆਂ ਦਾ ਗੀਤ",
+          "file": "data/punjabi/ch11.json",
+          "updated_at": "2026-12-21 09:54",
+          "counts": {
+            "shabdarth": 11,
+            "vakya": 5,
+            "qa": 4,
+            "mcq": 0,
+            "blanks": 4,
+            "poem": 16,
+            "activities": 4,
+            "essays": 0
+          }
+        }
+      ]
     },
     "english": {
       "label": "English",
@@ -44,7 +82,27 @@
             "vakya": 5,
             "qa": 7,
             "mcq": 0,
-            "blanks": 0
+            "blanks": 0,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 9,
+          "category": "book",
+          "title": "Vocation",
+          "file": "data/english/ch09.json",
+          "updated_at": "2026-12-21 09:53",
+          "counts": {
+            "shabdarth": 11,
+            "vakya": 5,
+            "qa": 5,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
           }
         }
       ]
@@ -59,7 +117,59 @@
       "label": "EVS",
       "lang": "en",
       "tts": "en-IN",
-      "chapters": []
+      "chapters": [
+        {
+          "chapter_no": 6,
+          "category": "book",
+          "title": "Some Unique Places",
+          "file": "data/evs/ch06.json",
+          "updated_at": "2026-12-21 09:53",
+          "counts": {
+            "shabdarth": 10,
+            "vakya": 6,
+            "qa": 18,
+            "mcq": 10,
+            "blanks": 10,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 7,
+          "category": "book",
+          "title": "Energy – How Things Work",
+          "file": "data/evs/ch07.json",
+          "updated_at": "2026-12-21 09:53",
+          "counts": {
+            "shabdarth": 10,
+            "vakya": 6,
+            "qa": 18,
+            "mcq": 8,
+            "blanks": 10,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 8,
+          "category": "book",
+          "title": "Clothes – How Things are Made",
+          "file": "data/evs/ch08.json",
+          "updated_at": "2026-12-21 09:53",
+          "counts": {
+            "shabdarth": 13,
+            "vakya": 6,
+            "qa": 19,
+            "mcq": 10,
+            "blanks": 12,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        }
+      ]
     }
   }
 }
