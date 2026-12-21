@@ -1,0 +1,358 @@
+{
+  "subject": "evs",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 8,
+  "title": "Clothes – How Things are Made",
+  "summary": "This chapter explains how natural materials are woven into mats, baskets and cloth. Weaving is done by crossing threads over and under each other. Handloom weaving is an old Indian tradition, while textile mills use modern machines to spin thread and weave cloth in large quantities. Threads are made by spinning fibres. Fibres may be natural, such as cotton, linen, wool and silk, or synthetic, such as nylon, rayon, polyester and terylene. The chapter also describes stitching, running stitch, traditional Indian embroidery and reusing old clothes.",
+  "summary_hi": "इस अध्याय में बताया गया है कि प्राकृतिक सामग्री से चटाइयाँ, टोकरियाँ और कपड़ा कैसे बुना जाता है। बुनाई में धागों को एक-दूसरे के ऊपर और नीचे से गुजारा जाता है। भारत में हथकरघे से कपड़ा बुनने की पुरानी परंपरा है। कपास के रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है। रेशे प्राकृतिक और कृत्रिम दोनों प्रकार के होते हैं। अध्याय में सिलाई, रनिंग स्टिच, भारत की पारंपरिक कढ़ाई और पुराने कपड़ों के पुनः उपयोग के बारे में भी बताया गया है।",
+  "shabdarth": [
+    {
+      "word": "Weaving",
+      "meaning": "The process of crossing threads over and under each other to make cloth.",
+      "hi": "बुनाई"
+    },
+    {
+      "word": "Fibre",
+      "meaning": "A thin hair-like strand from which thread can be made.",
+      "hi": "रेशा"
+    },
+    {
+      "word": "Spinning",
+      "meaning": "The process of twisting fibres together to make thread or yarn.",
+      "hi": "कताई"
+    },
+    {
+      "word": "Yarn",
+      "meaning": "Thread made by twisting fibres together.",
+      "hi": "धागा"
+    },
+    {
+      "word": "Loom",
+      "meaning": "An instrument used for weaving cloth.",
+      "hi": "करघा"
+    },
+    {
+      "word": "Handloom",
+      "meaning": "A loom on which cloth is woven by hand.",
+      "hi": "हथकरघा"
+    },
+    {
+      "word": "Khadi",
+      "meaning": "Cloth made by spinning thread from cotton and weaving it into fabric.",
+      "hi": "खादी"
+    },
+    {
+      "word": "Natural fibres",
+      "meaning": "Fibres obtained from natural sources such as plants and animals.",
+      "hi": "प्राकृतिक रेशे"
+    },
+    {
+      "word": "Synthetic fibres",
+      "meaning": "Fibres made by humans using artificial materials.",
+      "hi": "कृत्रिम रेशे"
+    },
+    {
+      "word": "Cocoon",
+      "meaning": "The covering spun by a silkworm caterpillar around itself.",
+      "hi": "कोया"
+    },
+    {
+      "word": "Running stitch",
+      "meaning": "A simple stitch made by taking the needle up and down in a straight line.",
+      "hi": "साधारण टाँका"
+    },
+    {
+      "word": "Embroidery",
+      "meaning": "Decorating cloth with stitches.",
+      "hi": "कढ़ाई"
+    },
+    {
+      "word": "Recycle",
+      "meaning": "To use an old material again by making it useful in a new way.",
+      "hi": "पुनर्चक्रण"
+    }
+  ],
+  "vakya": [
+    {
+      "word": "Weaving",
+      "sentence": "Weaving combines threads to make cloth.",
+      "hi": "बुनाई में धागों को मिलाकर कपड़ा बनाया जाता है।"
+    },
+    {
+      "word": "Loom",
+      "sentence": "Traditional weaving is done by hand on a loom.",
+      "hi": "पारंपरिक बुनाई करघे पर हाथ से की जाती है।"
+    },
+    {
+      "word": "Spinning",
+      "sentence": "Spinning is the process of twisting fibres together to make thread.",
+      "hi": "रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है।"
+    },
+    {
+      "word": "Khadi",
+      "sentence": "Khadi became a symbol of the freedom struggle.",
+      "hi": "खादी स्वतंत्रता आंदोलन का प्रतीक बनी।"
+    },
+    {
+      "word": "Running stitch",
+      "sentence": "A running stitch is used to join pieces of cloth.",
+      "hi": "कपड़े के टुकड़ों को जोड़ने के लिए रनिंग स्टिच का उपयोग किया जाता है।"
+    },
+    {
+      "word": "Recycle",
+      "sentence": "We can reuse old clothes instead of throwing them away.",
+      "hi": "पुराने कपड़ों को फेंकने के बजाय दोबारा उपयोग में लाया जा सकता है।"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Which bird builds beautiful hanging nests from grass?",
+      "a": "The male baya weaver builds beautiful hanging nests from grass.",
+      "hi": "नर बया बुनकर पक्षी घास से सुंदर लटकते घोंसले बनाता है।"
+    },
+    {
+      "q": "How does the baya weaver make its nest strong?",
+      "a": "It weaves strands of grass over and under each other.",
+      "hi": "वह घास के तिनकों को एक-दूसरे के ऊपर और नीचे से बुनता है।"
+    },
+    {
+      "q": "What is weaving?",
+      "a": "Weaving is the process of crossing strips or threads over and under each other to make a fabric.",
+      "hi": "धागों या पट्टियों को एक-दूसरे के ऊपर और नीचे से गुजारकर कपड़ा या वस्तु बनाने की प्रक्रिया बुनाई कहलाती है।"
+    },
+    {
+      "q": "Name some natural materials used for weaving.",
+      "a": "Coconut fibre, palm reeds, bamboo, grass, jute, cotton and silk are used for weaving.",
+      "hi": "नारियल का रेशा, ताड़ की पट्टियाँ, बाँस, घास, जूट, कपास और रेशम बुनाई में उपयोग होते हैं।"
+    },
+    {
+      "q": "What is a loom?",
+      "a": "A loom is an instrument used for weaving cloth.",
+      "hi": "करघा कपड़ा बुनने का एक उपकरण है।"
+    },
+    {
+      "q": "What is handloom fabric?",
+      "a": "Cloth woven by hand on a loom is called handloom fabric.",
+      "hi": "करघे पर हाथ से बुने गए कपड़े को हथकरघा कपड़ा कहते हैं।"
+    },
+    {
+      "q": "What is spinning?",
+      "a": "The process of twisting fibres together to make thread or yarn is called spinning.",
+      "hi": "रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है।"
+    },
+    {
+      "q": "What is a charkha used for?",
+      "a": "A charkha or spinning wheel is used to spin thread from cotton.",
+      "hi": "चरखे का उपयोग कपास से धागा कातने के लिए किया जाता है।"
+    },
+    {
+      "q": "What is khadi?",
+      "a": "Khadi is cloth made by spinning thread from cotton and weaving it into fabric.",
+      "hi": "कपास से धागा कातकर और उसे बुनकर बनाया गया कपड़ा खादी कहलाता है।"
+    },
+    {
+      "q": "Name four natural fibres shown in the chapter.",
+      "a": "Cotton, linen, wool and silk are natural fibres.",
+      "hi": "कपास, लिनन, ऊन और रेशम प्राकृतिक रेशे हैं।"
+    },
+    {
+      "q": "How is silk thread obtained?",
+      "a": "Silk comes from the cocoon of the silk moth. The cocoons are put in hot water and the silk thread is gently pulled out.",
+      "hi": "रेशम के कीट के कोये से रेशम मिलता है। कोयों को गर्म पानी में डालकर रेशम का धागा धीरे-धीरे निकाला जाता है।"
+    },
+    {
+      "q": "What are synthetic fibres?",
+      "a": "Synthetic fibres are made by humans using artificial materials.",
+      "hi": "कृत्रिम पदार्थों से मनुष्यों द्वारा बनाए गए रेशे कृत्रिम रेशे कहलाते हैं।"
+    },
+    {
+      "q": "Name four synthetic fibres shown in the chapter.",
+      "a": "Nylon, rayon, polyester and terylene.",
+      "hi": "नायलॉन, रेयॉन, पॉलिएस्टर और टेरीलीन।"
+    },
+    {
+      "q": "Which bird stitches its own nest?",
+      "a": "The tailorbird stitches its own nest using plant fibres or spider silk.",
+      "hi": "दर्जी पक्षी पौधों के रेशों या मकड़ी के रेशम से अपना घोंसला सिलता है।"
+    },
+    {
+      "q": "What is a running stitch?",
+      "a": "A running stitch is a simple stitch made by taking the needle up and down in a straight line.",
+      "hi": "सुई को सीधी रेखा में ऊपर-नीचे ले जाकर लगाया गया साधारण टाँका रनिंग स्टिच कहलाता है।"
+    },
+    {
+      "q": "Name any four traditional embroideries of India and their places of origin.",
+      "a": "Chikankari – Lucknow; Banjara – Rajasthan; Phulkari – Punjab; Toda – Tamil Nadu.",
+      "hi": "चिकनकारी—लखनऊ, बंजारा—राजस्थान, फुलकारी—पंजाब और टोडा—तमिलनाडु।"
+    },
+    {
+      "q": "Why should we reuse old clothes?",
+      "a": "Old clothes can be given to someone who can use them or made into useful things such as quilts.",
+      "hi": "पुराने कपड़े किसी जरूरतमंद को दिए जा सकते हैं या उनसे रजाई जैसी उपयोगी चीजें बनाई जा सकती हैं।"
+    },
+    {
+      "q": "What is the difference between natural and synthetic fibres?",
+      "a": "Natural fibres come from natural sources such as plants and animals, while synthetic fibres are made by humans using artificial materials.",
+      "hi": "प्राकृतिक रेशे पौधों और जानवरों से मिलते हैं, जबकि कृत्रिम रेशे मनुष्य कृत्रिम पदार्थों से बनाते हैं।"
+    },
+    {
+      "q": "True or False: Both natural and synthetic fibres are used in clothing.",
+      "a": "True.",
+      "hi": "सही। कपड़े बनाने में प्राकृतिक और कृत्रिम दोनों प्रकार के रेशों का उपयोग होता है।"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Which bird weaves beautiful hanging nests?",
+      "options": [
+        "Parrot",
+        "Tailorbird",
+        "Baya weaver",
+        "Crow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "The thin hair-like strand from cotton is called a:",
+      "options": [
+        "Thread",
+        "Wool",
+        "Fibre",
+        "Cloth"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "Which fibre comes from the cocoon of the silk moth?",
+      "options": [
+        "Wool",
+        "Cotton",
+        "Jute",
+        "Silk"
+      ],
+      "answer_index": 3
+    },
+    {
+      "q": "Synthetic fibres are made using:",
+      "options": [
+        "Artificial materials",
+        "Leaves",
+        "Animal hair",
+        "Grass"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "Which of these is a natural fibre?",
+      "options": [
+        "Nylon",
+        "Rayon",
+        "Polyester",
+        "Wool"
+      ],
+      "answer_index": 3
+    },
+    {
+      "q": "The process of twisting fibres together to make thread is called:",
+      "options": [
+        "Weaving",
+        "Spinning",
+        "Stitching",
+        "Embroidery"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Which instrument is used for traditional hand weaving?",
+      "options": [
+        "Needle",
+        "Charkha",
+        "Loom",
+        "Scissors"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "Which stitch is used to join pieces of cloth in the activity?",
+      "options": [
+        "Running stitch",
+        "Cross stitch",
+        "Chain stitch",
+        "Buttonhole stitch"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "Phulkari embroidery originated from:",
+      "options": [
+        "Rajasthan",
+        "Punjab",
+        "Tamil Nadu",
+        "Meghalaya"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Chikankari originated from:",
+      "options": [
+        "Lucknow",
+        "Kashmir",
+        "Odisha",
+        "Punjab"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "Cloth woven by hand on a loom is called ______ fabric.",
+      "answer": "handloom"
+    },
+    {
+      "sentence": "Natural fibres come from ______ and animals.",
+      "answer": "plants"
+    },
+    {
+      "sentence": "The simple stitch used to join cloth is called ______ stitch.",
+      "answer": "running"
+    },
+    {
+      "sentence": "Textile mills use modern machines to spin thread and ______ cloth in large quantities.",
+      "answer": "weave"
+    },
+    {
+      "sentence": "Embroidery is done using thread and a ______.",
+      "answer": "needle"
+    },
+    {
+      "sentence": "The process of twisting fibres together to make thread is called ______.",
+      "answer": "spinning"
+    },
+    {
+      "sentence": "The process of crossing threads over and under each other is called ______.",
+      "answer": "weaving"
+    },
+    {
+      "sentence": "A ______ or spinning wheel helps to spin thread from cotton.",
+      "answer": "charkha"
+    },
+    {
+      "sentence": "Silk comes from the ______ of the silk moth.",
+      "answer": "cocoon"
+    },
+    {
+      "sentence": "The tailorbird uses plant fibres or ______ silk to stitch its nest.",
+      "answer": "spider"
+    },
+    {
+      "sentence": "Khadi became a symbol of the ______ struggle.",
+      "answer": "freedom"
+    },
+    {
+      "sentence": "Both natural and ______ fibres are used in clothing.",
+      "answer": "synthetic"
+    }
+  ],
+  "updated_at": "2026-12-21 09:53"
+}
