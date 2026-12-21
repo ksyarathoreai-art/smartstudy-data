@@ -1,0 +1,330 @@
+{
+  "subject": "evs",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 6,
+  "title": "Some Unique Places",
+  "summary": "This chapter introduces unique natural places, plants, animals, rivers and landforms of India. It describes the Northeast, the Western Ghats, the Sundarbans, the Andaman and Nicobar Islands, natural root bridges, Silent Valley National Park and the importance of protecting nature.",
+  "summary_hi": "इस अध्याय में भारत के कुछ अनोखे प्राकृतिक स्थानों, पेड़-पौधों, जीव-जंतुओं, नदियों और द्वीपों के बारे में बताया गया है। इसमें पूर्वोत्तर भारत, पश्चिमी घाट, सुंदरवन, अंडमान और निकोबार द्वीपसमूह, प्राकृतिक जड़-पुलों तथा साइलेंट वैली राष्ट्रीय उद्यान का परिचय दिया गया है। अध्याय प्रकृति और वन्यजीवों की रक्षा का महत्व भी समझाता है।",
+  "shabdarth": [
+    {
+      "word": "Island",
+      "meaning": "A piece of land surrounded by water on all sides.",
+      "hi": "चारों ओर से पानी से घिरा हुआ भू-भाग।"
+    },
+    {
+      "word": "Archipelago",
+      "meaning": "A group or chain of islands.",
+      "hi": "द्वीपों का समूह या श्रृंखला।"
+    },
+    {
+      "word": "Mangrove",
+      "meaning": "A tree or shrub that grows in coastal, salty or brackish water.",
+      "hi": "समुद्र तट के खारे या मिले-जुले पानी में उगने वाला पेड़।"
+    },
+    {
+      "word": "Coral",
+      "meaning": "A hard material formed by tiny sea animals; it can build reefs in the sea.",
+      "hi": "समुद्र में रहने वाले छोटे जीवों से बनने वाला कठोर पदार्थ, जिससे प्रवाल-भित्तियाँ बनती हैं।"
+    },
+    {
+      "word": "Root bridge",
+      "meaning": "A bridge formed by guiding the roots of living trees across a stream or gap.",
+      "hi": "जीवित पेड़ों की जड़ों को दिशा देकर बनाया गया पुल।"
+    },
+    {
+      "word": "Medicinal",
+      "meaning": "Useful for treating or preventing illness.",
+      "hi": "बीमारी के उपचार या बचाव में उपयोगी।"
+    },
+    {
+      "word": "Wildlife",
+      "meaning": "Animals and plants living naturally in the wild.",
+      "hi": "प्राकृतिक वातावरण में रहने वाले जंगली जीव-जंतु और पेड़-पौधे।"
+    },
+    {
+      "word": "National park",
+      "meaning": "A protected area created to conserve nature and wildlife.",
+      "hi": "प्रकृति और वन्यजीवों की रक्षा के लिए सुरक्षित रखा गया क्षेत्र।"
+    },
+    {
+      "word": "Rainforest",
+      "meaning": "A forest that receives a large amount of rain.",
+      "hi": "ऐसा वन जहाँ बहुत अधिक वर्षा होती है।"
+    },
+    {
+      "word": "Endangered",
+      "meaning": "At risk of disappearing forever.",
+      "hi": "जिसके हमेशा के लिए समाप्त हो जाने का खतरा हो।"
+    }
+  ],
+  "vakya": [
+    {
+      "word": "Island",
+      "sentence": "An island is surrounded by water on all sides.",
+      "hi": "एक द्वीप चारों ओर से पानी से घिरा होता है।"
+    },
+    {
+      "word": "Archipelago",
+      "sentence": "The Andaman and Nicobar Islands form an archipelago.",
+      "hi": "अंडमान और निकोबार द्वीपसमूह द्वीपों की एक श्रृंखला है।"
+    },
+    {
+      "word": "Mangrove",
+      "sentence": "Mangrove trees grow in the Sundarbans.",
+      "hi": "सुंदरवन में मैंग्रोव के पेड़ उगते हैं।"
+    },
+    {
+      "word": "Root bridge",
+      "sentence": "Living root bridges are found in Northeast India.",
+      "hi": "पूर्वोत्तर भारत में जीवित जड़ों से बने पुल पाए जाते हैं।"
+    },
+    {
+      "word": "Medicinal",
+      "sentence": "Some plants of the Western Ghats have medicinal properties.",
+      "hi": "पश्चिमी घाट के कुछ पौधों में औषधीय गुण होते हैं।"
+    },
+    {
+      "word": "Wildlife",
+      "sentence": "We should protect wildlife and its natural habitat.",
+      "hi": "हमें वन्यजीवों और उनके प्राकृतिक आवास की रक्षा करनी चाहिए।"
+    }
+  ],
+  "qa": [
+    {
+      "q": "What is an island?",
+      "a": "An island is a piece of land that is completely surrounded by water on all sides.",
+      "hi": "द्वीप क्या है? द्वीप ऐसा भू-भाग है जो चारों ओर से पानी से घिरा होता है।"
+    },
+    {
+      "q": "What is an archipelago?",
+      "a": "An archipelago is a group or chain of islands.",
+      "hi": "द्वीपसमूह क्या है? द्वीपों के समूह या श्रृंखला को द्वीपसमूह कहते हैं।"
+    },
+    {
+      "q": "What is the capital of the Andaman and Nicobar Islands?",
+      "a": "Sri Vijaya Puram, formerly known as Port Blair.",
+      "hi": "अंडमान और निकोबार द्वीपसमूह की राजधानी श्री विजयपुरम है, जिसे पहले पोर्ट ब्लेयर कहा जाता था।"
+    },
+    {
+      "q": "Which trees are commonly found in the Sundarbans?",
+      "a": "Mangrove trees.",
+      "hi": "सुंदरवन में मुख्य रूप से मैंग्रोव के पेड़ पाए जाते हैं।"
+    },
+    {
+      "q": "Why are the Sundarbans famous?",
+      "a": "The Sundarbans are famous for their vast mangrove forest and rich wildlife.",
+      "hi": "सुंदरवन विशाल मैंग्रोव वन और समृद्ध वन्यजीवों के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "What are living root bridges?",
+      "a": "They are natural bridges made by guiding the roots of living trees across streams or gaps.",
+      "hi": "जीवित जड़-पुल पेड़ों की जीवित जड़ों को नदियों या खाली स्थानों के पार दिशा देकर बनाए जाते हैं।"
+    },
+    {
+      "q": "Where are natural root bridges found in India?",
+      "a": "They are found in Northeast India, especially in Meghalaya.",
+      "hi": "भारत में प्राकृतिक जड़-पुल पूर्वोत्तर भारत में, विशेषकर मेघालय में पाए जाते हैं।"
+    },
+    {
+      "q": "What is Bhut Jolokia?",
+      "a": "Bhut Jolokia is a very hot chilli grown in Northeast India.",
+      "hi": "भूत जोलोकिया पूर्वोत्तर भारत में उगाई जाने वाली बहुत तीखी मिर्च है।"
+    },
+    {
+      "q": "Which mountain range is known for plants with medicinal properties?",
+      "a": "The Western Ghats.",
+      "hi": "औषधीय गुणों वाले पौधों के लिए पश्चिमी घाट प्रसिद्ध हैं।"
+    },
+    {
+      "q": "Which unique monkey is found in the Western Ghats?",
+      "a": "The lion-tailed macaque.",
+      "hi": "पश्चिमी घाट में पाई जाने वाली अनोखी बंदर प्रजाति सिंह-पूँछ मकाक है।"
+    },
+    {
+      "q": "What is Silent Valley National Park known for?",
+      "a": "It is known for its quiet, dense rainforest and rich wildlife.",
+      "hi": "साइलेंट वैली राष्ट्रीय उद्यान अपने शांत, घने वर्षावन और समृद्ध वन्यजीवों के लिए प्रसिद्ध है।"
+    },
+    {
+      "q": "What is Indira Point?",
+      "a": "Indira Point is the southernmost point of India, including its islands.",
+      "hi": "इंदिरा पॉइंट द्वीपों सहित भारत का सबसे दक्षिणी बिंदु है।"
+    },
+    {
+      "q": "Which is the southernmost point of mainland India?",
+      "a": "Kanyakumari.",
+      "hi": "भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु कन्याकुमारी है।"
+    },
+    {
+      "q": "Are people allowed to visit North Sentinel Island?",
+      "a": "No. Entry by visitors is prohibited to protect the Sentinelese people and their way of life.",
+      "hi": "नहीं। सेंटिनली लोगों और उनकी जीवन-शैली की रक्षा के लिए बाहरी लोगों का वहाँ जाना प्रतिबंधित है।"
+    },
+    {
+      "q": "Why should we protect forests and wildlife?",
+      "a": "Forests and wildlife maintain the balance of nature and support many forms of life.",
+      "hi": "वन और वन्यजीव प्रकृति का संतुलन बनाए रखते हैं और अनेक जीवों के जीवन का आधार हैं।"
+    },
+    {
+      "q": "True or False: Mangroves grow only in fresh water.",
+      "a": "False.",
+      "hi": "सही या गलत: मैंग्रोव केवल मीठे पानी में उगते हैं। उत्तर: गलत।"
+    },
+    {
+      "q": "True or False: Indira Point is the southernmost point of India.",
+      "a": "True.",
+      "hi": "सही या गलत: इंदिरा पॉइंट भारत का सबसे दक्षिणी बिंदु है। उत्तर: सही।"
+    },
+    {
+      "q": "True or False: The Sundarbans are famous for mangrove forests.",
+      "a": "True.",
+      "hi": "सही या गलत: सुंदरवन मैंग्रोव वनों के लिए प्रसिद्ध है। उत्तर: सही।"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Which trees grow in the Sundarbans?",
+      "options": [
+        "Neem trees",
+        "Mangrove trees",
+        "Pine trees",
+        "Apple trees"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "The Andaman and Nicobar Islands are an example of a/an:",
+      "options": [
+        "Desert",
+        "Archipelago",
+        "Mountain range",
+        "Plateau"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Where are living root bridges found?",
+      "options": [
+        "Northeast India",
+        "Rajasthan",
+        "Punjab",
+        "Gujarat"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "Bhut Jolokia is a:",
+      "options": [
+        "Sweet fruit",
+        "Very hot chilli",
+        "Medicinal tree",
+        "River fish"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Which animal is associated with the Western Ghats?",
+      "options": [
+        "Lion-tailed macaque",
+        "Polar bear",
+        "Camel",
+        "Yak"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "Silent Valley National Park is in:",
+      "options": [
+        "Kerala",
+        "Haryana",
+        "Rajasthan",
+        "Bihar"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "What is the southernmost point of India, including its islands?",
+      "options": [
+        "Kanyakumari",
+        "Indira Point",
+        "New Delhi",
+        "Mumbai"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Which is the southernmost point of mainland India?",
+      "options": [
+        "Indira Point",
+        "Kanyakumari",
+        "Port Blair",
+        "Kochi"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "The Sundarbans are famous for the world's largest:",
+      "options": [
+        "Desert",
+        "Mangrove forest",
+        "Grassland",
+        "Coral island"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "An island is land surrounded by:",
+      "options": [
+        "Mountains",
+        "Water",
+        "Desert",
+        "Trees"
+      ],
+      "answer_index": 1
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "A piece of land surrounded by water on all sides is called an ____.",
+      "answer": "island"
+    },
+    {
+      "sentence": "A group or chain of islands is called an ____.",
+      "answer": "archipelago"
+    },
+    {
+      "sentence": "The Andaman and Nicobar Islands are located in the ____ Sea.",
+      "answer": "Andaman"
+    },
+    {
+      "sentence": "The capital of the Andaman and Nicobar Islands is ____.",
+      "answer": "Sri Vijaya Puram"
+    },
+    {
+      "sentence": "The Sundarbans are famous for their ____ forests.",
+      "answer": "mangrove"
+    },
+    {
+      "sentence": "Natural root bridges are found in ____ India.",
+      "answer": "Northeast"
+    },
+    {
+      "sentence": "Bhut Jolokia is a very hot ____ grown in Northeast India.",
+      "answer": "chilli"
+    },
+    {
+      "sentence": "The ____ Ghats are known for plants with medicinal properties.",
+      "answer": "Western"
+    },
+    {
+      "sentence": "Silent Valley National Park is in the state of ____.",
+      "answer": "Kerala"
+    },
+    {
+      "sentence": "Indira Point is the ____ point of India, including its islands.",
+      "answer": "southernmost"
+    }
+  ],
+  "updated_at": "2026-12-21 09:53"
+}
