@@ -137,36 +137,6 @@
       "q_hi": "विभिन्न क्षेत्रों के लोग प्रकृति के साथ तालमेल बनाकर कैसे रहते हैं?",
       "a": "People in different regions live in harmony with nature in many ways:\n1. In the Andaman Islands, people protect the forests and special animals.\n2. In the Sundarbans, people depend on mangrove forests for their daily needs without harming them.\n3. In Northeast India, people use natural materials like bamboo and care for living root bridges and birds like the Hargila.\n4. In the Western Ghats, tribal communities use forest plants responsibly for food, traditional medicine, and livelihood.",
       "a_hi": "विभिन्न क्षेत्रों के लोग कई तरीकों से प्रकृति के साथ तालमेल बनाकर रहते हैं:\n1. अंडमान द्वीपों में लोग जंगलों और अनोखे जानवरों की रक्षा करते हैं।\n2. सुंदरवन में लोग अपनी आवश्यकताओं के लिए मैंग्रोव वनों को नुकसान पहुँचाए बिना उन पर निर्भर रहते हैं।\n3. पूर्वोत्तर भारत में लोग बाँस जैसी प्राकृतिक वस्तुओं का उपयोग करते हैं तथा जीवित जड़-पुलों और हरगिला पक्षी की देखभाल करते हैं।\n4. पश्चिमी घाट में आदिवासी समुदाय भोजन, पारंपरिक दवाइयों और आजीविका के लिए वन के पौधों का जिम्मेदारी से उपयोग करते हैं।"
-    },
-    {
-      "q": "[Book] What is Kanyakumari known for?",
-      "q_hi": "[किताब] कन्याकुमारी किस लिए जाना जाता है?",
-      "a": "Kanyakumari is the southernmost point of the Indian mainland, where three seas meet.",
-      "a_hi": "कन्याकुमारी भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु है, जहाँ तीन समुद्र मिलते हैं।"
-    },
-    {
-      "q": "[Book] What safety measure must everyone follow before boarding a ferry, and why?",
-      "q_hi": "[किताब] फेरी (नाव) पर चढ़ने से पहले सभी को किस सुरक्षा नियम का पालन करना चाहिए और क्यों?",
-      "a": "Everyone must wear a life jacket even if they know how to swim, because life jackets keep you afloat if you fall into the water.",
-      "a_hi": "चाहे किसी को तैरना आता हो या नहीं, सभी को लाइफ जैकेट पहननी चाहिए, क्योंकि पानी में गिरने पर लाइफ जैकेट व्यक्ति को तैरते रहने में मदद करती है।"
-    },
-    {
-      "q": "[Book] How do coral reefs help fish and other sea creatures?",
-      "q_hi": "[किताब] प्रवाल भित्तियाँ (कोरल रीफ़) मछलियों और अन्य समुद्री जीवों की मदद कैसे करती हैं?",
-      "a": "Tiny corals are colourful living beings in the sea that form coral reefs and give shelter to fish and many other sea creatures.",
-      "a_hi": "छोटे कोरल समुद्र में रहने वाले रंगीन जीव हैं जो प्रवाल भित्तियाँ बनाते हैं और मछलियों तथा अनेक समुद्री जीवों को आश्रय देते हैं।"
-    },
-    {
-      "q": "[Book] How did the people of North Sentinel Island survive the 2004 tsunami?",
-      "q_hi": "[किताब] नॉर्थ सेंटिनल द्वीप के लोग 2004 की सुनामी से कैसे बच गए?",
-      "a": "They survived by noticing signs in nature such as changes in the wind, sea, and animal behaviour, showing their deep connection with nature.",
-      "a_hi": "वे हवा, समुद्र और जानवरों के व्यवहार में बदलाव जैसे प्रकृति के संकेतों को पहचानकर बच गए, जो प्रकृति से उनके गहरे जुड़ाव को दर्शाता है।"
-    },
-    {
-      "q": "[Book] What are protected areas? How many protected areas are in the Western Ghats?",
-      "q_hi": "[किताब] संरक्षित क्षेत्र (प्रोटेक्टेड एरिया) क्या होते हैं? पश्चिमी घाट में कितने संरक्षित क्षेत्र हैं?",
-      "a": "Protected areas are forests, rivers, or hills kept safe by the government where cutting trees or harming animals is not allowed. The Western Ghats have over 50 protected areas such as wildlife sanctuaries, national parks, and tiger reserves.",
-      "a_hi": "संरक्षित क्षेत्र वे वन, नदियाँ या पहाड़ हैं जिन्हें सरकार सुरक्षित रखती है और जहाँ पेड़ काटना या जानवरों को नुकसान पहुँचाना मना होता है। पश्चिमी घाट में 50 से अधिक संरक्षित क्षेत्र हैं, जैसे वन्यजीव अभयारण्य, राष्ट्रीय उद्यान और टाइगर रिज़र्व।"
     }
   ],
   "essays": [],
@@ -408,5 +378,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22 12:27"
+  "updated_at": "2026-12-22 13:33"
 }
