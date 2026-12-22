@@ -1,5 +1,5 @@
 {
-  "version": "20261221141148",
+  "version": "20261222095738",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -76,7 +76,7 @@
           "category": "book",
           "title": "The Decision of the Panchayat",
           "file": "data/english/ch08.json",
-          "updated_at": "2026-12-19 15:15",
+          "updated_at": "2026-12-22 09:47",
           "counts": {
             "shabdarth": 9,
             "vakya": 5,
@@ -93,7 +93,7 @@
           "category": "book",
           "title": "Vocation",
           "file": "data/english/ch09.json",
-          "updated_at": "2026-12-21 09:53",
+          "updated_at": "2026-12-22 09:48",
           "counts": {
             "shabdarth": 11,
             "vakya": 5,
@@ -123,7 +123,7 @@
           "category": "book",
           "title": "Some Unique Places",
           "file": "data/evs/ch06.json",
-          "updated_at": "2026-12-21 09:53",
+          "updated_at": "2026-12-22 09:50",
           "counts": {
             "shabdarth": 10,
             "vakya": 6,
@@ -140,7 +140,7 @@
           "category": "book",
           "title": "Energy – How Things Work",
           "file": "data/evs/ch07.json",
-          "updated_at": "2026-12-21 09:53",
+          "updated_at": "2026-12-22 09:51",
           "counts": {
             "shabdarth": 10,
             "vakya": 6,
@@ -157,7 +157,7 @@
           "category": "book",
           "title": "Clothes – How Things are Made",
           "file": "data/evs/ch08.json",
-          "updated_at": "2026-12-21 09:53",
+          "updated_at": "2026-12-22 09:53",
           "counts": {
             "shabdarth": 13,
             "vakya": 6,
