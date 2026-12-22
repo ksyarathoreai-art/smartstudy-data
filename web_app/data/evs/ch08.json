@@ -95,68 +95,7 @@
     }
   ],
   "vakya": [],
-  "qa": [
-    {
-      "q": "[Book] What is weaving? Name some natural materials used for weaving.",
-      "q_hi": "[किताब] बुनाई क्या है? बुनाई में उपयोग होने वाली कुछ प्राकृतिक सामग्रियों के नाम बताइए।",
-      "a": "Weaving is the process of crossing vertical and horizontal threads or strips over and under each other to form fabric. Natural materials like coconut fibre, palm reeds, bamboo, grass, jute, cotton, and silk are used for weaving.",
-      "a_hi": "बुनाई वह प्रक्रिया है जिसमें खड़ी और आड़ी पट्टियों या धागों को एक-दूसरे के ऊपर-नीचे से गुजारकर कपड़ा या वस्तु बनाई जाती है। इसके लिए नारियल रेशा, ताड़ की पत्तियाँ, बाँस, घास, जूट, कपास और रेशम का उपयोग होता है।"
-    },
-    {
-      "q": "[Book] How does the male baya weaver build its nest?",
-      "q_hi": "[किताब] नर बया बुनकर पक्षी अपना घोंसला कैसे बनाता है?",
-      "a": "The male baya weaver weaves grass strands over and under to make a strong, pouch-shaped nest that hangs from tree branches.",
-      "a_hi": "नर बया बुनकर पक्षी घास के तिनकों को ऊपर-नीचे बुनकर थैली जैसा मज़बूत घोंसला बनाता है जो पेड़ की डाल से लटकता है।"
-    },
-    {
-      "q": "[Book] What is spinning? What is a charkha used for?",
-      "q_hi": "[किताब] कताई क्या है? चरखे का उपयोग किस लिए होता है?",
-      "a": "The process of twisting cotton fibres together to make thread or yarn is called spinning. A charkha (spinning wheel) is used to spin thread from cotton.",
-      "a_hi": "कपास के रेशों को मरोड़कर धागा या सूत बनाने की प्रक्रिया को कताई कहते हैं। चरखे का उपयोग कपास से धागा कातने के लिए किया जाता है।"
-    },
-    {
-      "q": "[Book] What is khadi and why did Gandhi ji promote it?",
-      "q_hi": "[किताब] खादी क्या है और गांधी जी ने इसे क्यों बढ़ावा दिया?",
-      "a": "Khadi is cloth made by spinning thread from cotton and weaving it into fabric. Gandhi ji promoted khadi to help Indians become self-sufficient (atmanirbhar), and it became a symbol of the freedom struggle.",
-      "a_hi": "खादी कपास से धागा कातकर और बुनकर बनाया गया कपड़ा है। गांधी जी ने भारतीयों को आत्मनिर्भर बनाने के लिए खादी को बढ़ावा दिया और यह स्वतंत्रता आंदोलन का प्रतीक बनी।"
-    },
-    {
-      "q": "[Book] What is the difference between natural fibres and synthetic fibres? Give examples.",
-      "q_hi": "[किताब] प्राकृतिक रेशों और कृत्रिम रेशों में क्या अंतर है? उदाहरण दीजिए।",
-      "a": "Natural fibres come from natural sources like plants and animals (examples: cotton, bamboo, linen, wool, silk, jute). Synthetic fibres are made by humans using artificial chemical materials (examples: nylon, rayon, polyester, terylene).",
-      "a_hi": "प्राकृतिक रेशे पौधों और जानवरों से मिलते हैं (उदाहरण: कपास, बाँस, लिनन, ऊन, रेशम, जूट)। कृत्रिम रेशे मनुष्यों द्वारा कृत्रिम रासायनिक पदार्थों से बनाए जाते हैं (उदाहरण: नायलॉन, रेयॉन, पॉलिएस्टर, टेरीलीन)।"
-    },
-    {
-      "q": "[Book] How is silk thread obtained from a silk moth?",
-      "q_hi": "[किताब] रेशम के कीट से रेशम का धागा कैसे प्राप्त किया जाता है?",
-      "a": "Silk comes from the cocoon of the silk moth. The cocoons are put in hot water and the silk thread is gently pulled out to make silk fabric.",
-      "a_hi": "रेशम के कीट के कोये से रेशम मिलता है। कोयों को गर्म पानी में डालकर धीरे-धीरे रेशम का धागा निकाला जाता है और उससे रेशमी कपड़ा बनाया जाता है।"
-    },
-    {
-      "q": "[Book] Write the 6 steps of the life cycle of a silk moth in the correct order.",
-      "q_hi": "[किताब] रेशम के कीट के जीवन चक्र के 6 चरण सही क्रम में लिखिए।",
-      "a": "1. Silk moth lays eggs.\n2. Eggs hatch into tiny caterpillars.\n3. Caterpillars eat mulberry leaves and grow big.\n4. Caterpillars spin cocoons around themselves.\n5. Adult moth comes out of the cocoon.\n6. The cycle begins again.",
-      "a_hi": "1. रेशम का कीट अंडे देता है।\n2. अंडों से छोटे कैटरपिलर (लार्वा) निकलते हैं।\n3. कैटरपिलर शहतूत की पत्तियाँ खाकर बड़े होते हैं।\n4. कैटरपिलर अपने चारों ओर कोया (कोकून) बुनते हैं।\n5. कोये से वयस्क कीट बाहर निकलता है।\n6. यह जीवन चक्र फिर से शुरू होता है।"
-    },
-    {
-      "q": "[Book] How does a tailorbird make its nest?",
-      "q_hi": "[किताब] दर्जी पक्षी (टेलरबर्ड) अपना घोंसला कैसे बनाता है?",
-      "a": "A tailorbird uses its beak to poke holes along the edges of big leaves and stitches them together using plant fibres or spider silk to make a soft, safe sleeve-like nest.",
-      "a_hi": "दर्जी पक्षी अपनी चोंच से बड़ी पत्तियों के किनारों पर छेद करके पौधों के रेशों या मकड़ी के रेशम से उन्हें सिलकर सुरक्षित और मुलायम घोंसला बनाता है।"
-    },
-    {
-      "q": "[Book] What is a running stitch?",
-      "q_hi": "[किताब] रनिंग स्टिच (साधारण टाँका) क्या है?",
-      "a": "A running stitch is a basic stitch made by pushing a threaded needle up and down in a straight line to join two pieces of cloth together.",
-      "a_hi": "रनिंग स्टिच एक साधारण टाँका है जिसमें धागे वाली सुई को सीधी रेखा में ऊपर-नीचे चलाकर कपड़े के दो टुकड़ों को जोड़ा जाता है।"
-    },
-    {
-      "q": "[Book] Why should we not throw old clothes away?",
-      "q_hi": "[किताब] हमें पुराने कपड़े क्यों नहीं फेंकने चाहिए?",
-      "a": "We should not throw old clothes away because they can be given to someone who needs them, or reused and recycled to make useful items like mats, cleaning cloths, and quilts.",
-      "a_hi": "हमें पुराने कपड़े नहीं फेंकने चाहिए क्योंकि उन्हें किसी ज़रूरतमंद को दिया जा सकता है या दोबारा उपयोग करके चटाई, पोंछा और रजाई जैसी उपयोगी चीज़ें बनाई जा सकती हैं।"
-    }
-  ],
+  "qa": [],
   "essays": [],
   "mcq": [
     {
@@ -340,5 +279,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22 12:27"
+  "updated_at": "2026-12-22 13:33"
 }
