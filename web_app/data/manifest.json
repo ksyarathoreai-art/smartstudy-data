@@ -1,5 +1,5 @@
 {
-  "version": "20261222102846",
+  "version": "20261222120015",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -26,18 +26,239 @@
         {
           "chapter_no": 1,
           "category": "grammar",
-          "title": "हिंदी व्याकरण – संपूर्ण अभ्यास",
+          "title": "लिंग बदलो",
           "file": "data/hindi/gr01.json",
-          "updated_at": "2026-12-21 09:54",
+          "updated_at": "2026-12-22 11:58",
           "counts": {
-            "shabdarth": 18,
-            "vakya": 24,
-            "qa": 18,
-            "mcq": 15,
-            "blanks": 15,
+            "shabdarth": 20,
+            "vakya": 0,
+            "qa": 2,
+            "mcq": 8,
+            "blanks": 8,
             "poem": 0,
             "activities": 0,
             "essays": 0
+          }
+        },
+        {
+          "chapter_no": 2,
+          "category": "grammar",
+          "title": "विलोम शब्द (विपरीतार्थक शब्द)",
+          "file": "data/hindi/gr02.json",
+          "updated_at": "2026-12-22 11:58",
+          "counts": {
+            "shabdarth": 20,
+            "vakya": 0,
+            "qa": 1,
+            "mcq": 8,
+            "blanks": 8,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 3,
+          "category": "grammar",
+          "title": "वचन (एकवचन – बहुवचन)",
+          "file": "data/hindi/gr03.json",
+          "updated_at": "2026-12-22 11:58",
+          "counts": {
+            "shabdarth": 20,
+            "vakya": 0,
+            "qa": 2,
+            "mcq": 8,
+            "blanks": 8,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 4,
+          "category": "grammar",
+          "title": "संज्ञा और उसके भेद",
+          "file": "data/hindi/gr04.json",
+          "updated_at": "2026-12-22 11:58",
+          "counts": {
+            "shabdarth": 5,
+            "vakya": 0,
+            "qa": 7,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 5,
+          "category": "grammar",
+          "title": "भाषा, बोली और व्याकरण",
+          "file": "data/hindi/gr05.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 0,
+            "vakya": 0,
+            "qa": 6,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 6,
+          "category": "grammar",
+          "title": "वर्ण विचार",
+          "file": "data/hindi/gr06.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 7,
+            "vakya": 0,
+            "qa": 6,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 7,
+          "category": "grammar",
+          "title": "अनेक शब्दों के लिए एक शब्द",
+          "file": "data/hindi/gr07.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 42,
+            "vakya": 0,
+            "qa": 0,
+            "mcq": 8,
+            "blanks": 8,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 8,
+          "category": "grammar",
+          "title": "सर्वनाम और उसके भेद",
+          "file": "data/hindi/gr08.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 6,
+            "vakya": 0,
+            "qa": 7,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 9,
+          "category": "grammar",
+          "title": "विशेषण और उसके भेद",
+          "file": "data/hindi/gr09.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 4,
+            "vakya": 0,
+            "qa": 5,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 10,
+          "category": "grammar",
+          "title": "मुहावरे और वाक्य प्रयोग",
+          "file": "data/hindi/gr10.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 14,
+            "vakya": 14,
+            "qa": 0,
+            "mcq": 6,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 11,
+          "category": "grammar",
+          "title": "विराम चिह्न",
+          "file": "data/hindi/gr11.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 7,
+            "vakya": 0,
+            "qa": 8,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 12,
+          "category": "grammar",
+          "title": "पर्यायवाची शब्द",
+          "file": "data/hindi/gr12.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 20,
+            "vakya": 0,
+            "qa": 0,
+            "mcq": 8,
+            "blanks": 8,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 13,
+          "category": "grammar",
+          "title": "अनुच्छेद लेखन (खेलों का महत्व, रक्षाबंधन, कम्प्यूटर)",
+          "file": "data/hindi/gr13.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 0,
+            "vakya": 0,
+            "qa": 0,
+            "mcq": 3,
+            "blanks": 3,
+            "poem": 0,
+            "activities": 0,
+            "essays": 3
+          }
+        },
+        {
+          "chapter_no": 14,
+          "category": "grammar",
+          "title": "पत्र एवं प्रार्थना पत्र लेखन",
+          "file": "data/hindi/gr14.json",
+          "updated_at": "2026-12-22 11:59",
+          "counts": {
+            "shabdarth": 0,
+            "vakya": 0,
+            "qa": 0,
+            "mcq": 0,
+            "blanks": 0,
+            "poem": 0,
+            "activities": 0,
+            "essays": 2
           }
         }
       ]
