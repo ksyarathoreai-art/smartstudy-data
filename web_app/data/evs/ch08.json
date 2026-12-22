@@ -4,261 +4,160 @@
   "class_name": "Class 5",
   "chapter_no": 8,
   "title": "Clothes – How Things are Made",
-  "summary": "This chapter explains how natural materials are woven into mats, baskets and cloth. Weaving is done by crossing threads over and under each other. Handloom weaving is an old Indian tradition, while textile mills use modern machines to spin thread and weave cloth in large quantities. Threads are made by spinning fibres. Fibres may be natural, such as cotton, linen, wool and silk, or synthetic, such as nylon, rayon, polyester and terylene. The chapter also describes stitching, running stitch, traditional Indian embroidery and reusing old clothes.",
-  "summary_hi": "इस अध्याय में बताया गया है कि प्राकृतिक सामग्री से चटाइयाँ, टोकरियाँ और कपड़ा कैसे बुना जाता है। बुनाई में धागों को एक-दूसरे के ऊपर और नीचे से गुजारा जाता है। भारत में हथकरघे से कपड़ा बुनने की पुरानी परंपरा है। कपास के रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है। रेशे प्राकृतिक और कृत्रिम दोनों प्रकार के होते हैं। अध्याय में सिलाई, रनिंग स्टिच, भारत की पारंपरिक कढ़ाई और पुराने कपड़ों के पुनः उपयोग के बारे में भी बताया गया है।",
+  "title_hi": "कपड़े – चीज़ें कैसे बनाई जाती हैं",
+  "summary": "This chapter explains how threads and fabrics are made through spinning and weaving. Just as birds like the baya weaver and tailorbird weave and stitch nests, humans weave natural fibres (cotton, wool, silk, jute, linen) and synthetic fibres (nylon, rayon, polyester, terylene) into clothes on handlooms or in textile mills. It also covers the silkworm life cycle, running stitch, traditional Indian embroideries, and reusing or recycling old clothes.",
+  "summary_hi": "यह पाठ समझाता है कि कताई और बुनाई द्वारा धागे और कपड़े कैसे बनाए जाते हैं। जैसे बया बुनकर और दर्जी पक्षी घोंसले बुनते व सिलते हैं, वैसे ही मनुष्य हथकरघे या कपड़ा मिलों में प्राकृतिक रेशों (कपास, ऊन, रेशम, जूट, लिनन) और कृत्रिम रेशों (नायलॉन, रेयॉन, पॉलिएस्टर, टेरीलीन) से कपड़े बनाते हैं। इसमें रेशम कीट का जीवन चक्र, रनिंग स्टिच, भारत की पारंपरिक कढ़ाइयाँ और पुराने कपड़ों का पुनः उपयोग भी शामिल है।",
+  "poem": [],
   "shabdarth": [
     {
       "word": "Weaving",
-      "meaning": "The process of crossing threads over and under each other to make cloth.",
-      "hi": "बुनाई",
-      "word_hi": "बुनाई"
+      "word_hi": "बुनाई",
+      "meaning": "The process of crossing threads over and under each other to make fabric.",
+      "meaning_hi": "कपड़ा बनाने के लिए धागों को एक-दूसरे के ऊपर और नीचे से गुजारने की प्रक्रिया।"
+    },
+    {
+      "word": "Spinning",
+      "word_hi": "कताई",
+      "meaning": "The process of twisting fibres together to make thread or yarn.",
+      "meaning_hi": "रेशों को मरोड़कर धागा या सूत बनाने की प्रक्रिया।"
     },
     {
       "word": "Fibre",
-      "meaning": "A thin hair-like strand from which thread can be made.",
-      "hi": "रेशा",
-      "word_hi": "फाइबर"
+      "word_hi": "रेशा",
+      "meaning": "A thin hair-like strand from which thread is made.",
+      "meaning_hi": "बाल जैसा पतला तंतु जिससे धागा बनाया जाता है।"
     },
     {
-      "word": "Spinning",
-      "meaning": "The process of twisting fibres together to make thread or yarn.",
-      "hi": "कताई",
-      "word_hi": "स्पिनिंग"
-    },
-    {
-      "word": "Yarn",
-      "meaning": "Thread made by twisting fibres together.",
-      "hi": "धागा",
-      "word_hi": "सूत"
-    },
-    {
-      "word": "Loom",
-      "meaning": "An instrument used for weaving cloth.",
-      "hi": "करघा",
-      "word_hi": "Loom"
-    },
-    {
-      "word": "Handloom",
-      "meaning": "A loom on which cloth is woven by hand.",
-      "hi": "हथकरघा",
-      "word_hi": "हैंडलूम"
+      "word": "Handloom Fabric",
+      "word_hi": "हथकरघा कपड़ा",
+      "meaning": "Cloth woven by hand on a loom without using electricity.",
+      "meaning_hi": "बिना बिजली के करघे पर हाथ से बुना गया कपड़ा।"
     },
     {
       "word": "Khadi",
-      "meaning": "Cloth made by spinning thread from cotton and weaving it into fabric.",
-      "hi": "खादी",
-      "word_hi": "खादी"
+      "word_hi": "खादी",
+      "meaning": "Cloth made by hand-spinning cotton thread and weaving it into fabric.",
+      "meaning_hi": "कपास से हाथ से धागा कातकर और बुनकर बनाया गया कपड़ा।"
     },
     {
-      "word": "Natural fibres",
-      "meaning": "Fibres obtained from natural sources such as plants and animals.",
-      "hi": "प्राकृतिक रेशे",
-      "word_hi": "प्राकृतिक रेशे"
+      "word": "Running Stitch",
+      "word_hi": "साधारण टाँका (रनिंग स्टिच)",
+      "meaning": "A simple straight stitch made by moving a needle up and down to join cloth.",
+      "meaning_hi": "कपड़ा जोड़ने के लिए सुई को सीधी रेखा में ऊपर-नीचे चलाकर लगाया गया साधारण टाँका।"
     },
     {
-      "word": "Synthetic fibres",
-      "meaning": "Fibres made by humans using artificial materials.",
-      "hi": "कृत्रिम रेशे",
-      "word_hi": "सिंथेटिक फ़ाइबर"
+      "word": "[Book] Chikan / Chikankari",
+      "word_hi": "[किताब] चिकन / चिकनकारी कढ़ाई",
+      "meaning": "Originated from Lucknow, Uttar Pradesh.",
+      "meaning_hi": "लखनऊ, उत्तर प्रदेश से उत्पन्न।"
     },
     {
-      "word": "Cocoon",
-      "meaning": "The covering spun by a silkworm caterpillar around itself.",
-      "hi": "कोया",
-      "word_hi": "कोकून"
+      "word": "[Book] Banjara Embroidery",
+      "word_hi": "[किताब] बंजारा कढ़ाई",
+      "meaning": "Originated from Rajasthan.",
+      "meaning_hi": "राजस्थान से उत्पन्न।"
     },
     {
-      "word": "Running stitch",
-      "meaning": "A simple stitch made by taking the needle up and down in a straight line.",
-      "hi": "साधारण टाँका",
-      "word_hi": "सीधी टाँका"
+      "word": "[Book] Kantha Embroidery",
+      "word_hi": "[किताब] कांथा कढ़ाई",
+      "meaning": "Originated from East Indian states (West Bengal, Odisha, Tripura).",
+      "meaning_hi": "पूर्वी भारतीय राज्यों (पश्चिम बंगाल, ओडिशा, त्रिपुरा) से उत्पन्न।"
     },
     {
-      "word": "Embroidery",
-      "meaning": "Decorating cloth with stitches.",
-      "hi": "कढ़ाई",
-      "word_hi": "कढ़ाई"
+      "word": "[Book] Gota Embroidery",
+      "word_hi": "[किताब] गोटा कढ़ाई",
+      "meaning": "Originated from Rajasthan.",
+      "meaning_hi": "राजस्थान से उत्पन्न।"
     },
     {
-      "word": "Recycle",
-      "meaning": "To use an old material again by making it useful in a new way.",
-      "hi": "पुनर्चक्रण",
-      "word_hi": "पुनर्चक्रण"
+      "word": "[Book] Phulkari Embroidery",
+      "word_hi": "[किताब] फुलकारी कढ़ाई",
+      "meaning": "Originated from Punjab.",
+      "meaning_hi": "पंजाब से उत्पन्न।"
+    },
+    {
+      "word": "[Book] Toda Embroidery",
+      "word_hi": "[किताब] टोडा कढ़ाई",
+      "meaning": "Originated from Tamil Nadu.",
+      "meaning_hi": "तमिलनाडु से उत्पन्न।"
+    },
+    {
+      "word": "[Book] Kashmiri Embroidery",
+      "word_hi": "[किताब] कश्मीरी कढ़ाई",
+      "meaning": "Originated from Kashmir.",
+      "meaning_hi": "कश्मीर से उत्पन्न।"
+    },
+    {
+      "word": "[Book] Khneng Embroidery",
+      "word_hi": "[किताब] ख्नेंग कढ़ाई",
+      "meaning": "Originated from Meghalaya.",
+      "meaning_hi": "मेघालय से उत्पन्न।"
     }
   ],
-  "vakya": [
-    {
-      "word": "Weaving",
-      "sentence": "Weaving combines threads to make cloth.",
-      "hi": "बुनाई में धागों को मिलाकर कपड़ा बनाया जाता है।",
-      "word_hi": "बुनाई"
-    },
-    {
-      "word": "Loom",
-      "sentence": "Traditional weaving is done by hand on a loom.",
-      "hi": "पारंपरिक बुनाई करघे पर हाथ से की जाती है।",
-      "word_hi": "Loom"
-    },
-    {
-      "word": "Spinning",
-      "sentence": "Spinning is the process of twisting fibres together to make thread.",
-      "hi": "रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है।",
-      "word_hi": "स्पिनिंग"
-    },
-    {
-      "word": "Khadi",
-      "sentence": "Khadi became a symbol of the freedom struggle.",
-      "hi": "खादी स्वतंत्रता आंदोलन का प्रतीक बनी।",
-      "word_hi": "खादी"
-    },
-    {
-      "word": "Running stitch",
-      "sentence": "A running stitch is used to join pieces of cloth.",
-      "hi": "कपड़े के टुकड़ों को जोड़ने के लिए रनिंग स्टिच का उपयोग किया जाता है।",
-      "word_hi": "सीधी टाँका"
-    },
-    {
-      "word": "Recycle",
-      "sentence": "We can reuse old clothes instead of throwing them away.",
-      "hi": "पुराने कपड़ों को फेंकने के बजाय दोबारा उपयोग में लाया जा सकता है।",
-      "word_hi": "पुनर्चक्रण"
-    }
-  ],
+  "vakya": [],
   "qa": [
     {
-      "q": "Which bird builds beautiful hanging nests from grass?",
-      "a": "The male baya weaver builds beautiful hanging nests from grass.",
-      "hi": "नर बया बुनकर पक्षी घास से सुंदर लटकते घोंसले बनाता है।",
-      "q_hi": "कौन-सा पक्षी घास से सुंदर लटकते हुए घोंसले बनाता है?",
-      "a_hi": "नर बया बुनकर पक्षी घास से सुंदर लटकते घोंसले बनाता है।"
+      "q": "[Book] What is weaving? Name some natural materials used for weaving.",
+      "q_hi": "[किताब] बुनाई क्या है? बुनाई में उपयोग होने वाली कुछ प्राकृतिक सामग्रियों के नाम बताइए।",
+      "a": "Weaving is the process of crossing vertical and horizontal threads or strips over and under each other to form fabric. Natural materials like coconut fibre, palm reeds, bamboo, grass, jute, cotton, and silk are used for weaving.",
+      "a_hi": "बुनाई वह प्रक्रिया है जिसमें खड़ी और आड़ी पट्टियों या धागों को एक-दूसरे के ऊपर-नीचे से गुजारकर कपड़ा या वस्तु बनाई जाती है। इसके लिए नारियल रेशा, ताड़ की पत्तियाँ, बाँस, घास, जूट, कपास और रेशम का उपयोग होता है।"
     },
     {
-      "q": "How does the baya weaver make its nest strong?",
-      "a": "It weaves strands of grass over and under each other.",
-      "hi": "वह घास के तिनकों को एक-दूसरे के ऊपर और नीचे से बुनता है।",
-      "q_hi": "बया बुनकर अपना घोंसला कैसे मज़बूत बनाता है?",
-      "a_hi": "वह घास के तिनकों को एक-दूसरे के ऊपर और नीचे से बुनता है।"
+      "q": "[Book] How does the male baya weaver build its nest?",
+      "q_hi": "[किताब] नर बया बुनकर पक्षी अपना घोंसला कैसे बनाता है?",
+      "a": "The male baya weaver weaves grass strands over and under to make a strong, pouch-shaped nest that hangs from tree branches.",
+      "a_hi": "नर बया बुनकर पक्षी घास के तिनकों को ऊपर-नीचे बुनकर थैली जैसा मज़बूत घोंसला बनाता है जो पेड़ की डाल से लटकता है।"
     },
     {
-      "q": "What is weaving?",
-      "a": "Weaving is the process of crossing strips or threads over and under each other to make a fabric.",
-      "hi": "धागों या पट्टियों को एक-दूसरे के ऊपर और नीचे से गुजारकर कपड़ा या वस्तु बनाने की प्रक्रिया बुनाई कहलाती है।",
-      "q_hi": "बुनना क्या होता है?",
-      "a_hi": "धागों या पट्टियों को एक-दूसरे के ऊपर और नीचे से गुजारकर कपड़ा या वस्तु बनाने की प्रक्रिया बुनाई कहलाती है।"
+      "q": "[Book] What is spinning? What is a charkha used for?",
+      "q_hi": "[किताब] कताई क्या है? चरखे का उपयोग किस लिए होता है?",
+      "a": "The process of twisting cotton fibres together to make thread or yarn is called spinning. A charkha (spinning wheel) is used to spin thread from cotton.",
+      "a_hi": "कपास के रेशों को मरोड़कर धागा या सूत बनाने की प्रक्रिया को कताई कहते हैं। चरखे का उपयोग कपास से धागा कातने के लिए किया जाता है।"
     },
     {
-      "q": "Name some natural materials used for weaving.",
-      "a": "Coconut fibre, palm reeds, bamboo, grass, jute, cotton and silk are used for weaving.",
-      "hi": "नारियल का रेशा, ताड़ की पट्टियाँ, बाँस, घास, जूट, कपास और रेशम बुनाई में उपयोग होते हैं।",
-      "q_hi": "बुनाई के लिए इस्तेमाल की जाने वाली कुछ प्राकृतिक सामग्रियों के नाम बताएँ।",
-      "a_hi": "नारियल का रेशा, ताड़ की पट्टियाँ, बाँस, घास, जूट, कपास और रेशम बुनाई में उपयोग होते हैं।"
+      "q": "[Book] What is khadi and why did Gandhi ji promote it?",
+      "q_hi": "[किताब] खादी क्या है और गांधी जी ने इसे क्यों बढ़ावा दिया?",
+      "a": "Khadi is cloth made by spinning thread from cotton and weaving it into fabric. Gandhi ji promoted khadi to help Indians become self-sufficient (atmanirbhar), and it became a symbol of the freedom struggle.",
+      "a_hi": "खादी कपास से धागा कातकर और बुनकर बनाया गया कपड़ा है। गांधी जी ने भारतीयों को आत्मनिर्भर बनाने के लिए खादी को बढ़ावा दिया और यह स्वतंत्रता आंदोलन का प्रतीक बनी।"
     },
     {
-      "q": "What is a loom?",
-      "a": "A loom is an instrument used for weaving cloth.",
-      "hi": "करघा कपड़ा बुनने का एक उपकरण है।",
-      "q_hi": "करघा क्या होता है?",
-      "a_hi": "करघा कपड़ा बुनने का एक उपकरण है।"
+      "q": "[Book] What is the difference between natural fibres and synthetic fibres? Give examples.",
+      "q_hi": "[किताब] प्राकृतिक रेशों और कृत्रिम रेशों में क्या अंतर है? उदाहरण दीजिए।",
+      "a": "Natural fibres come from natural sources like plants and animals (examples: cotton, bamboo, linen, wool, silk, jute). Synthetic fibres are made by humans using artificial chemical materials (examples: nylon, rayon, polyester, terylene).",
+      "a_hi": "प्राकृतिक रेशे पौधों और जानवरों से मिलते हैं (उदाहरण: कपास, बाँस, लिनन, ऊन, रेशम, जूट)। कृत्रिम रेशे मनुष्यों द्वारा कृत्रिम रासायनिक पदार्थों से बनाए जाते हैं (उदाहरण: नायलॉन, रेयॉन, पॉलिएस्टर, टेरीलीन)।"
     },
     {
-      "q": "What is handloom fabric?",
-      "a": "Cloth woven by hand on a loom is called handloom fabric.",
-      "hi": "करघे पर हाथ से बुने गए कपड़े को हथकरघा कपड़ा कहते हैं।",
-      "q_hi": "हैंडलूम फ़ैब्रिक क्या होता है?",
-      "a_hi": "करघे पर हाथ से बुने गए कपड़े को हथकरघा कपड़ा कहते हैं।"
+      "q": "[Book] How is silk thread obtained from a silk moth?",
+      "q_hi": "[किताब] रेशम के कीट से रेशम का धागा कैसे प्राप्त किया जाता है?",
+      "a": "Silk comes from the cocoon of the silk moth. The cocoons are put in hot water and the silk thread is gently pulled out to make silk fabric.",
+      "a_hi": "रेशम के कीट के कोये से रेशम मिलता है। कोयों को गर्म पानी में डालकर धीरे-धीरे रेशम का धागा निकाला जाता है और उससे रेशमी कपड़ा बनाया जाता है।"
     },
     {
-      "q": "What is spinning?",
-      "a": "The process of twisting fibres together to make thread or yarn is called spinning.",
-      "hi": "रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है।",
-      "q_hi": "स्पिनिंग क्या है?",
-      "a_hi": "रेशों को मरोड़कर धागा बनाने की प्रक्रिया कताई कहलाती है।"
+      "q": "[Book] Write the 6 steps of the life cycle of a silk moth in the correct order.",
+      "q_hi": "[किताब] रेशम के कीट के जीवन चक्र के 6 चरण सही क्रम में लिखिए।",
+      "a": "1. Silk moth lays eggs.\n2. Eggs hatch into tiny caterpillars.\n3. Caterpillars eat mulberry leaves and grow big.\n4. Caterpillars spin cocoons around themselves.\n5. Adult moth comes out of the cocoon.\n6. The cycle begins again.",
+      "a_hi": "1. रेशम का कीट अंडे देता है।\n2. अंडों से छोटे कैटरपिलर (लार्वा) निकलते हैं।\n3. कैटरपिलर शहतूत की पत्तियाँ खाकर बड़े होते हैं।\n4. कैटरपिलर अपने चारों ओर कोया (कोकून) बुनते हैं।\n5. कोये से वयस्क कीट बाहर निकलता है।\n6. यह जीवन चक्र फिर से शुरू होता है।"
     },
     {
-      "q": "What is a charkha used for?",
-      "a": "A charkha or spinning wheel is used to spin thread from cotton.",
-      "hi": "चरखे का उपयोग कपास से धागा कातने के लिए किया जाता है।",
-      "q_hi": "चरखा किस काम के लिए इस्तेमाल किया जाता है?",
-      "a_hi": "चरखे का उपयोग कपास से धागा कातने के लिए किया जाता है।"
+      "q": "[Book] How does a tailorbird make its nest?",
+      "q_hi": "[किताब] दर्जी पक्षी (टेलरबर्ड) अपना घोंसला कैसे बनाता है?",
+      "a": "A tailorbird uses its beak to poke holes along the edges of big leaves and stitches them together using plant fibres or spider silk to make a soft, safe sleeve-like nest.",
+      "a_hi": "दर्जी पक्षी अपनी चोंच से बड़ी पत्तियों के किनारों पर छेद करके पौधों के रेशों या मकड़ी के रेशम से उन्हें सिलकर सुरक्षित और मुलायम घोंसला बनाता है।"
     },
     {
-      "q": "What is khadi?",
-      "a": "Khadi is cloth made by spinning thread from cotton and weaving it into fabric.",
-      "hi": "कपास से धागा कातकर और उसे बुनकर बनाया गया कपड़ा खादी कहलाता है।",
-      "q_hi": "खादी क्या है?",
-      "a_hi": "कपास से धागा कातकर और उसे बुनकर बनाया गया कपड़ा खादी कहलाता है।"
+      "q": "[Book] What is a running stitch?",
+      "q_hi": "[किताब] रनिंग स्टिच (साधारण टाँका) क्या है?",
+      "a": "A running stitch is a basic stitch made by pushing a threaded needle up and down in a straight line to join two pieces of cloth together.",
+      "a_hi": "रनिंग स्टिच एक साधारण टाँका है जिसमें धागे वाली सुई को सीधी रेखा में ऊपर-नीचे चलाकर कपड़े के दो टुकड़ों को जोड़ा जाता है।"
     },
     {
-      "q": "Name four natural fibres shown in the chapter.",
-      "a": "Cotton, linen, wool and silk are natural fibres.",
-      "hi": "कपास, लिनन, ऊन और रेशम प्राकृतिक रेशे हैं।",
-      "q_hi": "अध्याय में दिखाए गए चार प्राकृतिक रेशों के नाम बताएँ।",
-      "a_hi": "कपास, लिनन, ऊन और रेशम प्राकृतिक रेशे हैं।"
-    },
-    {
-      "q": "How is silk thread obtained?",
-      "a": "Silk comes from the cocoon of the silk moth. The cocoons are put in hot water and the silk thread is gently pulled out.",
-      "hi": "रेशम के कीट के कोये से रेशम मिलता है। कोयों को गर्म पानी में डालकर रेशम का धागा धीरे-धीरे निकाला जाता है।",
-      "q_hi": "रेशम का धागा कैसे प्राप्त किया जाता है?",
-      "a_hi": "रेशम के कीट के कोये से रेशम मिलता है। कोयों को गर्म पानी में डालकर रेशम का धागा धीरे-धीरे निकाला जाता है।"
-    },
-    {
-      "q": "What are synthetic fibres?",
-      "a": "Synthetic fibres are made by humans using artificial materials.",
-      "hi": "कृत्रिम पदार्थों से मनुष्यों द्वारा बनाए गए रेशे कृत्रिम रेशे कहलाते हैं।",
-      "q_hi": "सिंथेटिक फ़ाइबर क्या होते हैं?",
-      "a_hi": "कृत्रिम पदार्थों से मनुष्यों द्वारा बनाए गए रेशे कृत्रिम रेशे कहलाते हैं।"
-    },
-    {
-      "q": "Name four synthetic fibres shown in the chapter.",
-      "a": "Nylon, rayon, polyester and terylene.",
-      "hi": "नायलॉन, रेयॉन, पॉलिएस्टर और टेरीलीन।",
-      "q_hi": "अध्याय में दिखाए गए चार सिंथेटिक रेशों के नाम बताएँ।",
-      "a_hi": "नायलॉन, रेयॉन, पॉलिएस्टर और टेरीलीन।"
-    },
-    {
-      "q": "Which bird stitches its own nest?",
-      "a": "The tailorbird stitches its own nest using plant fibres or spider silk.",
-      "hi": "दर्जी पक्षी पौधों के रेशों या मकड़ी के रेशम से अपना घोंसला सिलता है।",
-      "q_hi": "कौन-सा पक्षी अपना घोंसला खुद बुनता है?",
-      "a_hi": "दर्जी पक्षी पौधों के रेशों या मकड़ी के रेशम से अपना घोंसला सिलता है।"
-    },
-    {
-      "q": "What is a running stitch?",
-      "a": "A running stitch is a simple stitch made by taking the needle up and down in a straight line.",
-      "hi": "सुई को सीधी रेखा में ऊपर-नीचे ले जाकर लगाया गया साधारण टाँका रनिंग स्टिच कहलाता है।",
-      "q_hi": "सीधा टाँका क्या होता है?",
-      "a_hi": "सुई को सीधी रेखा में ऊपर-नीचे ले जाकर लगाया गया साधारण टाँका रनिंग स्टिच कहलाता है।"
-    },
-    {
-      "q": "Name any four traditional embroideries of India and their places of origin.",
-      "a": "Chikankari – Lucknow; Banjara – Rajasthan; Phulkari – Punjab; Toda – Tamil Nadu.",
-      "hi": "चिकनकारी—लखनऊ, बंजारा—राजस्थान, फुलकारी—पंजाब और टोडा—तमिलनाडु।",
-      "q_hi": "भारत की कोई चार पारंपरिक कढ़ाईओं के नाम और उनके उद्गम स्थान बताएँ।",
-      "a_hi": "चिकनकारी—लखनऊ, बंजारा—राजस्थान, फुलकारी—पंजाब और टोडा—तमिलनाडु।"
-    },
-    {
-      "q": "Why should we reuse old clothes?",
-      "a": "Old clothes can be given to someone who can use them or made into useful things such as quilts.",
-      "hi": "पुराने कपड़े किसी जरूरतमंद को दिए जा सकते हैं या उनसे रजाई जैसी उपयोगी चीजें बनाई जा सकती हैं।",
-      "q_hi": "हमें पुराने कपड़ों का दोबारा इस्तेमाल क्यों करना चाहिए?",
-      "a_hi": "पुराने कपड़े किसी जरूरतमंद को दिए जा सकते हैं या उनसे रजाई जैसी उपयोगी चीजें बनाई जा सकती हैं।"
-    },
-    {
-      "q": "What is the difference between natural and synthetic fibres?",
-      "a": "Natural fibres come from natural sources such as plants and animals, while synthetic fibres are made by humans using artificial materials.",
-      "hi": "प्राकृतिक रेशे पौधों और जानवरों से मिलते हैं, जबकि कृत्रिम रेशे मनुष्य कृत्रिम पदार्थों से बनाते हैं।",
-      "q_hi": "प्राकृतिक और सिंथेटिक रेशों में क्या अंतर है?",
-      "a_hi": "प्राकृतिक रेशे पौधों और जानवरों से मिलते हैं, जबकि कृत्रिम रेशे मनुष्य कृत्रिम पदार्थों से बनाते हैं।"
-    },
-    {
-      "q": "True or False: Both natural and synthetic fibres are used in clothing.",
-      "a": "True.",
-      "hi": "सही। कपड़े बनाने में प्राकृतिक और कृत्रिम दोनों प्रकार के रेशों का उपयोग होता है।",
-      "q_hi": "सही या गलत: कपड़ों में प्राकृतिक और सिंथेटिक दोनों तरह के रेशों का इस्तेमाल किया जाता है।",
-      "a_hi": "सही। कपड़े बनाने में प्राकृतिक और कृत्रिम दोनों प्रकार के रेशों का उपयोग होता है।"
+      "q": "[Book] Why should we not throw old clothes away?",
+      "q_hi": "[किताब] हमें पुराने कपड़े क्यों नहीं फेंकने चाहिए?",
+      "a": "We should not throw old clothes away because they can be given to someone who needs them, or reused and recycled to make useful items like mats, cleaning cloths, and quilts.",
+      "a_hi": "हमें पुराने कपड़े नहीं फेंकने चाहिए क्योंकि उन्हें किसी ज़रूरतमंद को दिया जा सकता है या दोबारा उपयोग करके चटाई, पोंछा और रजाई जैसी उपयोगी चीज़ें बनाई जा सकती हैं।"
     }
   ],
+  "essays": [],
   "mcq": [
     {
       "q": "Which bird weaves beautiful hanging nests?",
@@ -271,9 +170,9 @@
       "answer_index": 2
     },
     {
-      "q": "The thin hair-like strand from cotton is called a:",
+      "q": "The thin hair-like strand from cotton is called:",
       "options": [
-        "Thread",
+        "Cotton",
         "Wool",
         "Fibre",
         "Cloth"
@@ -281,159 +180,165 @@
       "answer_index": 2
     },
     {
-      "q": "Which fibre comes from the cocoon of the silk moth?",
+      "q": "Cocoon gives us which fibre?",
       "options": [
         "Wool",
         "Cotton",
-        "Jute",
-        "Silk"
-      ],
-      "answer_index": 3
-    },
-    {
-      "q": "Synthetic fibres are made using:",
-      "options": [
-        "Artificial materials",
-        "Leaves",
-        "Animal hair",
-        "Grass"
-      ],
-      "answer_index": 0
-    },
-    {
-      "q": "Which of these is a natural fibre?",
-      "options": [
-        "Nylon",
-        "Rayon",
-        "Polyester",
-        "Wool"
-      ],
-      "answer_index": 3
-    },
-    {
-      "q": "The process of twisting fibres together to make thread is called:",
-      "options": [
-        "Weaving",
-        "Spinning",
-        "Stitching",
-        "Embroidery"
-      ],
-      "answer_index": 1
-    },
-    {
-      "q": "Which instrument is used for traditional hand weaving?",
-      "options": [
-        "Needle",
-        "Charkha",
-        "Loom",
-        "Scissors"
+        "Silk",
+        "Jute"
       ],
       "answer_index": 2
     },
     {
-      "q": "Which stitch is used to join pieces of cloth in the activity?",
+      "q": "Synthetic fibres are made from:",
       "options": [
-        "Running stitch",
-        "Cross stitch",
-        "Chain stitch",
-        "Buttonhole stitch"
-      ],
-      "answer_index": 0
-    },
-    {
-      "q": "Phulkari embroidery originated from:",
-      "options": [
-        "Rajasthan",
-        "Punjab",
-        "Tamil Nadu",
-        "Meghalaya"
+        "Plants",
+        "Chemicals",
+        "Soil",
+        "Animals"
       ],
       "answer_index": 1
     },
     {
-      "q": "Chikankari originated from:",
+      "q": "Which fibre is obtained from bamboo, cotton, and wool?",
       "options": [
-        "Lucknow",
-        "Kashmir",
-        "Odisha",
-        "Punjab"
+        "Plastic fibre",
+        "Natural fibre",
+        "Synthetic fibre",
+        "Metal fibre"
       ],
-      "answer_index": 0
+      "answer_index": 1
     }
   ],
   "blanks": [
     {
-      "sentence": "Cloth woven by hand on a loom is called ______ fabric.",
+      "sentence": "Cloth woven by hand is called ____ fabric.",
+      "sentence_hi": "हाथ से बुने गए कपड़े को ____ कपड़ा कहते हैं।",
       "answer": "handloom",
-      "sentence_hi": "करघे पर हाथ से बुनी गई चादर को ______ कपड़ा कहा जाता है।",
-      "answer_hi": "हथकरघा"
+      "answer_hi": "हथकरघा (हैंडलूम)"
     },
     {
-      "sentence": "Natural fibres come from ______ and animals.",
-      "answer": "plants",
-      "sentence_hi": "प्राकृतिक रेशे ______ और जानवरों से आते हैं।"
+      "sentence": "Natural fibres come from plants and ____.",
+      "sentence_hi": "प्राकृतिक रेशे पौधों और ____ से मिलते हैं।",
+      "answer": "animals",
+      "answer_hi": "जानवरों"
     },
     {
-      "sentence": "The simple stitch used to join cloth is called ______ stitch.",
+      "sentence": "The simple stitch used to join cloth is called ____ stitch.",
+      "sentence_hi": "कपड़ा जोड़ने के लिए उपयोग किए जाने वाले साधारण टाँके को ____ स्टिच कहते हैं।",
       "answer": "running",
-      "sentence_hi": "कपड़े को जोड़ने के लिए इस्तेमाल की जाने वाली सरल सिलाई को ______ सिलाई कहा जाता है।",
-      "answer_hi": "चल रहा है..."
+      "answer_hi": "रनिंग (साधारण)"
     },
     {
-      "sentence": "Textile mills use modern machines to spin thread and ______ cloth in large quantities.",
-      "answer": "weave",
-      "sentence_hi": "टेक्सटाइल मिलें धागा बनाने और बड़ी मात्रा में कपड़ा ______ करने के लिए आधुनिक मशीनों का इस्तेमाल करती हैं।",
-      "answer_hi": "बुनना"
+      "sentence": "____ mills use machines to spin thread in large quantities.",
+      "sentence_hi": "____ मिलें बड़ी मात्रा में धागा कातने के लिए मशीनों का उपयोग करती हैं।",
+      "answer": "Textile",
+      "answer_hi": "कपड़ा (टेक्सटाइल)"
     },
     {
-      "sentence": "Embroidery is done using thread and a ______.",
+      "sentence": "Embroidery is done using thread and a ____.",
+      "sentence_hi": "कढ़ाई धागे और ____ की मदद से की जाती है।",
       "answer": "needle",
-      "sentence_hi": "कढ़ाई धागे और ______ का उपयोग करके की जाती है।",
       "answer_hi": "सुई"
     },
     {
-      "sentence": "The process of twisting fibres together to make thread is called ______.",
-      "answer": "spinning",
-      "sentence_hi": "धागा बनाने के लिए रेशों को एक साथ घुमाने की प्रक्रिया को ______ कहा जाता है।",
-      "answer_hi": "कताई"
+      "sentence": "The fibre obtained from a plant stem used for making bags and ropes is ____.",
+      "sentence_hi": "पौधे के तने से मिलने वाला रेशा जिससे बोरे और रस्सियाँ बनती हैं, ____ है।",
+      "answer": "jute",
+      "answer_hi": "जूट"
     },
     {
-      "sentence": "The process of crossing threads over and under each other is called ______.",
+      "sentence": "Pashmina wool comes from a goat found in ____.",
+      "sentence_hi": "पश्मीना ऊन ____ में पाई जाने वाली बकरी से मिलती है।",
+      "answer": "Ladakh",
+      "answer_hi": "लद्दाख"
+    },
+    {
+      "sentence": "The process of crossing threads over and under is called ____.",
+      "sentence_hi": "धागों को एक-दूसरे के ऊपर और नीचे से गुजारने की प्रक्रिया को ____ कहते हैं।",
       "answer": "weaving",
-      "sentence_hi": "एक-दूसरे के ऊपर और नीचे धागों को पार करने की प्रक्रिया को ______ कहा जाता है।",
-      "answer_hi": "बुनाई"
-    },
-    {
-      "sentence": "A ______ or spinning wheel helps to spin thread from cotton.",
-      "answer": "charkha",
-      "sentence_hi": "एक ______ या चरखा सूती धागा बनाने में मदद करता है।",
-      "answer_hi": "चरखा"
-    },
-    {
-      "sentence": "Silk comes from the ______ of the silk moth.",
-      "answer": "cocoon",
-      "sentence_hi": "रेशम रेशम के कीट के ______ से प्राप्त होता है।",
-      "answer_hi": "कोकून"
-    },
-    {
-      "sentence": "The tailorbird uses plant fibres or ______ silk to stitch its nest.",
-      "answer": "spider",
-      "sentence_hi": "दरज़ी पक्षी अपने घोंसले को सिलाई करने के लिए पौधों के रेशों या ______ के रेशम का उपयोग करता है।",
-      "answer_hi": "मकड़ी"
-    },
-    {
-      "sentence": "Khadi became a symbol of the ______ struggle.",
-      "answer": "freedom",
-      "sentence_hi": "खादी ______ संघर्ष का प्रतीक बन गई।",
-      "answer_hi": "मुझे आज़ादी दो"
-    },
-    {
-      "sentence": "Both natural and ______ fibres are used in clothing.",
-      "answer": "synthetic",
-      "sentence_hi": "कपड़ों में प्राकृतिक और ______ दोनों तरह के रेशों का इस्तेमाल किया जाता है।",
-      "answer_hi": "सिंथेटिक"
+      "answer_hi": "बुनाई (वीविंग)"
     }
   ],
-  "updated_at": "2026-12-22 09:53",
-  "title_hi": "कपड़े – चीज़ें कैसे बनती हैं"
+  "activities": [
+    {
+      "task": "True or False",
+      "task_hi": "सही या गलत बताइए",
+      "items": [
+        {
+          "left": "Khadi became a symbol of the freedom struggle.",
+          "left_hi": "खादी स्वतंत्रता आंदोलन का प्रतीक बनी।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "A loom is used for stitching buttons.",
+          "left_hi": "करघे का उपयोग बटन टाँकने के लिए किया जाता है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "The baya weaver makes a rough nest.",
+          "left_hi": "बया बुनकर पक्षी खुरदुरा घोंसला बनाता है।",
+          "right": "False (expert baya weavers make very fine nests)",
+          "right_hi": "गलत (कुशल बया पक्षी बहुत बारीक और सुंदर घोंसला बनाते हैं)"
+        },
+        {
+          "left": "Handloom weaving requires electricity.",
+          "left_hi": "हथकरघा बुनाई के लिए बिजली की आवश्यकता होती है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "Both natural and synthetic fibres are used in clothing.",
+          "left_hi": "कपड़े बनाने में प्राकृतिक और कृत्रिम दोनों रेशों का उपयोग होता है।",
+          "right": "True",
+          "right_hi": "सही"
+        }
+      ]
+    },
+    {
+      "task": "[Book] Life Cycle of a Silk Moth (Correct Sequence 1 to 6)",
+      "task_hi": "[किताब] रेशम के कीट का जीवन चक्र (सही क्रम 1 से 6)",
+      "items": [
+        {
+          "left": "Step 1",
+          "left_hi": "चरण 1",
+          "right": "Silk moth lays eggs.",
+          "right_hi": "रेशम का कीट अंडे देता है।"
+        },
+        {
+          "left": "Step 2",
+          "left_hi": "चरण 2",
+          "right": "Eggs hatch into tiny caterpillars.",
+          "right_hi": "अंडों से छोटे कैटरपिलर निकलते हैं।"
+        },
+        {
+          "left": "Step 3",
+          "left_hi": "चरण 3",
+          "right": "Caterpillars eat mulberry leaves and grow big.",
+          "right_hi": "कैटरपिलर शहतूत की पत्तियाँ खाकर बड़े होते हैं।"
+        },
+        {
+          "left": "Step 4",
+          "left_hi": "चरण 4",
+          "right": "Caterpillars spin cocoons around themselves.",
+          "right_hi": "कैटरपिलर अपने चारों ओर कोया बुनते हैं।"
+        },
+        {
+          "left": "Step 5",
+          "left_hi": "चरण 5",
+          "right": "Adult moth comes out of the cocoon.",
+          "right_hi": "कोये से वयस्क कीट बाहर निकलता है।"
+        },
+        {
+          "left": "Step 6",
+          "left_hi": "चरण 6",
+          "right": "The cycle begins again.",
+          "right_hi": "यह चक्र फिर से शुरू होता है।"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-22 12:27"
 }
