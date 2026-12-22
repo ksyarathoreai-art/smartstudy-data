@@ -10,52 +10,62 @@
     {
       "word": "Vocation",
       "meaning": "A strong feeling that you want to pursue a particular career.",
-      "hi": "किसी विशेष पेशे या काम को अपनाने की प्रबल इच्छा।"
+      "hi": "किसी विशेष पेशे या काम को अपनाने की प्रबल इच्छा।",
+      "word_hi": "व्यवसाय"
     },
     {
       "word": "Hawker",
       "meaning": "A person who offers goods for sale in the street.",
-      "hi": "सड़क पर घूम-घूमकर सामान बेचने वाला व्यक्ति।"
+      "hi": "सड़क पर घूम-घूमकर सामान बेचने वाला व्यक्ति।",
+      "word_hi": "feriwala"
     },
     {
       "word": "Lane",
       "meaning": "A narrow road.",
-      "hi": "एक संकरी सड़क या गली।"
+      "hi": "एक संकरी सड़क या गली।",
+      "word_hi": "गली"
     },
     {
       "word": "Bangles",
       "meaning": "Bracelets made of rigid material.",
-      "hi": "कड़े पदार्थ से बनी चूड़ियाँ।"
+      "hi": "कड़े पदार्थ से बनी चूड़ियाँ।",
+      "word_hi": "Peel"
     },
     {
       "word": "Spade",
       "meaning": "A tool for digging, with a broad metal blade and a long handle.",
-      "hi": "खुदाई करने का औज़ार, जिसमें चौड़ी धातु की पत्ती और लंबा हत्था होता है।"
+      "hi": "खुदाई करने का औज़ार, जिसमें चौड़ी धातु की पत्ती और लंबा हत्था होता है।",
+      "word_hi": "कुदाल"
     },
     {
       "word": "Digging",
       "meaning": "Breaking up or turning over the earth.",
-      "hi": "मिट्टी को खोदना या पलटना।"
+      "hi": "मिट्टी को खोदना या पलटना।",
+      "word_hi": "खोदने में"
     },
     {
       "word": "Lantern",
       "meaning": "A lamp enclosed in a metal frame with transparent panels.",
-      "hi": "धातु के ढाँचे और पारदर्शी पट्टियों से ढका हुआ दीपक।"
+      "hi": "धातु के ढाँचे और पारदर्शी पट्टियों से ढका हुआ दीपक।",
+      "word_hi": "लालटेन"
     },
     {
       "word": "Gardener",
       "meaning": "A person who works in a garden.",
-      "hi": "बगीचे में काम करने वाला व्यक्ति या माली।"
+      "hi": "बगीचे में काम करने वाला व्यक्ति या माली।",
+      "word_hi": "माली"
     },
     {
       "word": "Giant",
       "meaning": "An imaginary being of superhuman size.",
-      "hi": "बहुत बड़े आकार का काल्पनिक प्राणी।"
+      "hi": "बहुत बड़े आकार का काल्पनिक प्राणी।",
+      "word_hi": "Constellation name (optional)"
     },
     {
       "word": "Gong",
       "meaning": "A metal disc that produces a loud sound when hit with a small hammer.",
-      "hi": "धातु की गोल थाली, जिसे छोटे हथौड़े से मारने पर तेज़ आवाज़ निकलती है।"
+      "hi": "धातु की गोल थाली, जिसे छोटे हथौड़े से मारने पर तेज़ आवाज़ निकलती है।",
+      "word_hi": "गॉन्ग"
     },
     {
       "word": "Watchman",
@@ -72,22 +82,26 @@
     {
       "word": "Giant",
       "sentence": "We saw a giant statue in the park.",
-      "hi": "हमने पार्क में एक विशाल मूर्ति देखी।"
+      "hi": "हमने पार्क में एक विशाल मूर्ति देखी।",
+      "word_hi": "Constellation name (optional)"
     },
     {
       "word": "Gardener",
       "sentence": "The gardener waters the plants every day.",
-      "hi": "माली हर दिन पौधों को पानी देता है।"
+      "hi": "माली हर दिन पौधों को पानी देता है।",
+      "word_hi": "माली"
     },
     {
       "word": "Shadow",
       "sentence": "My shadow follows me out in the sun.",
-      "hi": "धूप में मेरी परछाईं मेरे साथ चलती है।"
+      "hi": "धूप में मेरी परछाईं मेरे साथ चलती है।",
+      "word_hi": "साया"
     },
     {
       "word": "Lane",
       "sentence": "The lane is very quiet in the morning.",
-      "hi": "सुबह के समय गली बहुत शांत रहती है।"
+      "hi": "सुबह के समय गली बहुत शांत रहती है।",
+      "word_hi": "गली"
     }
   ],
   "qa": [
@@ -172,24 +186,35 @@
   "blanks": [
     {
       "sentence": "The speaker in the poem is a young ____.",
-      "answer": "child"
+      "answer": "child",
+      "sentence_hi": "कविता में वक्ता एक युवा ____ है।",
+      "answer_hi": "बच्चा"
     },
     {
       "sentence": "The hawker cries, “Bangles, crystal ____!”",
-      "answer": "bangles"
+      "answer": "bangles",
+      "sentence_hi": "फेरीवाला चिल्लाता है, “चूड़ियाँ, क्रिस्टल ____!”",
+      "answer_hi": "चूड़ियाँ"
     },
     {
       "sentence": "The gardener digs the ground with his ____.",
-      "answer": "spade"
+      "answer": "spade",
+      "sentence_hi": "माली अपनी ____ से ज़मीन खोदता है।",
+      "answer_hi": "कुदाल"
     },
     {
       "sentence": "The street-lamp stands like a ____ with one red eye.",
-      "answer": "giant"
+      "answer": "giant",
+      "sentence_hi": "स्ट्रीट-लैंप एक लाल आँख वाले ____ की तरह खड़ा है।",
+      "answer_hi": "Constellation name (optional)"
     },
     {
       "sentence": "The watchman swings his ____ and walks.",
-      "answer": "lantern"
+      "answer": "lantern",
+      "sentence_hi": "चौकीदार अपनी ____ को हिलाता है और चलता है।",
+      "answer_hi": "लालटेन"
     }
   ],
-  "updated_at": "2026-12-21 09:53"
+  "updated_at": "2026-12-22 09:48",
+  "title_hi": "व्यवसाय"
 }
