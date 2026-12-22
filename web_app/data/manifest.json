@@ -1,5 +1,5 @@
 {
-  "version": "20261222124205",
+  "version": "20261222133315",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -344,11 +344,11 @@
           "category": "book",
           "title": "Some Unique Places",
           "file": "data/evs/ch06.json",
-          "updated_at": "2026-12-22 12:27",
+          "updated_at": "2026-12-22 13:33",
           "counts": {
             "shabdarth": 8,
             "vakya": 0,
-            "qa": 18,
+            "qa": 13,
             "mcq": 7,
             "blanks": 6,
             "poem": 0,
@@ -361,11 +361,11 @@
           "category": "book",
           "title": "Energy – How Things Work",
           "file": "data/evs/ch07.json",
-          "updated_at": "2026-12-22 12:27",
+          "updated_at": "2026-12-22 13:33",
           "counts": {
             "shabdarth": 8,
             "vakya": 0,
-            "qa": 16,
+            "qa": 13,
             "mcq": 7,
             "blanks": 7,
             "poem": 0,
@@ -378,11 +378,11 @@
           "category": "book",
           "title": "Clothes – How Things are Made",
           "file": "data/evs/ch08.json",
-          "updated_at": "2026-12-22 12:27",
+          "updated_at": "2026-12-22 13:33",
           "counts": {
             "shabdarth": 14,
             "vakya": 0,
-            "qa": 10,
+            "qa": 0,
             "mcq": 5,
             "blanks": 8,
             "poem": 0,
