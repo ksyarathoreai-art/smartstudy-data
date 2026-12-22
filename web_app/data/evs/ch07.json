@@ -4,236 +4,160 @@
   "class_name": "Class 5",
   "chapter_no": 7,
   "title": "Energy – How Things Work",
-  "summary": "Energy makes things move, light up, produce sound, do work and change temperature. Living things get energy from food. Vehicles use fuels such as petrol and diesel, while homes use cooking gas, wood or coal for cooking. Electricity is used to run many devices and machines. The Sun, wind and flowing water are clean sources of energy. Solar panels convert sunlight into electricity, windmills use wind to generate electricity, and fast-moving or falling water can generate electricity. We should use energy wisely and follow electrical safety rules.",
-  "summary_hi": "ऊर्जा से वस्तुएँ चलती हैं, प्रकाश देती हैं, आवाज़ पैदा करती हैं, काम करती हैं और तापमान बदलती हैं। जीवित प्राणियों को भोजन से ऊर्जा मिलती है। वाहन पेट्रोल और डीज़ल जैसे ईंधनों से चलते हैं। घरों में खाना पकाने के लिए गैस, लकड़ी या कोयले का उपयोग किया जाता है। बिजली से कई उपकरण और मशीनें चलती हैं। सूर्य, हवा और बहता पानी स्वच्छ ऊर्जा के स्रोत हैं। सौर पैनल सूर्य के प्रकाश को बिजली में बदलते हैं, पवनचक्कियाँ हवा से बिजली बनाती हैं और तेज़ बहता या गिरता पानी भी बिजली बनाने में काम आता है। हमें ऊर्जा का समझदारी से उपयोग करना चाहिए और बिजली से जुड़े सुरक्षा नियमों का पालन करना चाहिए।",
+  "title_hi": "ऊर्जा – चीज़ें कैसे काम करती हैं",
+  "summary": "Energy is the ability to do work—it makes things move, light up, produce sound, and change temperature. Living beings get energy from food, vehicles use fuels like petrol and diesel, and homes use cooking gas and electricity. Burning coal or wood causes air pollution, whereas the Sun, wind, and flowing water are clean sources of energy. We should save energy using LED bulbs, store and use energy wisely, and always follow electrical safety rules.",
+  "summary_hi": "ऊर्जा काम करने की क्षमता है—इससे वस्तुएँ चलती हैं, प्रकाश देती हैं, आवाज़ पैदा करती हैं और तापमान बदलती हैं। जीवित प्राणियों को भोजन से ऊर्जा मिलती है, वाहन पेट्रोल-डीज़ल जैसे ईंधन से चलते हैं और घरों में गैस व बिजली का उपयोग होता है। कोयला या लकड़ी जलाने से प्रदूषण होता है, जबकि सूर्य, हवा और बहता पानी स्वच्छ ऊर्जा के स्रोत हैं। हमें LED बल्बों से बिजली बचानी चाहिए, ऊर्जा का समझदारी से उपयोग करना चाहिए और बिजली की सुरक्षा के नियमों का पालन करना चाहिए।",
+  "poem": [],
   "shabdarth": [
     {
-      "word": "Energy",
-      "meaning": "The ability to do work or make things move or change.",
-      "hi": "ऊर्जा; काम करने या वस्तुओं में बदलाव लाने की क्षमता।",
-      "word_hi": "शक्ति"
+      "word": "Light Energy",
+      "word_hi": "प्रकाश ऊर्जा",
+      "meaning": "Energy that helps us see things, such as from the Sun or a bulb.",
+      "meaning_hi": "वह ऊर्जा जिससे हमें वस्तुएँ दिखाई देती हैं, जैसे सूर्य या बल्ब का प्रकाश।"
     },
     {
-      "word": "Source",
-      "meaning": "A place or thing from which something comes.",
-      "hi": "स्रोत; जहाँ से कोई चीज़ प्राप्त होती है।",
-      "word_hi": "स्रोत"
+      "word": "Heat Energy",
+      "word_hi": "ऊष्मा (गर्मी) ऊर्जा",
+      "meaning": "Energy that makes things warm or hot, such as sunlight or fire.",
+      "meaning_hi": "वह ऊर्जा जो वस्तुओं को गर्म करती है, जैसे धूप या आग।"
     },
     {
-      "word": "Fuel",
-      "meaning": "A substance used to produce heat or power.",
-      "hi": "ईंधन; जिससे गर्मी या शक्ति प्राप्त होती है।",
-      "word_hi": "ईंधन"
+      "word": "Sound Energy",
+      "word_hi": "ध्वनि ऊर्जा",
+      "meaning": "Energy produced when objects vibrate, such as a plucked rubber band guitar.",
+      "meaning_hi": "वस्तुओं में कंपन होने से पैदा होने वाली ऊर्जा, जैसे रबर बैंड गिटार की आवाज़।"
     },
     {
-      "word": "Electricity",
-      "meaning": "A form of energy used to operate devices and machines.",
-      "hi": "बिजली; उपकरणों और मशीनों को चलाने वाली ऊर्जा।",
-      "word_hi": "बिजली"
+      "word": "Electrical Energy",
+      "word_hi": "विद्युत (बिजली) ऊर्जा",
+      "meaning": "Energy that runs fans, lights, machines, and household appliances.",
+      "meaning_hi": "वह ऊर्जा जिससे पंखे, बल्ब, मशीनें और घरेलू उपकरण चलते हैं।"
     },
     {
-      "word": "Pollution",
-      "meaning": "The presence of harmful substances in the environment.",
-      "hi": "प्रदूषण; पर्यावरण में हानिकारक पदार्थों का होना।",
-      "word_hi": "प्रदूषण"
+      "word": "Chemical Energy",
+      "word_hi": "रासायनिक ऊर्जा",
+      "meaning": "Energy stored in food, fuels, and batteries.",
+      "meaning_hi": "भोजन, ईंधन और बैटरी के अंदर संचित ऊर्जा।"
     },
     {
-      "word": "Vibrate",
-      "meaning": "To move quickly back and forth.",
-      "hi": "कंपन करना; तेज़ी से आगे-पीछे हिलना।",
-      "word_hi": "वाइब्रेट करें"
+      "word": "Mechanical Energy",
+      "word_hi": "यांत्रिक ऊर्जा",
+      "meaning": "Energy related to movement and working of objects or machines.",
+      "meaning_hi": "वस्तुओं या मशीनों की गति और कार्य से जुड़ी ऊर्जा।"
     },
     {
-      "word": "Renewable",
-      "meaning": "Able to be naturally replaced.",
-      "hi": "नवीकरणीय; जो प्राकृतिक रूप से फिर से उपलब्ध हो सके।",
-      "word_hi": "नवीनीकरण"
+      "word": "Kinetic Energy",
+      "word_hi": "गतिज ऊर्जा",
+      "meaning": "Energy that comes from movement, such as a moving fan or flowing water.",
+      "meaning_hi": "गति के कारण प्राप्त होने वाली ऊर्जा, जैसे चलता पंखा या बहता पानी।"
     },
     {
-      "word": "Efficient",
-      "meaning": "Working well without wasting much energy.",
-      "hi": "कुशल; कम ऊर्जा खर्च करके अच्छा काम करने वाला।",
-      "word_hi": "कार्य-कुशल"
-    },
-    {
-      "word": "Kinetic energy",
-      "meaning": "The energy of a moving object.",
-      "hi": "गतिज ऊर्जा; गति के कारण प्राप्त ऊर्जा।",
-      "word_hi": "गतिज ऊर्जा"
-    },
-    {
-      "word": "Clean energy",
-      "meaning": "Energy that causes little or no pollution.",
-      "hi": "स्वच्छ ऊर्जा; जिससे बहुत कम या बिल्कुल प्रदूषण न हो।",
-      "word_hi": "स्वच्छ ऊर्जा"
+      "word": "Clean Energy",
+      "word_hi": "स्वच्छ ऊर्जा",
+      "meaning": "Energy from natural sources like the Sun, wind, and water that does not cause pollution.",
+      "meaning_hi": "सूर्य, हवा और पानी जैसे प्राकृतिक स्रोतों से मिलने वाली ऊर्जा जो प्रदूषण नहीं फैलाती।"
     }
   ],
-  "vakya": [
-    {
-      "word": "Energy",
-      "sentence": "Energy helps us do work.",
-      "hi": "ऊर्जा हमें काम करने में मदद करती है।",
-      "word_hi": "शक्ति"
-    },
-    {
-      "word": "Fuel",
-      "sentence": "Petrol and diesel are fuels used by vehicles.",
-      "hi": "पेट्रोल और डीज़ल वाहनों में उपयोग होने वाले ईंधन हैं।",
-      "word_hi": "ईंधन"
-    },
-    {
-      "word": "Electricity",
-      "sentence": "A fan uses electricity to move air.",
-      "hi": "पंखा हवा चलाने के लिए बिजली का उपयोग करता है।",
-      "word_hi": "बिजली"
-    },
-    {
-      "word": "Solar panel",
-      "sentence": "A solar panel converts sunlight into electricity.",
-      "hi": "सौर पैनल सूर्य के प्रकाश को बिजली में बदलता है।",
-      "word_hi": "सौर पैनल"
-    },
-    {
-      "word": "Wind",
-      "sentence": "Wind can turn a windmill to generate electricity.",
-      "hi": "हवा पवनचक्की को घुमाकर बिजली बनाने में मदद कर सकती है।",
-      "word_hi": "पवन"
-    },
-    {
-      "word": "Pollution",
-      "sentence": "Burning coal can cause air pollution.",
-      "hi": "कोयला जलाने से वायु प्रदूषण हो सकता है।",
-      "word_hi": "प्रदूषण"
-    }
-  ],
+  "vakya": [],
   "qa": [
     {
+      "q": "Name the device that changes sunlight into electricity.",
+      "q_hi": "उस उपकरण का नाम बताइए जो सूर्य के प्रकाश को बिजली में बदलता है।",
+      "a": "Solar panel.",
+      "a_hi": "सौर पैनल (सोलर पैनल)।"
+    },
+    {
+      "q": "Name one source of energy that does not cause pollution.",
+      "q_hi": "ऊर्जा के एक ऐसे स्रोत का नाम बताइए जो प्रदूषण नहीं फैलाता।",
+      "a": "Wind energy (also solar energy and water energy).",
+      "a_hi": "पवन ऊर्जा (सौर ऊर्जा और जल ऊर्जा भी)।"
+    },
+    {
+      "q": "Which source of energy is used by living beings?",
+      "q_hi": "जीवित प्राणियों द्वारा ऊर्जा का कौन-सा स्रोत उपयोग किया जाता है?",
+      "a": "Food.",
+      "a_hi": "भोजन।"
+    },
+    {
+      "q": "What type of energy comes from movement?",
+      "q_hi": "गति (चलने-फिरने) से किस प्रकार की ऊर्जा मिलती है?",
+      "a": "Kinetic energy.",
+      "a_hi": "गतिज ऊर्जा (काइनेटिक एनर्जी)।"
+    },
+    {
+      "q": "Name the animals that help keep houses warm in Ladakh.",
+      "q_hi": "लद्दाख में घरों को गर्म रखने में कौन-से जानवर मदद करते हैं?",
+      "a": "Cattle (kept on the ground floor so their body heat warms the rooms above).",
+      "a_hi": "मवेशी (इन्हें निचली मंज़िल पर रखा जाता है ताकि उनके शरीर की गर्मी ऊपर के कमरों को गर्म रखे)।"
+    },
+    {
       "q": "What is energy?",
-      "a": "Energy is what makes things move, light up, produce sound, do work and change temperature.",
-      "hi": "ऊर्जा वह है जिससे वस्तुएँ चलती हैं, प्रकाश देती हैं, आवाज़ पैदा करती हैं, काम करती हैं और तापमान बदलती हैं।",
       "q_hi": "ऊर्जा क्या है?",
-      "a_hi": "ऊर्जा वह है जिससे वस्तुएँ चलती हैं, प्रकाश देती हैं, आवाज़ पैदा करती हैं, काम करती हैं और तापमान बदलती हैं।"
-    },
-    {
-      "q": "Why do living things need energy?",
-      "a": "Living things need energy to move, grow, find food and do their activities.",
-      "hi": "जीवित प्राणियों को चलने, बढ़ने, भोजन खोजने और अपनी गतिविधियाँ करने के लिए ऊर्जा चाहिए।",
-      "q_hi": "जीवित प्राणियों को ऊर्जा की आवश्यकता क्यों होती है?",
-      "a_hi": "जीवित प्राणियों को चलने, बढ़ने, भोजन खोजने और अपनी गतिविधियाँ करने के लिए ऊर्जा चाहिए।"
-    },
-    {
-      "q": "What is the source of energy for humans and animals?",
-      "a": "Food is a source of energy for humans and animals.",
-      "hi": "भोजन मनुष्यों और जानवरों के लिए ऊर्जा का स्रोत है।",
-      "q_hi": "मनुष्यों और जानवरों के लिए ऊर्जा का स्रोत क्या है?",
-      "a_hi": "भोजन मनुष्यों और जानवरों के लिए ऊर्जा का स्रोत है।"
-    },
-    {
-      "q": "Which fuels are used by vehicles?",
-      "a": "Petrol and diesel are commonly used as fuels by vehicles.",
-      "hi": "वाहनों में आमतौर पर पेट्रोल और डीज़ल ईंधन के रूप में उपयोग होते हैं।",
-      "q_hi": "गाड़ियों में कौन-से ईंधन का इस्तेमाल किया जाता है?",
-      "a_hi": "वाहनों में आमतौर पर पेट्रोल और डीज़ल ईंधन के रूप में उपयोग होते हैं।"
-    },
-    {
-      "q": "Name two fuels used for cooking.",
-      "a": "Cooking gas and wood are two fuels used for cooking.",
-      "hi": "खाना पकाने के लिए उपयोग होने वाले दो ईंधन रसोई गैस और लकड़ी हैं।",
-      "q_hi": "खाना पकाने के लिए इस्तेमाल किए जाने वाले दो ईंधनों के नाम बताएँ।",
-      "a_hi": "खाना पकाने के लिए उपयोग होने वाले दो ईंधन रसोई गैस और लकड़ी हैं।"
-    },
-    {
-      "q": "Why should wood and coal be used carefully?",
-      "a": "Burning wood or coal creates smoke and pollution.",
-      "hi": "लकड़ी या कोयला जलाने से धुआँ और प्रदूषण होता है, इसलिए इनका सावधानी से उपयोग करना चाहिए।",
-      "q_hi": "लकड़ी और कोयले का सावधानी से इस्तेमाल क्यों किया जाना चाहिए?",
-      "a_hi": "लकड़ी या कोयला जलाने से धुआँ और प्रदूषण होता है, इसलिए इनका सावधानी से उपयोग करना चाहिए।"
-    },
-    {
-      "q": "How does a rubber-band guitar produce sound?",
-      "a": "Plucking the rubber bands makes them vibrate and produce sound.",
-      "hi": "रबर बैंड को खींचकर छोड़ने से उनमें कंपन होता है और आवाज़ पैदा होती है।",
-      "q_hi": "रबर-बैंड गिटार कैसे ध्वनि पैदा करता है?",
-      "a_hi": "रबर बैंड को खींचकर छोड़ने से उनमें कंपन होता है और आवाज़ पैदा होती है।"
-    },
-    {
-      "q": "What happens to water kept in sunlight?",
-      "a": "Water kept in sunlight becomes warmer because the Sun heats it.",
-      "hi": "धूप में रखा पानी गर्म हो जाता है क्योंकि सूर्य उसे गर्म करता है।",
-      "q_hi": "धूप में रखे पानी का क्या होता है?",
-      "a_hi": "धूप में रखा पानी गर्म हो जाता है क्योंकि सूर्य उसे गर्म करता है।"
-    },
-    {
-      "q": "How do solar panels generate electricity?",
-      "a": "Solar panels capture sunlight and convert it into electricity.",
-      "hi": "सौर पैनल सूर्य के प्रकाश को ग्रहण करके उसे बिजली में बदलते हैं।",
-      "q_hi": "सोलर पैनल बिजली कैसे पैदा करते हैं?",
-      "a_hi": "सौर पैनल सूर्य के प्रकाश को ग्रहण करके उसे बिजली में बदलते हैं।"
-    },
-    {
-      "q": "How can wind be used to generate electricity?",
-      "a": "Wind turns windmills, which are used to generate electricity.",
-      "hi": "हवा पवनचक्कियों को घुमाती है, जिनसे बिजली बनाई जाती है।",
-      "q_hi": "बिजली पैदा करने के लिए हवा का इस्तेमाल कैसे किया जा सकता है?",
-      "a_hi": "हवा पवनचक्कियों को घुमाती है, जिनसे बिजली बनाई जाती है।"
-    },
-    {
-      "q": "How can flowing water generate electricity?",
-      "a": "Fast-moving rivers or falling water can be used to generate electricity.",
-      "hi": "तेज़ बहती नदियों या गिरते पानी से बिजली बनाई जा सकती है।",
-      "q_hi": "बहता हुआ पानी बिजली कैसे पैदा कर सकता है?",
-      "a_hi": "तेज़ बहती नदियों या गिरते पानी से बिजली बनाई जा सकती है।"
-    },
-    {
-      "q": "What is clean energy?",
-      "a": "Energy generated from natural sources such as the Sun, wind and water, which does not pollute the planet with smoke or waste, is called clean energy.",
-      "hi": "सूर्य, हवा और पानी जैसे प्राकृतिक स्रोतों से मिलने वाली ऐसी ऊर्जा, जो धुएँ या कचरे से प्रदूषण नहीं फैलाती, स्वच्छ ऊर्जा कहलाती है।",
-      "q_hi": "स्वच्छ ऊर्जा क्या है?",
-      "a_hi": "सूर्य, हवा और पानी जैसे प्राकृतिक स्रोतों से मिलने वाली ऐसी ऊर्जा, जो धुएँ या कचरे से प्रदूषण नहीं फैलाती, स्वच्छ ऊर्जा कहलाती है।"
+      "a": "Energy is the ability to do work. It helps things move, light up, make sound, or become warm and cold.",
+      "a_hi": "ऊर्जा काम करने की क्षमता है। यह चीज़ों को चलाने, प्रकाश देने, आवाज़ पैदा करने तथा गर्म या ठंडा करने में मदद करती है।"
     },
     {
       "q": "Why are LED bulbs better than old bulbs?",
-      "a": "LED bulbs use less electricity to give the same amount of light.",
-      "hi": "LED बल्ब उतनी ही रोशनी देने के लिए कम बिजली का उपयोग करते हैं।",
-      "q_hi": "LED बल्ब पुराने बल्बों से बेहतर क्यों हैं?",
-      "a_hi": "LED बल्ब उतनी ही रोशनी देने के लिए कम बिजली का उपयोग करते हैं।"
+      "q_hi": "LED बल्ब पुराने बल्बों से बेहतर क्यों होते हैं?",
+      "a": "LED bulbs are energy efficient. They use less electricity to give the same amount of light, saving power and money.",
+      "a_hi": "LED बल्ब ऊर्जा की बचत करते हैं। वे उतनी ही रोशनी देने के लिए कम बिजली खर्च करते हैं, जिससे बिजली और पैसे दोनों बचते हैं।"
     },
     {
-      "q": "Write one simple way to save energy at home.",
-      "a": "Switch off lights, fans and chargers when they are not in use.",
-      "hi": "जब लाइट, पंखे और चार्जर उपयोग में न हों, तो उन्हें बंद कर दें।",
-      "q_hi": "घर पर ऊर्जा बचाने का एक आसान तरीका लिखें।",
-      "a_hi": "जब लाइट, पंखे और चार्जर उपयोग में न हों, तो उन्हें बंद कर दें।"
+      "q": "Name simple ways to save energy at home.",
+      "q_hi": "घर पर ऊर्जा बचाने के सरल उपाय बताइए।",
+      "a": "Switch off lights, fans, and chargers when not in use, and dry clothes in the sunlight.",
+      "a_hi": "उपयोग में न होने पर लाइट, पंखे और चार्जर बंद कर दें, और कपड़ों को धूप में सुखाएँ।"
     },
     {
       "q": "How is electricity generated?",
-      "a": "Electricity can be generated using energy from sources such as water, wind, sunlight and fuel.",
-      "hi": "पानी, हवा, सूर्य के प्रकाश और ईंधन जैसे स्रोतों की ऊर्जा से बिजली बनाई जा सकती है।",
-      "q_hi": "बिजली कैसे पैदा की जाती है?",
-      "a_hi": "पानी, हवा, सूर्य के प्रकाश और ईंधन जैसे स्रोतों की ऊर्जा से बिजली बनाई जा सकती है।"
+      "q_hi": "बिजली कैसे बनाई जाती है?",
+      "a": "Electricity is generated by using energy from sources like water, wind, sunlight, and fuel.",
+      "a_hi": "बिजली पानी, हवा, सूर्य के प्रकाश और ईंधन जैसे स्रोतों की ऊर्जा का उपयोग करके बनाई जाती है।"
     },
     {
       "q": "Why is it better to use solar or wind energy instead of coal energy?",
-      "a": "Solar and wind energy are clean sources of energy and cause less pollution than burning coal.",
-      "hi": "सौर और पवन ऊर्जा स्वच्छ ऊर्जा के स्रोत हैं और कोयला जलाने की तुलना में कम प्रदूषण करती हैं।",
-      "q_hi": "कोयला ऊर्जा के बजाय सौर या पवन ऊर्जा का इस्तेमाल करना क्यों बेहतर है?",
-      "a_hi": "सौर और पवन ऊर्जा स्वच्छ ऊर्जा के स्रोत हैं और कोयला जलाने की तुलना में कम प्रदूषण करती हैं।"
+      "q_hi": "कोयले की ऊर्जा के बजाय सौर या पवन ऊर्जा का उपयोग करना क्यों बेहतर है?",
+      "a": "It is better to use solar or wind energy instead of coal energy because they do not cause pollution and are clean sources of energy.",
+      "a_hi": "कोयले के बजाय सौर या पवन ऊर्जा का उपयोग करना इसलिए बेहतर है क्योंकि इनसे प्रदूषण नहीं होता और ये स्वच्छ ऊर्जा के स्रोत हैं।"
     },
     {
-      "q": "Which animal helps keep houses warm in Ladakh and other cold regions mentioned in the chapter?",
-      "a": "Cattle are kept on the ground floor, and their body heat helps keep the rooms warm.",
-      "hi": "मवेशियों को घर की निचली मंज़िल पर रखा जाता है और उनके शरीर की गर्मी कमरों को गर्म रखने में मदद करती है।",
-      "q_hi": "लद्दाख और अध्याय में बताए गए अन्य ठंडे क्षेत्रों में घरों को गर्म रखने में कौन-सा जानवर मदद करता है?",
-      "a_hi": "मवेशियों को घर की निचली मंज़िल पर रखा जाता है और उनके शरीर की गर्मी कमरों को गर्म रखने में मदद करती है।"
+      "q": "What happens when you use a thinner and thicker rubber band? Do they sound different?",
+      "q_hi": "पतले और मोटे रबर बैंड का उपयोग करने पर क्या होता है? क्या उनकी आवाज़ अलग होती है?",
+      "a": "Yes, they sound different. A thinner rubber band vibrates more easily when plucked and produces a higher sound, while a thicker rubber band produces a lower sound.",
+      "a_hi": "हाँ, उनकी आवाज़ अलग होती है। पतला रबर बैंड खींचकर छोड़ने पर आसानी से कंपन करता है और ऊँची (पतली) आवाज़ निकालता है, जबकि मोटा रबर बैंड नीची (भारी) आवाज़ निकालता है।"
     },
     {
-      "q": "What is kinetic energy?",
-      "a": "Kinetic energy is the energy of a moving object.",
-      "hi": "गतिज ऊर्जा किसी गतिशील वस्तु की ऊर्जा होती है।",
-      "q_hi": "गतिज ऊर्जा क्या है?",
-      "a_hi": "गतिज ऊर्जा किसी गतिशील वस्तु की ऊर्जा होती है।"
+      "q": "Can you think of more examples where we use the Sun, the wind, or flowing water?",
+      "q_hi": "क्या आप ऐसे और उदाहरण बता सकते हैं जहाँ हम सूर्य, हवा या बहते पानी का उपयोग करते हैं?",
+      "a": "1. The Sun: We use sunlight to dry clothes and papads, generate electricity through solar panels, and run solar cookers and solar heaters.\n2. The Wind: We use wind for sailing boats, flying kites, and generating electricity with windmills.\n3. Flowing Water: We use flowing water to generate hydroelectricity and run water mills to grind grains.",
+      "a_hi": "1. सूर्य: हम धूप का उपयोग कपड़े और पापड़ सुखाने, सौर पैनल से बिजली बनाने तथा सोलर कुकर व हीटर चलाने में करते हैं।\n2. हवा: हम हवा का उपयोग नाव चलाने, पतंग उड़ाने और पवनचक्की से बिजली बनाने में करते हैं।\n3. बहता पानी: हम बहते पानी का उपयोग जलविद्युत (बिजली) बनाने और अनाज पीसने की पनचक्की चलाने में करते हैं।"
+    },
+    {
+      "q": "What would your day be like if there was no electricity at all?",
+      "q_hi": "यदि बिल्कुल भी बिजली न हो, तो आपका दिन कैसा होगा?",
+      "a": "Electricity makes our daily life easy and comfortable. Without electricity, lights, fans, coolers, refrigerators, televisions, and mobile chargers would not work. Homes would be dark at night and very hot in summer, food would spoil quickly, and machines in schools and factories would stop working.",
+      "a_hi": "बिजली हमारे दैनिक जीवन को आसान और आरामदायक बनाती है। बिजली के बिना लाइट, पंखे, कूलर, फ्रिज, टीवी और मोबाइल चार्जर नहीं चलेंगे। रात में अंधेरा रहेगा, गर्मी में बहुत परेशानी होगी, खाना जल्दी खराब हो जाएगा और स्कूलों व कारखानों की मशीनें बंद हो जाएँगी।"
+    },
+    {
+      "q": "[Book] Write five safety rules for the safe use of electricity.",
+      "q_hi": "[किताब] बिजली के सुरक्षित उपयोग के पाँच नियम लिखिए।",
+      "a": "1. Do not touch wires or parts of electrical devices when they are plugged in.\n2. Do not put fingers, pens, or sticks into electrical sockets.\n3. If you see broken wires or fallen electric poles, stay away and tell an adult immediately.\n4. Do not play near electric boxes or transformers.\n5. Never try to fix unsafe electrical things yourself; always tell an adult.",
+      "a_hi": "1. जब बिजली के उपकरण प्लग में लगे हों, तो उनके तारों या हिस्सों को न छुएँ।\n2. बिजली के सॉकेट में उँगली, पेन या लकड़ी न डालें।\n3. टूटे हुए तार या गिरे बिजली के खंभे दिखें तो दूर रहें और तुरंत बड़ों को बताएँ।\n4. बिजली के बक्सों या ट्रांसफॉर्मर के पास न खेलें।\n5. कोई भी असुरक्षित बिजली का उपकरण खुद ठीक न करें; हमेशा बड़ों को बताएँ।"
+    },
+    {
+      "q": "[Book] How do our body and batteries store energy for future use?",
+      "q_hi": "[किताब] हमारा शरीर और बैटरियाँ भविष्य के उपयोग के लिए ऊर्जा कैसे संचित करती हैं?",
+      "a": "Our body stores energy from food so we can still walk or run even if we skip a meal. Similarly, batteries contain stored energy that powers devices like torches and toys.",
+      "a_hi": "हमारा शरीर भोजन से ऊर्जा संचित करके रखता है ताकि एक समय का खाना छूटने पर भी हम चल-फिर सकें। इसी तरह बैटरियों में संचित ऊर्जा होती है जिससे टॉर्च और खिलौने चलते हैं।"
+    },
+    {
+      "q": "[Book] What is Vaastu Shastra and how does it help save energy?",
+      "q_hi": "[किताब] वास्तु शास्त्र क्या है और यह ऊर्जा बचाने में कैसे मदद करता है?",
+      "a": "Vaastu Shastra is the ancient Indian system of design and architecture. It guides the placement of rooms, doors, windows, and courtyards to make the best use of natural sunlight, wind, and heat, reducing electricity use.",
+      "a_hi": "वास्तु शास्त्र भवन निर्माण की प्राचीन भारतीय प्रणाली है। यह कमरों, दरवाज़ों, खिड़कियों और आँगन की सही दिशा तय करके प्राकृतिक धूप, हवा और गर्मी का बेहतर उपयोग करने तथा बिजली बचाने में मदद करता है।"
     }
   ],
+  "essays": [],
   "mcq": [
     {
       "q": "Which source of energy gives us heat and light?",
@@ -241,7 +165,7 @@
         "Moon",
         "Sun",
         "Stars",
-        "Coal"
+        "Wind"
       ],
       "answer_index": 1
     },
@@ -251,17 +175,17 @@
         "It freezes",
         "It dries",
         "It melts",
-        "It becomes heavier"
+        "It burns"
       ],
       "answer_index": 1
     },
     {
-      "q": "Which fuel creates smoke and pollution when burnt?",
+      "q": "Choose the fuel that creates smoke and pollution on burning:",
       "options": [
         "Solar energy",
         "Wind energy",
         "Coal",
-        "Sunlight"
+        "Water"
       ],
       "answer_index": 2
     },
@@ -276,7 +200,7 @@
       "answer_index": 2
     },
     {
-      "q": "Which energy source was used by ancient ships to travel across the sea?",
+      "q": "Select the energy source used in ancient ships to travel across the sea:",
       "options": [
         "Coal",
         "Wind",
@@ -286,98 +210,149 @@
       "answer_index": 1
     },
     {
-      "q": "Which device changes sunlight into electricity?",
+      "q": "Find out the non-renewable sources of energy:",
       "options": [
-        "Fan",
-        "Solar panel",
-        "Battery",
-        "Water wheel"
+        "Coal",
+        "Diesel",
+        "Petrol",
+        "All of these"
       ],
-      "answer_index": 1
+      "answer_index": 3
     },
     {
-      "q": "Which of these is a source of energy for living beings?",
+      "q": "[Book] Which ancient Indian system plans buildings to make the best use of sunlight and wind?",
       "options": [
-        "Food",
-        "Plastic",
-        "Glass",
-        "Sand"
+        "Vaastu Shastra",
+        "Botany",
+        "Geography",
+        "Astronomy"
       ],
       "answer_index": 0
-    },
-    {
-      "q": "What type of energy is possessed by a moving object?",
-      "options": [
-        "Sound energy",
-        "Heat energy",
-        "Kinetic energy",
-        "Light energy"
-      ],
-      "answer_index": 2
     }
   ],
   "blanks": [
     {
       "sentence": "The main source of energy on Earth is the ____.",
-      "answer": "Sun",
       "sentence_hi": "पृथ्वी पर ऊर्जा का मुख्य स्रोत ____ है।",
-      "answer_hi": "रविवार"
+      "answer": "Sun",
+      "answer_hi": "सूर्य"
     },
     {
       "sentence": "We get energy from the ____ we eat.",
+      "sentence_hi": "हम जो ____ खाते हैं, उससे हमें ऊर्जा मिलती है।",
       "answer": "food",
-      "sentence_hi": "हमें ऊर्जा ____ से मिलती है, जो हम खाते हैं।",
       "answer_hi": "भोजन"
     },
     {
-      "sentence": "Plucking the rubber bands of a guitar produces ____.",
+      "sentence": "A rubber band in a guitar produces ____.",
+      "sentence_hi": "गिटार में रबर बैंड ____ पैदा करता है।",
       "answer": "sound",
-      "sentence_hi": "गिटार की रबर की डोरियों को छेड़कर ____ पैदा किया जाता है।",
-      "answer_hi": "आवाज"
+      "answer_hi": "ध्वनि (आवाज़)"
     },
     {
-      "sentence": "A water wheel moves using ____ water.",
-      "answer": "flowing",
-      "sentence_hi": "एक पानी का पहिया ____ पानी का उपयोग करके चलता है।",
-      "answer_hi": "बहता हुआ"
+      "sentence": "A water wheel moves using flowing ____.",
+      "sentence_hi": "वाटर व्हील (पनचक्की) बहते ____ से घूमता है।",
+      "answer": "water",
+      "answer_hi": "पानी"
     },
     {
-      "sentence": "A solar panel converts sunlight into ____.",
+      "sentence": "Solar panels convert sunlight into ____.",
+      "sentence_hi": "सौर पैनल सूर्य के प्रकाश को ____ में बदलते हैं।",
       "answer": "electricity",
-      "sentence_hi": "एक सोलर पैनल सूर्य के प्रकाश को ____ में बदलता है।",
-      "answer_hi": "विद्युत"
+      "answer_hi": "बिजली"
     },
     {
       "sentence": "A moving fan uses ____ energy.",
+      "sentence_hi": "चलता हुआ पंखा ____ ऊर्जा का उपयोग करता है।",
       "answer": "kinetic",
-      "sentence_hi": "चल रहा पंखा ____ ऊर्जा का उपयोग करता है।",
-      "answer_hi": "गतिज"
+      "answer_hi": "गतिज (काइनेटिक)"
     },
     {
       "sentence": "The energy stored in petrol and diesel is called ____ energy.",
+      "sentence_hi": "पेट्रोल और डीज़ल में संचित ऊर्जा को ____ ऊर्जा कहते हैं।",
       "answer": "fuel",
-      "sentence_hi": "पेट्रोल और डीजल में संग्रहित ऊर्जा को ____ ऊर्जा कहा जाता है।",
       "answer_hi": "ईंधन"
-    },
-    {
-      "sentence": "The oil in a diya acts as a ____.",
-      "answer": "fuel",
-      "sentence_hi": "दीये में मौजूद तेल ____ का काम करता है।",
-      "answer_hi": "ईंधन"
-    },
-    {
-      "sentence": "Wind, water and the Sun are sources of ____ energy.",
-      "answer": "clean",
-      "sentence_hi": "हवा, पानी और सूर्य ____ ऊर्जा के स्रोत हैं।",
-      "answer_hi": "स्वच्छ"
-    },
-    {
-      "sentence": "LED bulbs use ____ electricity than incandescent bulbs.",
-      "answer": "less",
-      "sentence_hi": "LED बल्ब, इंकैन्डेसेंट बल्बों की तुलना में ____ बिजली का इस्तेमाल करते हैं।",
-      "answer_hi": "कम"
     }
   ],
-  "updated_at": "2026-12-22 09:51",
-  "title_hi": "ऊर्जा – चीज़ें कैसे काम करती हैं"
+  "activities": [
+    {
+      "task": "True or False",
+      "task_hi": "सही या गलत बताइए",
+      "items": [
+        {
+          "left": "Energy is only needed when we play.",
+          "left_hi": "ऊर्जा की आवश्यकता केवल खेलते समय होती है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "A water wheel uses electricity to turn.",
+          "left_hi": "वाटर व्हील घूमने के लिए बिजली का उपयोग करता है।",
+          "right": "False (it turns using flowing water)",
+          "right_hi": "गलत (यह बहते पानी से घूमता है)"
+        },
+        {
+          "left": "Wind energy can be used to produce electricity.",
+          "left_hi": "पवन ऊर्जा का उपयोग बिजली बनाने के लिए किया जा सकता है।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "Coal is a source of clean energy.",
+          "left_hi": "कोयला स्वच्छ ऊर्जा का स्रोत है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "The Sun is the biggest source of energy on Earth.",
+          "left_hi": "सूर्य पृथ्वी पर ऊर्जा का सबसे बड़ा स्रोत है।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "Food does not give us energy.",
+          "left_hi": "भोजन हमें ऊर्जा नहीं देता है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "Solar panels convert sunlight into electricity.",
+          "left_hi": "सौर पैनल सूर्य के प्रकाश को बिजली में बदलते हैं।",
+          "right": "True",
+          "right_hi": "सही"
+        }
+      ]
+    },
+    {
+      "task": "Circle the Odd One Out",
+      "task_hi": "बेमेल शब्द चुनिए",
+      "items": [
+        {
+          "left": "Solar panel, Windmill, Battery, Coal",
+          "left_hi": "सौर पैनल, पवनचक्की, बैटरी, कोयला",
+          "right": "Coal (polluting non-renewable fuel; others are clean/electrical sources)",
+          "right_hi": "कोयला (प्रदूषण फैलाने वाला ईंधन; बाकी स्वच्छ या विद्युत स्रोत हैं)"
+        },
+        {
+          "left": "Jumping, Running, Eating, Sleeping",
+          "left_hi": "कूदना, दौड़ना, खाना, सोना",
+          "right": "Sleeping (resting state; others are active physical movements)",
+          "right_hi": "सोना (विश्राम की अवस्था; बाकी सक्रिय गतिविधियाँ हैं)"
+        },
+        {
+          "left": "Light, Heat, Sound, Drum",
+          "left_hi": "प्रकाश, ऊष्मा, ध्वनि, ढोल (ड्रम)",
+          "right": "Drum (an object/instrument; others are forms of energy)",
+          "right_hi": "ढोल (एक वस्तु/वाद्य; बाकी ऊर्जा के रूप हैं)"
+        },
+        {
+          "left": "Sun, Wind, Cooler, Windmill",
+          "left_hi": "सूर्य, हवा, कूलर, पवनचक्की",
+          "right": "Cooler (uses electricity; others relate to natural/clean energy)",
+          "right_hi": "कूलर (बिजली से चलता है; बाकी प्राकृतिक ऊर्जा से जुड़े हैं)"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-22 12:27"
 }
