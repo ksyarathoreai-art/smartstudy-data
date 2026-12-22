@@ -4,136 +4,199 @@
   "class_name": "Class 5",
   "chapter_no": 9,
   "title": "Vocation",
-  "summary": "The poem describes a young child who wishes to do the work of three people: a hawker, a gardener and a watchman. The child admires the hawker because he can walk freely along the road, the gardener because he can dig in the garden without being stopped, and the watchman because he walks through the streets at night. The child imagines the freedom and independence enjoyed by these workers.",
-  "summary_hi": "यह कविता एक छोटे बच्चे के बारे में है जो तीन लोगों—फेरीवाले, माली और चौकीदार—का काम करना चाहता है। बच्चा फेरीवाले को पसंद करता है क्योंकि वह सड़क पर स्वतंत्र रूप से घूमता है। उसे माली अच्छा लगता है क्योंकि वह बगीचे में खुदाई करता है और कोई उसे नहीं रोकता। वह चौकीदार को भी पसंद करता है क्योंकि वह रात में सड़कों पर घूमता रहता है। बच्चा इन लोगों की स्वतंत्रता की कल्पना करता है।",
+  "title_hi": "व्यवसाय / पेशा",
+  "summary": "Written by Rabindranath Tagore, this poem describes a young child who watches three workers at different times of the day—a hawker in the morning, a gardener in the afternoon, and a watchman at night. The child admires their freedom and independence and wishes to live and work freely like them without strict rules or schedules.",
+  "summary_hi": "रवींद्रनाथ टैगोर द्वारा लिखित यह कविता एक छोटे बच्चे के बारे में है जो दिन के अलग-अलग समय पर तीन कामगारों को देखता है—सुबह फेरीवाले को, दोपहर में माली को और रात में चौकीदार को। बच्चा उनकी स्वतंत्रता और आज़ादी को पसंद करता है और बिना किसी सख़्त नियम या समय-सारणी के उन्हीं की तरह स्वतंत्र जीवन जीने की इच्छा रखता है।",
+  "poem": [
+    {
+      "text": "When the gong sounds ten in the morning and I walk to school by our lane,",
+      "hi": "जब सुबह दस बजे घंटा बजता है और मैं अपनी गली से स्कूल जाता हूँ,"
+    },
+    {
+      "text": "Every day I meet the hawker crying, \"Bangles, crystal bangles!\"",
+      "hi": "हर दिन मुझे फेरीवाला मिलता है जो आवाज़ लगाता है, \"चूड़ियाँ, काँच की चूड़ियाँ!\""
+    },
+    {
+      "text": "There is nothing to hurry him on, there is no road he must take, no place he must go to, no time when he must come home.",
+      "hi": "उसे किसी बात की जल्दी नहीं होती, न कोई तय रास्ता है, न कोई तय जगह जहाँ उसे जाना हो, और न घर लौटने का कोई तय समय है।"
+    },
+    {
+      "text": "I wish I were a hawker, spending my day in the road, crying, \"Bangles, crystal bangles!\"",
+      "hi": "काश मैं एक फेरीवाला होता, सड़क पर अपना पूरा दिन बिताते हुए आवाज़ लगाता, \"चूड़ियाँ, काँच की चूड़ियाँ!\""
+    },
+    {
+      "text": "When at four in the afternoon I come back from the school,",
+      "hi": "जब दोपहर चार बजे मैं स्कूल से वापस लौटता हूँ,"
+    },
+    {
+      "text": "I can see through the gate of that house the gardener digging the ground.",
+      "hi": "तो उस घर के फाटक से मैं माली को ज़मीन खोदते हुए देख सकता हूँ।"
+    },
+    {
+      "text": "He does what he likes with his spade, he soils his clothes with dust, nobody takes him to task if he gets baked in the sun or gets wet.",
+      "hi": "वह अपने फावड़े से जो चाहे करता है, अपने कपड़े मिट्टी से गंदे करता है, और धूप में तपने या भीग जाने पर भी कोई उसे नहीं डाँटता।"
+    },
+    {
+      "text": "I wish I were a gardener digging away at the garden with nobody to stop me from digging.",
+      "hi": "काश मैं एक माली होता, बगीचे में खूब खुदाई करता और मुझे कोई भी खुदाई करने से न रोकता।"
+    },
+    {
+      "text": "Just as it gets dark in the evening and my mother sends me to bed,",
+      "hi": "जैसे ही शाम को अँधेरा होता है और मेरी माँ मुझे सोने के लिए भेज देती हैं,"
+    },
+    {
+      "text": "I can see through my open window the watchman walking up and down.",
+      "hi": "मैं अपनी खुली खिड़की से चौकीदार को इधर-उधर टहलते हुए देख सकता हूँ।"
+    },
+    {
+      "text": "The lane is dark and lonely, and the street-lamp stands like a giant with one red eye in its head.",
+      "hi": "गली अँधेरी और सुनसान है, और सड़क की बत्ती एक ऐसे दानव की तरह खड़ी है जिसके सिर में एक लाल आँख हो।"
+    },
+    {
+      "text": "The watchman swings his lantern and walks with his shadow at his side, and never once goes to bed in his life.",
+      "hi": "चौकीदार अपनी लालटेन झुलाता हुआ अपनी परछाईं के साथ चलता है, और अपने जीवन में कभी सोने नहीं जाता।"
+    },
+    {
+      "text": "I wish I were a watchman walking the streets all night, chasing the shadows with my lantern. — Rabindranath Tagore",
+      "hi": "काश मैं एक चौकीदार होता, सारी रात सड़कों पर घूमता और अपनी लालटेन से परछाइयों का पीछा करता। — रवींद्रनाथ टैगोर"
+    }
+  ],
   "shabdarth": [
     {
       "word": "Vocation",
-      "meaning": "A strong feeling that you want to pursue a particular career.",
-      "hi": "किसी विशेष पेशे या काम को अपनाने की प्रबल इच्छा।",
-      "word_hi": "व्यवसाय"
+      "word_hi": "व्यवसाय / पेशा",
+      "meaning": "A strong feeling that you ought to pursue a particular career.",
+      "meaning_hi": "किसी विशेष पेशे या काम को अपनाने की प्रबल इच्छा।"
     },
     {
       "word": "Hawker",
+      "word_hi": "फेरीवाला",
       "meaning": "A person who offers goods for sale in the street.",
-      "hi": "सड़क पर घूम-घूमकर सामान बेचने वाला व्यक्ति।",
-      "word_hi": "feriwala"
+      "meaning_hi": "सड़क पर घूम-घूमकर सामान बेचने वाला व्यक्ति।"
     },
     {
       "word": "Lane",
+      "word_hi": "गली",
       "meaning": "A narrow road.",
-      "hi": "एक संकरी सड़क या गली।",
-      "word_hi": "गली"
+      "meaning_hi": "एक संकरी सड़क या गली।"
     },
     {
       "word": "Bangles",
+      "word_hi": "चूड़ियाँ",
       "meaning": "Bracelets made of rigid material.",
-      "hi": "कड़े पदार्थ से बनी चूड़ियाँ।",
-      "word_hi": "Peel"
+      "meaning_hi": "कठोर पदार्थ से बनी चूड़ियाँ।"
     },
     {
       "word": "Spade",
-      "meaning": "A tool for digging, with a broad metal blade and a long handle.",
-      "hi": "खुदाई करने का औज़ार, जिसमें चौड़ी धातु की पत्ती और लंबा हत्था होता है।",
-      "word_hi": "कुदाल"
+      "word_hi": "फावड़ा",
+      "meaning": "A tool for digging with a broad metal blade and a long handle.",
+      "meaning_hi": "खुदाई करने का औज़ार, जिसमें चौड़ी धातु की पत्ती और लंबा हत्था होता है।"
     },
     {
       "word": "Digging",
-      "meaning": "Breaking up or turning over the earth.",
-      "hi": "मिट्टी को खोदना या पलटना।",
-      "word_hi": "खोदने में"
+      "word_hi": "खुदाई करना",
+      "meaning": "Breaking up, turning over, or moving earth.",
+      "meaning_hi": "मिट्टी को खोदना, पलटना या हटाना।"
     },
     {
       "word": "Lantern",
+      "word_hi": "लालटेन",
       "meaning": "A lamp enclosed in a metal frame with transparent panels.",
-      "hi": "धातु के ढाँचे और पारदर्शी पट्टियों से ढका हुआ दीपक।",
-      "word_hi": "लालटेन"
+      "meaning_hi": "धातु के ढाँचे और पारदर्शी काँच से ढका हुआ दीपक।"
     },
     {
       "word": "Gardener",
+      "word_hi": "माली",
       "meaning": "A person who works in a garden.",
-      "hi": "बगीचे में काम करने वाला व्यक्ति या माली।",
-      "word_hi": "माली"
+      "meaning_hi": "बगीचे में काम करने वाला व्यक्ति।"
     },
     {
       "word": "Giant",
+      "word_hi": "दानव / विशालकाय प्राणी",
       "meaning": "An imaginary being of superhuman size.",
-      "hi": "बहुत बड़े आकार का काल्पनिक प्राणी।",
-      "word_hi": "Constellation name (optional)"
+      "meaning_hi": "बहुत बड़े आकार का काल्पनिक प्राणी।"
     },
     {
       "word": "Gong",
+      "word_hi": "घंटा / घड़ियाल",
       "meaning": "A metal disc that produces a loud sound when hit with a small hammer.",
-      "hi": "धातु की गोल थाली, जिसे छोटे हथौड़े से मारने पर तेज़ आवाज़ निकलती है।",
-      "word_hi": "गॉन्ग"
+      "meaning_hi": "धातु की गोल थाली, जिसे छोटे हथौड़े से मारने पर तेज़ आवाज़ निकलती है।"
     },
     {
       "word": "Watchman",
+      "word_hi": "चौकीदार",
       "meaning": "A man employed to guard a building.",
-      "hi": "किसी इमारत की रखवाली करने वाला चौकीदार।"
+      "meaning_hi": "किसी इमारत की रखवाली करने के लिए रखा गया व्यक्ति।"
     }
   ],
   "vakya": [
     {
       "word": "Watchman",
+      "word_hi": "चौकीदार",
       "sentence": "The watchman blows his whistle at night.",
-      "hi": "चौकीदार रात में अपनी सीटी बजाता है।"
+      "sentence_hi": "चौकीदार रात में अपनी सीटी बजाता है।"
     },
     {
       "word": "Giant",
+      "word_hi": "विशाल / दानव",
       "sentence": "We saw a giant statue in the park.",
-      "hi": "हमने पार्क में एक विशाल मूर्ति देखी।",
-      "word_hi": "Constellation name (optional)"
+      "sentence_hi": "हमने पार्क में एक विशाल मूर्ति देखी।"
     },
     {
       "word": "Gardener",
+      "word_hi": "माली",
       "sentence": "The gardener waters the plants every day.",
-      "hi": "माली हर दिन पौधों को पानी देता है।",
-      "word_hi": "माली"
+      "sentence_hi": "माली हर दिन पौधों को पानी देता है।"
     },
     {
       "word": "Shadow",
+      "word_hi": "परछाईं",
       "sentence": "My shadow follows me out in the sun.",
-      "hi": "धूप में मेरी परछाईं मेरे साथ चलती है।",
-      "word_hi": "साया"
+      "sentence_hi": "धूप में मेरी परछाईं मेरे साथ चलती है।"
     },
     {
       "word": "Lane",
+      "word_hi": "गली",
       "sentence": "The lane is very quiet in the morning.",
-      "hi": "सुबह के समय गली बहुत शांत रहती है।",
-      "word_hi": "गली"
+      "sentence_hi": "सुबह के समय गली बहुत शांत रहती है।"
     }
   ],
   "qa": [
     {
       "q": "Who is the speaker in the poem?",
+      "q_hi": "कविता में बोलने वाला (वक्ता) कौन है?",
       "a": "The speaker in the poem is a young child.",
-      "hi": "प्रश्न: कविता में बोलने वाला कौन है? उत्तर: कविता में बोलने वाला एक छोटा बच्चा है।"
+      "a_hi": "कविता में बोलने वाला एक छोटा बच्चा है।"
     },
     {
       "q": "Why does the speaker want to be a hawker?",
+      "q_hi": "वक्ता फेरीवाला क्यों बनना चाहता है?",
       "a": "The speaker wants to be a hawker because the hawker is free to spend the day on the road, with no fixed schedule or rules to follow.",
-      "hi": "प्रश्न: बच्चा फेरीवाला क्यों बनना चाहता है? उत्तर: क्योंकि फेरीवाला बिना किसी निश्चित समय-सारणी या नियम के पूरे दिन सड़क पर घूम सकता है।"
+      "a_hi": "वक्ता फेरीवाला इसलिए बनना चाहता है क्योंकि फेरीवाला बिना किसी निश्चित समय-सारणी या नियम के पूरे दिन सड़क पर स्वतंत्र रूप से घूम सकता है।"
     },
     {
       "q": "What does the speaker like about the gardener?",
-      "a": "The speaker likes that the gardener can dig freely with his spade, soil his clothes with dust and work without anyone scolding him, even if he gets wet or sunburnt.",
-      "hi": "प्रश्न: बच्चे को माली की कौन-सी बात अच्छी लगती है? उत्तर: बच्चा पसंद करता है कि माली अपने फावड़े से स्वतंत्र रूप से खुदाई करता है और धूप या बारिश में काम करने पर भी कोई उसे डाँटता नहीं है।"
+      "q_hi": "वक्ता को माली के बारे में क्या अच्छा लगता है?",
+      "a": "The speaker likes that the gardener can dig freely with his spade, soil his clothes with dust, and work without anyone scolding him, even if he gets wet or sunburned.",
+      "a_hi": "वक्ता को यह अच्छा लगता है कि माली अपने फावड़े से स्वतंत्र रूप से खुदाई कर सकता है, अपने कपड़े मिट्टी से गंदे कर सकता है और भीगने या धूप में तपने पर भी कोई उसे डाँटता नहीं है।"
     },
     {
       "q": "What does the speaker compare the street lamp to?",
+      "q_hi": "वक्ता सड़क की बत्ती की तुलना किससे करता है?",
       "a": "The speaker compares the street lamp to a giant with one red eye in its head.",
-      "hi": "प्रश्न: बच्चा सड़क की बत्ती की तुलना किससे करता है? उत्तर: बच्चा सड़क की बत्ती की तुलना सिर में एक लाल आँख वाले दानव से करता है।"
+      "a_hi": "वक्ता सड़क की बत्ती की तुलना सिर में एक लाल आँख वाले दानव से करता है।"
     },
     {
       "q": "On the basis of the poem, describe the daily schedule of the speaker.",
-      "a": "At ten in the morning, the speaker walks to school and sees the hawker. At four in the afternoon, the speaker returns from school and sees the gardener. In the evening, when it gets dark, the speaker is sent to bed and sees the watchman walking up and down the street.",
-      "hi": "प्रश्न: कविता के आधार पर बच्चे की दिनचर्या बताइए। उत्तर: सुबह दस बजे बच्चा स्कूल जाता है और फेरीवाले को देखता है। दोपहर चार बजे स्कूल से लौटते समय वह माली को देखता है। शाम को अँधेरा होने पर उसे सोने भेज दिया जाता है और वह चौकीदार को सड़क पर घूमते हुए देखता है।"
+      "q_hi": "कविता के आधार पर वक्ता की दैनिक दिनचर्या का वर्णन कीजिए।",
+      "a": "The speaker's daily schedule is:\n1. At ten in the morning, he walks to school and sees the hawker.\n2. At four in the afternoon, he returns from school and sees the gardener.\n3. In the evening, when it gets dark, he is sent to bed and sees the watchman.",
+      "a_hi": "वक्ता की दैनिक दिनचर्या इस प्रकार है:\n1. सुबह दस बजे वह स्कूल जाता है और फेरीवाले को देखता है।\n2. दोपहर चार बजे वह स्कूल से लौटता है और माली को देखता है।\n3. शाम को जब अँधेरा हो जाता है, तो उसे सोने भेज दिया जाता है और वह चौकीदार को देखता है।"
     }
   ],
+  "essays": [],
   "mcq": [
     {
-      "q": "Who is the speaker in the poem?",
+      "q": "Who is the speaker in the poem 'Vocation'?",
       "options": [
         "A gardener",
         "A young child",
@@ -163,7 +226,7 @@
       "answer_index": 1
     },
     {
-      "q": "What does the watchman carry?",
+      "q": "What does the watchman carry at night?",
       "options": [
         "A basket",
         "A spade",
@@ -186,35 +249,35 @@
   "blanks": [
     {
       "sentence": "The speaker in the poem is a young ____.",
+      "sentence_hi": "कविता में बोलने वाला एक छोटा ____ है।",
       "answer": "child",
-      "sentence_hi": "कविता में वक्ता एक युवा ____ है।",
       "answer_hi": "बच्चा"
     },
     {
-      "sentence": "The hawker cries, “Bangles, crystal ____!”",
+      "sentence": "The hawker cries, \"Bangles, crystal ____!\"",
+      "sentence_hi": "फेरीवाला आवाज़ लगाता है, \"चूड़ियाँ, काँच की ____!\"",
       "answer": "bangles",
-      "sentence_hi": "फेरीवाला चिल्लाता है, “चूड़ियाँ, क्रिस्टल ____!”",
-      "answer_hi": "चूड़ियाँ"
+      "answer_hi": "चूड़ियाँ"
     },
     {
       "sentence": "The gardener digs the ground with his ____.",
+      "sentence_hi": "माली अपने ____ से ज़मीन खोदता है।",
       "answer": "spade",
-      "sentence_hi": "माली अपनी ____ से ज़मीन खोदता है।",
-      "answer_hi": "कुदाल"
+      "answer_hi": "फावड़ा"
     },
     {
       "sentence": "The street-lamp stands like a ____ with one red eye.",
+      "sentence_hi": "सड़क की बत्ती एक लाल आँख वाले ____ की तरह खड़ी है।",
       "answer": "giant",
-      "sentence_hi": "स्ट्रीट-लैंप एक लाल आँख वाले ____ की तरह खड़ा है।",
-      "answer_hi": "Constellation name (optional)"
+      "answer_hi": "दानव"
     },
     {
       "sentence": "The watchman swings his ____ and walks.",
+      "sentence_hi": "चौकीदार अपनी ____ झुलाते हुए चलता है।",
       "answer": "lantern",
-      "sentence_hi": "चौकीदार अपनी ____ को हिलाता है और चलता है।",
       "answer_hi": "लालटेन"
     }
   ],
-  "updated_at": "2026-12-22 09:48",
-  "title_hi": "व्यवसाय"
+  "activities": [],
+  "updated_at": "2026-12-22 14:15"
 }
