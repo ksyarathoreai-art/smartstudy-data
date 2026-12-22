@@ -7,94 +7,139 @@
   "shabdarth": [
     {
       "word": "prosper",
-      "meaning": "to be successful"
+      "meaning": "to be successful",
+      "word_hi": "समृद्ध होना",
+      "meaning_hi": "सफल होने के लिए"
     },
     {
       "word": "cunning",
-      "meaning": "clever in a dishonest or bad way"
+      "meaning": "clever in a dishonest or bad way",
+      "word_hi": "chalok",
+      "meaning_hi": "बेईमान या बुरे तरीके से चालाक"
     },
     {
       "word": "summon",
-      "meaning": "instruct to be present"
+      "meaning": "instruct to be present",
+      "word_hi": "बुलाना",
+      "meaning_hi": "उपस्थित रहने का निर्देश दें"
     },
     {
       "word": "adamant",
-      "meaning": "refusing to change one's mind"
+      "meaning": "refusing to change one's mind",
+      "word_hi": "अटल",
+      "meaning_hi": "अपना मन बदलने से इनकार करना"
     },
     {
       "word": "panchayat",
-      "meaning": "the local governing body of a village"
+      "meaning": "the local governing body of a village",
+      "word_hi": "पंचायत",
+      "meaning_hi": "किसी गाँव का स्थानीय शासी निकाय"
     },
     {
       "word": "relieve",
-      "meaning": "lessen or remove pain, difficulty or anxiety"
+      "meaning": "lessen or remove pain, difficulty or anxiety",
+      "word_hi": "राहत देना",
+      "meaning_hi": "दर्द, परेशानी या चिंता को कम करना या दूर करना"
     },
     {
       "word": "apologise",
-      "meaning": "express regret for a wrongdoing"
+      "meaning": "express regret for a wrongdoing",
+      "word_hi": "माफ़ी माँगना",
+      "meaning_hi": "किसी गलत काम के लिए खेद जताएँ"
     },
     {
       "word": "wisdom",
-      "meaning": "the quality of being wise"
+      "meaning": "the quality of being wise",
+      "word_hi": "अपनी बुद्धि के लिए प्रसिद्ध है",
+      "meaning_hi": "बुद्धिमान होने का गुण"
     },
     {
       "word": "judgement",
-      "meaning": "the ability to make sound decisions"
+      "meaning": "the ability to make sound decisions",
+      "word_hi": "निर्णय",
+      "meaning_hi": "सही फ़ैसले लेने की क्षमता"
     }
   ],
   "vakya": [
     {
       "word": "cunning",
-      "sentence": "The fox is known for its cunning tricks."
+      "sentence": "The fox is known for its cunning tricks.",
+      "word_hi": "chalok",
+      "sentence_hi": "लोमड़ी अपनी चालाक हरकतों के लिए जानी जाती है।"
     },
     {
       "word": "relieve",
-      "sentence": "The medicine will relieve my pain."
+      "sentence": "The medicine will relieve my pain.",
+      "word_hi": "राहत देना",
+      "sentence_hi": "दवा मेरे दर्द को कम करेगी।"
     },
     {
       "word": "adamant",
-      "sentence": "He was adamant about his decision."
+      "sentence": "He was adamant about his decision.",
+      "word_hi": "अटल",
+      "sentence_hi": "वह अपने फ़ैसले पर अड़ा हुआ था।"
     },
     {
       "word": "apologise",
-      "sentence": "We should apologise for our mistakes."
+      "sentence": "We should apologise for our mistakes.",
+      "word_hi": "माफ़ी माँगना",
+      "sentence_hi": "हमें अपनी गलतियों के लिए माफ़ी माँगनी चाहिए।"
     },
     {
       "word": "panchayat",
-      "sentence": "The panchayat works for the welfare of the villagers."
+      "sentence": "The panchayat works for the welfare of the villagers.",
+      "word_hi": "पंचायत",
+      "sentence_hi": "पंचायत ग्रामीणों के कल्याण के लिए काम करती है।"
     }
   ],
   "qa": [
     {
       "q": "Why did the farmer buy the well?",
-      "a": "The farmer bought the well to have a source of water for his field."
+      "a": "The farmer bought the well to have a source of water for his field.",
+      "q_hi": "किसान ने कुआँ क्यों खरीदा?",
+      "a_hi": "किसान ने अपने खेत के लिए पानी का स्रोत पाने के लिए कुआँ खरीदा।"
     },
     {
       "q": "Why did the farmer become upset?",
-      "a": "The farmer became upset because his neighbour refused to let him take water from the well, claiming that the water still belonged to him."
+      "a": "The farmer became upset because his neighbour refused to let him take water from the well, claiming that the water still belonged to him.",
+      "q_hi": "किसान क्यों परेशान हो गया?",
+      "a_hi": "किसान परेशान हो गया क्योंकि उसके पड़ोसी ने यह कहकर उसे कुएँ से पानी लेने से मना कर दिया कि पानी अभी भी उसका है।"
     },
     {
       "q": "How did the panchayat solve the problem?",
-      "a": "The panchayat solved the problem by reasoning that if the neighbour claimed the water was his, he must remove it from the farmer's well or it would belong to the farmer."
+      "a": "The panchayat solved the problem by reasoning that if the neighbour claimed the water was his, he must remove it from the farmer's well or it would belong to the farmer.",
+      "q_hi": "पंचायत ने समस्या का समाधान कैसे किया?",
+      "a_hi": "पंचायत ने इस समस्या का समाधान इस तर्क के आधार पर किया कि अगर पड़ोसी का दावा है कि पानी उसका है, तो उसे किसान के कुएँ से पानी निकालना होगा, वरना वह पानी किसान का होगा।"
     },
     {
       "q": "What was the final judgment given by the panchayat?",
-      "a": "The panchayat judged that if the neighbour had not sold the water, he must remove it from the well immediately, otherwise the water would belong to the farmer."
+      "a": "The panchayat judged that if the neighbour had not sold the water, he must remove it from the well immediately, otherwise the water would belong to the farmer.",
+      "q_hi": "पंचायत द्वारा दिया गया अंतिम फ़ैसला क्या था?",
+      "a_hi": "पंचायत ने फ़ैसला सुनाया कि अगर पड़ोसी ने पानी नहीं बेचा होता, तो उसे तुरंत कुएँ से पानी निकालना चाहिए था, वरना पानी किसान का हो जाएगा।"
     },
     {
       "q": "Who said these words to whom and why: \"I sold only the well to you, not the water.\"",
-      "a": "The neighbour said to the farmer because after selling the well to the farmer, the neighbour wanted to stop him from using the water for his crops and keep claiming the water still belonged to him."
+      "a": "The neighbour said to the farmer because after selling the well to the farmer, the neighbour wanted to stop him from using the water for his crops and keep claiming the water still belonged to him.",
+      "q_hi": "ये शब्द किसने किससे और क्यों कहे: \"मैंने तुम्हें सिर्फ़ कुआँ बेचा है, पानी नहीं।\"",
+      "a_hi": "पड़ोसी ने किसान से ऐसा इसलिए कहा क्योंकि किसान को कुआँ बेचने के बाद, पड़ोसी उसे अपनी फसलों के लिए पानी का इस्तेमाल करने से रोकना चाहता था और यह दावा करता रहा कि पानी अभी भी उसका है।"
     },
     {
       "q": "Who said these words to whom and why: \"He is not letting me take the water.\"",
-      "a": "The farmer said to the village chief because the cunning neighbour stopped him from drawing water, claiming he had only sold the well and not the water inside."
+      "a": "The farmer said to the village chief because the cunning neighbour stopped him from drawing water, claiming he had only sold the well and not the water inside.",
+      "q_hi": "ये शब्द किसने किससे और क्यों कहे: \"वह मुझे पानी नहीं लेने दे रहा है।\"",
+      "a_hi": "किसान ने गाँव के मुखिया से कहा कि धूर्त पड़ोसी ने यह कहकर उसे पानी भरने से रोक दिया कि उसने सिर्फ़ कुएँ की बिक्री की है, उसमें मौजूद पानी की नहीं।"
     },
     {
       "q": "Who said these words to whom and why: \"Remove the water or use it all up immediately.\"",
-      "a": "The village chief said to the cunning neighbour. The village chief ruled that if the water still belonged to the neighbour, he had no right to keep it in the farmer's well and had to take it out or use it all right away, otherwise it would belong to the well owner."
+      "a": "The village chief said to the cunning neighbour. The village chief ruled that if the water still belonged to the neighbour, he had no right to keep it in the farmer's well and had to take it out or use it all right away, otherwise it would belong to the well owner.",
+      "q_hi": "ये शब्द किसने किससे और क्यों कहे: \"पानी हटा दो या उसका तुरंत पूरा इस्तेमाल कर लो।\"",
+      "a_hi": "गाँव के मुखिया ने धूर्त पड़ोसी से कहा। गाँव के मुखिया ने फ़ैसला सुनाया कि अगर पानी अभी भी पड़ोसी का है, तो उसे किसान के कुएँ में रखने का कोई अधिकार नहीं है और उसे या तो पानी को बाहर निकालना होगा या फिर उसे तुरंत इस्तेमाल करना होगा, वरना वह पानी कुएँ के मालिक का हो जाएगा।"
     }
   ],
   "mcq": [],
   "blanks": [],
-  "updated_at": "2026-12-19 15:15"
+  "updated_at": "2026-12-22 09:47",
+  "title_hi": "पंचायत का निर्णय",
+  "summary_hi": "एक मेहनती किसान ने अपने खेतों के लिए पानी का स्रोत पाने के लिए अपने धूर्त पड़ोसी से एक कुआँ खरीदा। अगले दिन, पड़ोसी ने उसे पानी लेने से मना करके उसे धोखा देने की कोशिश की और दावा किया कि उसने सिर्फ़ कुएँ को बेचा था, उसमें मौजूद पानी को नहीं। चिंतित किसान ने अपना मामला गाँव के मुखिया और पंचायत के पास ले गया।\nपंचायत ने बुद्धिमानी से फ़ैसला किया कि अगर पानी अभी भी पड़ोसी का है, तो उसे या तो पानी हटाना होगा या फिर उसे तुरंत इस्तेमाल करना होगा, वरना वह पानी किसान का हो जाएगा।",
+  "category": "book"
 }
