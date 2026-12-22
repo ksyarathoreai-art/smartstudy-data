@@ -137,24 +137,6 @@
       "q_hi": "यदि बिल्कुल भी बिजली न हो, तो आपका दिन कैसा होगा?",
       "a": "Electricity makes our daily life easy and comfortable. Without electricity, lights, fans, coolers, refrigerators, televisions, and mobile chargers would not work. Homes would be dark at night and very hot in summer, food would spoil quickly, and machines in schools and factories would stop working.",
       "a_hi": "बिजली हमारे दैनिक जीवन को आसान और आरामदायक बनाती है। बिजली के बिना लाइट, पंखे, कूलर, फ्रिज, टीवी और मोबाइल चार्जर नहीं चलेंगे। रात में अंधेरा रहेगा, गर्मी में बहुत परेशानी होगी, खाना जल्दी खराब हो जाएगा और स्कूलों व कारखानों की मशीनें बंद हो जाएँगी।"
-    },
-    {
-      "q": "[Book] Write five safety rules for the safe use of electricity.",
-      "q_hi": "[किताब] बिजली के सुरक्षित उपयोग के पाँच नियम लिखिए।",
-      "a": "1. Do not touch wires or parts of electrical devices when they are plugged in.\n2. Do not put fingers, pens, or sticks into electrical sockets.\n3. If you see broken wires or fallen electric poles, stay away and tell an adult immediately.\n4. Do not play near electric boxes or transformers.\n5. Never try to fix unsafe electrical things yourself; always tell an adult.",
-      "a_hi": "1. जब बिजली के उपकरण प्लग में लगे हों, तो उनके तारों या हिस्सों को न छुएँ।\n2. बिजली के सॉकेट में उँगली, पेन या लकड़ी न डालें।\n3. टूटे हुए तार या गिरे बिजली के खंभे दिखें तो दूर रहें और तुरंत बड़ों को बताएँ।\n4. बिजली के बक्सों या ट्रांसफॉर्मर के पास न खेलें।\n5. कोई भी असुरक्षित बिजली का उपकरण खुद ठीक न करें; हमेशा बड़ों को बताएँ।"
-    },
-    {
-      "q": "[Book] How do our body and batteries store energy for future use?",
-      "q_hi": "[किताब] हमारा शरीर और बैटरियाँ भविष्य के उपयोग के लिए ऊर्जा कैसे संचित करती हैं?",
-      "a": "Our body stores energy from food so we can still walk or run even if we skip a meal. Similarly, batteries contain stored energy that powers devices like torches and toys.",
-      "a_hi": "हमारा शरीर भोजन से ऊर्जा संचित करके रखता है ताकि एक समय का खाना छूटने पर भी हम चल-फिर सकें। इसी तरह बैटरियों में संचित ऊर्जा होती है जिससे टॉर्च और खिलौने चलते हैं।"
-    },
-    {
-      "q": "[Book] What is Vaastu Shastra and how does it help save energy?",
-      "q_hi": "[किताब] वास्तु शास्त्र क्या है और यह ऊर्जा बचाने में कैसे मदद करता है?",
-      "a": "Vaastu Shastra is the ancient Indian system of design and architecture. It guides the placement of rooms, doors, windows, and courtyards to make the best use of natural sunlight, wind, and heat, reducing electricity use.",
-      "a_hi": "वास्तु शास्त्र भवन निर्माण की प्राचीन भारतीय प्रणाली है। यह कमरों, दरवाज़ों, खिड़कियों और आँगन की सही दिशा तय करके प्राकृतिक धूप, हवा और गर्मी का बेहतर उपयोग करने तथा बिजली बचाने में मदद करता है।"
     }
   ],
   "essays": [],
@@ -354,5 +336,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22 12:27"
+  "updated_at": "2026-12-22 13:33"
 }
