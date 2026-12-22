@@ -1,5 +1,5 @@
 {
-  "version": "20261222120015",
+  "version": "20261222122722",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -344,15 +344,15 @@
           "category": "book",
           "title": "Some Unique Places",
           "file": "data/evs/ch06.json",
-          "updated_at": "2026-12-22 09:50",
+          "updated_at": "2026-12-22 12:27",
           "counts": {
-            "shabdarth": 10,
-            "vakya": 6,
+            "shabdarth": 8,
+            "vakya": 0,
             "qa": 18,
-            "mcq": 10,
-            "blanks": 10,
+            "mcq": 7,
+            "blanks": 6,
             "poem": 0,
-            "activities": 0,
+            "activities": 4,
             "essays": 0
           }
         },
@@ -361,15 +361,15 @@
           "category": "book",
           "title": "Energy – How Things Work",
           "file": "data/evs/ch07.json",
-          "updated_at": "2026-12-22 09:51",
+          "updated_at": "2026-12-22 12:27",
           "counts": {
-            "shabdarth": 10,
-            "vakya": 6,
-            "qa": 18,
-            "mcq": 8,
-            "blanks": 10,
+            "shabdarth": 8,
+            "vakya": 0,
+            "qa": 16,
+            "mcq": 7,
+            "blanks": 7,
             "poem": 0,
-            "activities": 0,
+            "activities": 2,
             "essays": 0
           }
         },
@@ -378,15 +378,15 @@
           "category": "book",
           "title": "Clothes – How Things are Made",
           "file": "data/evs/ch08.json",
-          "updated_at": "2026-12-22 09:53",
+          "updated_at": "2026-12-22 12:27",
           "counts": {
-            "shabdarth": 13,
-            "vakya": 6,
-            "qa": 19,
-            "mcq": 10,
-            "blanks": 12,
+            "shabdarth": 14,
+            "vakya": 0,
+            "qa": 10,
+            "mcq": 5,
+            "blanks": 8,
             "poem": 0,
-            "activities": 0,
+            "activities": 2,
             "essays": 0
           }
         }
