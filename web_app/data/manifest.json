@@ -1,11 +1,45 @@
 {
-  "version": "20261224102250",
+  "version": "20261225100726",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
       "lang": "hi",
       "tts": "hi-IN",
       "chapters": [
+        {
+          "chapter_no": 9,
+          "category": "book",
+          "title": "न्याय",
+          "file": "data/hindi/ch09.json",
+          "updated_at": "2026-12-25 10:07",
+          "counts": {
+            "shabdarth": 11,
+            "vakya": 6,
+            "qa": 6,
+            "mcq": 6,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 10,
+          "category": "book",
+          "title": "तीन मछलियाँ",
+          "file": "data/hindi/ch10.json",
+          "updated_at": "2026-12-25 10:07",
+          "counts": {
+            "shabdarth": 7,
+            "vakya": 5,
+            "qa": 5,
+            "mcq": 6,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 1,
+            "essays": 0
+          }
+        },
         {
           "chapter_no": 11,
           "category": "book",
@@ -18,6 +52,23 @@
             "qa": 5,
             "mcq": 5,
             "blanks": 3,
+            "poem": 0,
+            "activities": 0,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 12,
+          "category": "book",
+          "title": "गंगा की कहानी",
+          "file": "data/hindi/ch12.json",
+          "updated_at": "2026-12-25 10:07",
+          "counts": {
+            "shabdarth": 10,
+            "vakya": 7,
+            "qa": 6,
+            "mcq": 6,
+            "blanks": 5,
             "poem": 0,
             "activities": 0,
             "essays": 0
