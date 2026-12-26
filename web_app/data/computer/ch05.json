@@ -1,0 +1,180 @@
+{
+  "subject": "computer",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 5,
+  "title": "Working with Tables in Word",
+  "title_hi": "वर्ड में तालिकाओं (टेबल्स) के साथ काम करना",
+  "summary": "This chapter explains how to organise numeric and text information in Microsoft Word using tables made of rows, columns, and cells. It covers creating tables (using the Table Grid, Insert Table dialog box, Draw Table, or Quick Tables), navigating cells with Tab and Shift + Tab, resizing with AutoFit and handles, inserting or deleting rows and columns, splitting and merging cells, applying Table Styles, Borders and Shading, inserting pictures inside cells, and performing or updating calculations using the Formula tool and F9 key.",
+  "summary_hi": "यह पाठ समझाता है कि माइक्रोसॉफ्ट वर्ड में पंक्तियों, स्तंभों और सेलों से बनी तालिकाओं (टेबल्स) की मदद से संख्यात्मक और लिखित जानकारी को कैसे व्यवस्थित किया जाता है। इसमें टेबल बनाना (टेबल ग्रिड, इंसर्ट टेबल डायलॉग बॉक्स, ड्रॉ टेबल या क्विक टेबल्स से), Tab और Shift + Tab से सेल बदलना, AutoFit से आकार बदलना, रो व कॉलम जोड़ना-हटाना, सेल को विभाजित (Split) व संयोजित (Merge) करना, टेबल स्टाइल व बॉर्डर-शेडिंग लगाना, चित्र डालना और Formula तथा F9 कुंजी से गणना करना शामिल है।",
+  "poem": [],
+  "shabdarth": [
+    {
+      "word": "Cell",
+      "word_hi": "सेल (कोष्ठक)",
+      "meaning": "The intersection of a column and a row in a table.",
+      "meaning_hi": "किसी तालिका (टेबल) में कॉलम और रो के मिलने से बना छोटा खाना।"
+    },
+    {
+      "word": "Table Move Handle",
+      "word_hi": "टेबल मूव हैंडल",
+      "meaning": "A four-headed arrow at the upper-left corner of a table used to move the table.",
+      "meaning_hi": "टेबल के ऊपरी-बाएँ कोने पर बना चार सिरों वाला तीर, जिसका उपयोग टेबल को एक जगह से दूसरी जगह ले जाने के लिए होता है।"
+    },
+    {
+      "word": "Table Resize Handle",
+      "word_hi": "टेबल रीसाइज़ हैंडल",
+      "meaning": "A small hollow square at the bottom-right corner of a table used to resize the table.",
+      "meaning_hi": "टेबल के निचले-दाएँ कोने पर बना छोटा खाली वर्ग, जिसका उपयोग टेबल का आकार बदलने के लिए होता है।"
+    },
+    {
+      "word": "AutoFit Contents",
+      "word_hi": "ऑटोफिट कंटेंट्स",
+      "meaning": "An AutoFit option that automatically adjusts column width according to the data entered.",
+      "meaning_hi": "एक ऑटोफिट विकल्प जो दर्ज किए गए डेटा के अनुसार कॉलम की चौड़ाई अपने आप समायोजित कर देता है।"
+    },
+    {
+      "word": "AutoFit Window",
+      "word_hi": "ऑटोफिट विंडो",
+      "meaning": "An AutoFit option that adjusts the table width according to the margins set on a window.",
+      "meaning_hi": "एक ऑटोफिट विकल्प जो विंडो के मार्जिन के अनुसार टेबल की चौड़ाई समायोजित करता है।"
+    },
+    {
+      "word": "Fixed Column Width",
+      "word_hi": "फिक्स्ड कॉलम विड्थ",
+      "meaning": "An option that keeps the column width fixed and wraps extra text inside the same cell.",
+      "meaning_hi": "ऐसा विकल्प जिससे कॉलम की चौड़ाई स्थिर रहती है और अतिरिक्त टेक्स्ट उसी सेल में अगली पंक्ति में आ जाता है।"
+    },
+    {
+      "word": "Ctrl + A",
+      "word_hi": "Ctrl + A (शॉर्टकट कुंजी)",
+      "meaning": "Shortcut key used after clicking inside a table to select the entire table.",
+      "meaning_hi": "टेबल के अंदर क्लिक करके पूरी टेबल को एक साथ चुनने (सेलेक्ट करने) की शॉर्टकट कुंजी।"
+    },
+    {
+      "word": "F9 Key",
+      "word_hi": "F9 कुंजी",
+      "meaning": "The key used to automatically update calculations (such as SUM) after changing data in a Word table.",
+      "meaning_hi": "वर्ड टेबल में डेटा बदलने के बाद गणना (जैसे जोड़/SUM) को अपने आप अपडेट करने वाली कुंजी।"
+    }
+  ],
+  "vakya": [],
+  "qa": [
+    {
+      "q": "What is the use of tables in Word?",
+      "q_hi": "वर्ड में तालिकाओं (टेबल्स) का क्या उपयोग है?",
+      "a": "Tables in Word are very useful in organising and representing numeric data and text information in an effective manner.",
+      "a_hi": "वर्ड में तालिकाएँ संख्यात्मक डेटा और लिखित जानकारी को प्रभावी ढंग से व्यवस्थित करने तथा प्रस्तुत करने में बहुत उपयोगी होती हैं।"
+    },
+    {
+      "q": "What is the difference between splitting and merging cells in a table?",
+      "q_hi": "टेबल में सेल को विभाजित (स्प्लिट) करने और संयोजित (मर्ज) करने में क्या अंतर है?",
+      "a": "Splitting a cell means dividing the selected cell into multiple separate cells, whereas merging cells provides a way to consolidate data in one cell.",
+      "a_hi": "सेल को स्प्लिट करने का अर्थ चुने हुए सेल को कई अलग-अलग सेलों में बाँटना है, जबकि सेलों को मर्ज करने से कई सेलों का डेटा एक ही सेल में इकट्ठा हो जाता है।"
+    },
+    {
+      "q": "While creating a table, Anaya wants all the columns to remain the same size even if she adds more text. Which option should she use?",
+      "q_hi": "टेबल बनाते समय अनाया चाहती है कि अधिक टेक्स्ट जोड़ने पर भी सभी कॉलमों का आकार एक जैसा बना रहे। उसे किस विकल्प का उपयोग करना चाहिए?",
+      "a": "Anaya should use the Fixed Column Width option.",
+      "a_hi": "अनाया को फिक्स्ड कॉलम विड्थ (Fixed Column Width) विकल्प का उपयोग करना चाहिए।"
+    }
+  ],
+  "essays": [],
+  "mcq": [
+    {
+      "q": "What is the intersection of a column and row called?",
+      "options": [
+        "Block",
+        "Cell",
+        "Grid"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "What is the small hollow square at the bottom-right corner of a table called?",
+      "options": [
+        "Table Resize Handle",
+        "Table Move Handle",
+        "Cell Selector"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "Which option allows you to divide a cell into multiple cells?",
+      "options": [
+        "Merge Cells",
+        "Table Styles",
+        "Split Cells"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "Which key combination moves the cursor to the previous cell in a table?",
+      "options": [
+        "Shift + Tab",
+        "Ctrl + Tab",
+        "Alt + Tab"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "The ____ option is used to automatically adjust a table's width based on the content.",
+      "sentence_hi": "सामग्री के आधार पर टेबल की चौड़ाई अपने आप समायोजित करने के लिए ____ विकल्प का उपयोग किया जाता है।",
+      "answer": "AutoFit",
+      "answer_hi": "ऑटोफिट (AutoFit)"
+    },
+    {
+      "sentence": "A table's overall appearance can be changed using the ____ feature.",
+      "sentence_hi": "____ सुविधा का उपयोग करके टेबल के संपूर्ण रूप को बदला जा सकता है।",
+      "answer": "Table Styles",
+      "answer_hi": "टेबल स्टाइल्स (Table Styles)"
+    },
+    {
+      "sentence": "Pressing the ____ key moves the cursor to the next cell in a table.",
+      "sentence_hi": "____ कुंजी दबाने से कर्सर टेबल के अगले सेल में चला जाता है।",
+      "answer": "Tab",
+      "answer_hi": "टैब (Tab)"
+    },
+    {
+      "sentence": "The ____ option is used to insert a predesigned table in a Word document.",
+      "sentence_hi": "वर्ड डॉक्यूमेंट में पहले से डिज़ाइन की गई टेबल डालने के लिए ____ विकल्प का उपयोग किया जाता है।",
+      "answer": "Quick Tables",
+      "answer_hi": "क्विक टेबल्स (Quick Tables)"
+    }
+  ],
+  "activities": [
+    {
+      "task": "Write True or False",
+      "task_hi": "सही या गलत बताइए",
+      "items": [
+        {
+          "left": "In a table, the number of rows and columns cannot be modified.",
+          "left_hi": "किसी टेबल में पंक्तियों और स्तंभों की संख्या को बदला नहीं जा सकता।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "You can insert pictures into a table cell using the Insert tab.",
+          "left_hi": "आप Insert टैब का उपयोग करके टेबल सेल में चित्र डाल सकते हैं।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "Merging cells divides one cell into multiple smaller cells.",
+          "left_hi": "सेलों को मर्ज करने से एक सेल कई छोटे सेलों में बँट जाता है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "The Table Move Handle is used to move a table within the document.",
+          "left_hi": "टेबल मूव हैंडल का उपयोग डॉक्यूमेंट के भीतर टेबल को खिसकाने के लिए किया जाता है।",
+          "right": "True",
+          "right_hi": "सही"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26 12:42"
+}
