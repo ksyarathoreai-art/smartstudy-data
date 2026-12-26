@@ -1,5 +1,5 @@
 {
-  "version": "20261225100726",
+  "version": "20261226124230",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -438,6 +438,47 @@
             "blanks": 8,
             "poem": 0,
             "activities": 2,
+            "essays": 0
+          }
+        }
+      ]
+    },
+    "computer": {
+      "label": "Computer",
+      "lang": "en",
+      "tts": "en-IN",
+      "chapters": [
+        {
+          "chapter_no": 5,
+          "category": "book",
+          "title": "Working with Tables in Word",
+          "file": "data/computer/ch05.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 8,
+            "vakya": 0,
+            "qa": 3,
+            "mcq": 4,
+            "blanks": 4,
+            "poem": 0,
+            "activities": 1,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 6,
+          "category": "book",
+          "title": "AI in Scratch",
+          "file": "data/computer/ch06.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 8,
+            "vakya": 0,
+            "qa": 4,
+            "mcq": 4,
+            "blanks": 4,
+            "poem": 0,
+            "activities": 1,
             "essays": 0
           }
         }
