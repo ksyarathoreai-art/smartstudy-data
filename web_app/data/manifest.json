@@ -1,5 +1,5 @@
 {
-  "version": "20261226124230",
+  "version": "20261226124314",
   "subjects": {
     "hindi": {
       "label": "हिन्दी",
@@ -335,6 +335,57 @@
             "activities": 3,
             "essays": 0
           }
+        },
+        {
+          "chapter_no": 12,
+          "category": "book",
+          "title": "ਗੁਲਾਬ ਦਾ ਆੜੀ",
+          "file": "data/punjabi/ch12.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 8,
+            "vakya": 5,
+            "qa": 5,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 1,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 13,
+          "category": "book",
+          "title": "ਮੈਂ ਸੋਹਣਾ-ਸੋਹਣਾ ਲਿਖਾਂ",
+          "file": "data/punjabi/ch13.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 8,
+            "vakya": 5,
+            "qa": 5,
+            "mcq": 5,
+            "blanks": 3,
+            "poem": 0,
+            "activities": 2,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 15,
+          "category": "book",
+          "title": "ਚੰਦਰੀ ਲੂੰਬੜੀ",
+          "file": "data/punjabi/ch15.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 8,
+            "vakya": 0,
+            "qa": 10,
+            "mcq": 5,
+            "blanks": 5,
+            "poem": 0,
+            "activities": 3,
+            "essays": 0
+          }
         }
       ]
     },
@@ -475,6 +526,23 @@
             "shabdarth": 8,
             "vakya": 0,
             "qa": 4,
+            "mcq": 4,
+            "blanks": 4,
+            "poem": 0,
+            "activities": 1,
+            "essays": 0
+          }
+        },
+        {
+          "chapter_no": 7,
+          "category": "book",
+          "title": "Exploring AI",
+          "file": "data/computer/ch07.json",
+          "updated_at": "2026-12-26 12:42",
+          "counts": {
+            "shabdarth": 10,
+            "vakya": 0,
+            "qa": 3,
             "mcq": 4,
             "blanks": 4,
             "poem": 0,
