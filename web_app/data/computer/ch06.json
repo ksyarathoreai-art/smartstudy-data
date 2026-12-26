@@ -1,0 +1,186 @@
+{
+  "subject": "computer",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 6,
+  "title": "AI in Scratch",
+  "title_hi": "स्क्रैच में एआई (कृत्रिम बुद्धिमत्ता)",
+  "summary": "This chapter revises core Scratch blocks—Motion (blue), Looks (purple), Control (yellow), and Pen (green)—and introduces AI-powered extensions. It demonstrates how to use the Translate extension (a feature of Natural Language Processing) along with Events, Control, and Sensing blocks to build interactive Scratch projects that translate text from one language into another.",
+  "summary_hi": "यह पाठ स्क्रैच के प्रमुख ब्लॉकों—मोशन (नीला), लुक्स (बैंगनी), कंट्रोल (पीला) और पेन (हरा)—का पुनरावलोकन करता है तथा एआई आधारित एक्सटेंशन का परिचय देता है। यह दिखाता है कि कैसे Translate एक्सटेंशन (जो नेचुरल लैंग्वेज प्रोसेसिंग की एक विशेषता है) का उपयोग करके एक भाषा के टेक्स्ट को दूसरी भाषा में अनुवाद करने वाले इंटरैक्टिव प्रोजेक्ट बनाए जाते हैं।",
+  "poem": [],
+  "shabdarth": [
+    {
+      "word": "Motion Blocks",
+      "word_hi": "मोशन ब्लॉक्स",
+      "meaning": "Blue colour-coded blocks in Scratch that control a sprite's movement.",
+      "meaning_hi": "स्क्रैच के नीले रंग के ब्लॉक जो स्प्राइट की गति को नियंत्रित करते हैं।"
+    },
+    {
+      "word": "Looks Blocks",
+      "word_hi": "लुक्स ब्लॉक्स",
+      "meaning": "Purple colour-coded blocks used to control the appearance, posture, and colour of a sprite.",
+      "meaning_hi": "बैंगनी रंग के ब्लॉक जिनका उपयोग स्प्राइट के रूप, मुद्रा और रंग को बदलने के लिए किया जाता है।"
+    },
+    {
+      "word": "Control Blocks",
+      "word_hi": "कंट्रोल ब्लॉक्स",
+      "meaning": "Yellow blocks that manage the flow of Scratch scripts and control how and when other blocks run.",
+      "meaning_hi": "पीले रंग के ब्लॉक जो स्क्रैच स्क्रिप्ट के प्रवाह को नियंत्रित करते हैं और तय करते हैं कि अन्य ब्लॉक कब व कैसे चलेंगे।"
+    },
+    {
+      "word": "Pen Blocks",
+      "word_hi": "पेन ब्लॉक्स",
+      "meaning": "Green colour-coded blocks used to draw lines and trails as the sprite moves on the stage.",
+      "meaning_hi": "हरे रंग के ब्लॉक जिनका उपयोग स्प्राइट के स्टेज पर चलने के साथ रेखाएँ और आकृतियाँ खींचने के लिए किया जाता है।"
+    },
+    {
+      "word": "Stamp Block",
+      "word_hi": "स्टैम्प ब्लॉक",
+      "meaning": "A Pen block used to create a duplicate copy of the sprite on the stage.",
+      "meaning_hi": "एक पेन ब्लॉक जिसका उपयोग स्टेज पर स्प्राइट की हूबहू प्रतिलिपि (डुप्लीकेट) बनाने के लिए होता है।"
+    },
+    {
+      "word": "Forever Block",
+      "word_hi": "फॉरएवर ब्लॉक",
+      "meaning": "A Control block that runs the blocks inside it in an endless loop until the Stop button is clicked.",
+      "meaning_hi": "एक कंट्रोल ब्लॉक जो अपने भीतर रखे ब्लॉकों को तब तक लगातार चलाता रहता है जब तक Stop बटन न दबाया जाए।"
+    },
+    {
+      "word": "Glide Block",
+      "word_hi": "ग्लाइड ब्लॉक",
+      "meaning": "A Motion block that moves the sprite smoothly to specified x and y positions in a given number of seconds.",
+      "meaning_hi": "एक मोशन ब्लॉक जो स्प्राइट को तय सेकंड में निर्धारित x और y स्थिति तक सहजता से ले जाता है।"
+    },
+    {
+      "word": "NLP (Natural Language Processing)",
+      "word_hi": "एनएलपी (नेचुरल लैंग्वेज प्रोसेसिंग)",
+      "meaning": "A domain of Artificial Intelligence that gives machines the ability to read, understand, and translate human languages.",
+      "meaning_hi": "कृत्रिम बुद्धिमत्ता का वह क्षेत्र जो मशीनों को मानव भाषा पढ़ने, समझने और अनुवाद करने की क्षमता देता है।"
+    }
+  ],
+  "vakya": [],
+  "qa": [
+    {
+      "q": "What is the use of Looks blocks?",
+      "q_hi": "लुक्स (Looks) ब्लॉकों का क्या उपयोग है?",
+      "a": "Looks blocks are purple colour-coded. They are used to control the appearance of a sprite by changing its posture and colour.",
+      "a_hi": "लुक्स ब्लॉक बैंगनी रंग के होते हैं। इनका उपयोग स्प्राइट की मुद्रा और रंग बदलकर उसके रूप को नियंत्रित करने के लिए किया जाता है।"
+    },
+    {
+      "q": "What is the purpose of Control blocks?",
+      "q_hi": "कंट्रोल (Control) ब्लॉकों का क्या उद्देश्य है?",
+      "a": "Control blocks help manage the flow of your Scratch scripts. They are yellow and control how and when other blocks run.",
+      "a_hi": "कंट्रोल ब्लॉक आपकी स्क्रैच स्क्रिप्ट के प्रवाह को प्रबंधित करने में मदद करते हैं। ये पीले रंग के होते हैं और नियंत्रित करते हैं कि अन्य ब्लॉक कब और कैसे चलेंगे।"
+    },
+    {
+      "q": "Write the use of Translate blocks.",
+      "q_hi": "ट्रांसलेट (Translate) ब्लॉकों का उपयोग लिखिए।",
+      "a": "Translate blocks are used to translate text from one language to another in Scratch.",
+      "a_hi": "स्क्रैच में टेक्स्ट को एक भाषा से दूसरी भाषा में अनुवाद करने के लिए ट्रांसलेट ब्लॉकों का उपयोग किया जाता है।"
+    },
+    {
+      "q": "In Scratch, Aarav wants to draw shapes and lines while his sprite moves on the stage. Which type of blocks should he use?",
+      "q_hi": "स्क्रैच में आरव चाहता है कि जब उसका स्प्राइट स्टेज पर चले तो आकृतियाँ और रेखाएँ बनें। उसे किस प्रकार के ब्लॉकों का उपयोग करना चाहिए?",
+      "a": "He should use the Pen blocks.",
+      "a_hi": "उसे पेन (Pen) ब्लॉकों का उपयोग करना चाहिए।"
+    }
+  ],
+  "essays": [],
+  "mcq": [
+    {
+      "q": "Which of the following blocks is used to instruct the sprite to wait?",
+      "options": [
+        "Wait",
+        "Motion",
+        "Pen"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "____ blocks are used to set the sprite's x and y positions.",
+      "options": [
+        "Move",
+        "Go to",
+        "Turn"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Which of the following blocks is used to change the costume of a sprite?",
+      "options": [
+        "Switch Costume",
+        "Change Color Effect",
+        "Change Size"
+      ],
+      "answer_index": 0
+    },
+    {
+      "q": "The pen down block is available in the ____ blocks palette.",
+      "options": [
+        "Control",
+        "Looks",
+        "Pen"
+      ],
+      "answer_index": 2
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "____ blocks are used to control a sprite's movement.",
+      "sentence_hi": "स्प्राइट की गति को नियंत्रित करने के लिए ____ ब्लॉकों का उपयोग किया जाता है।",
+      "answer": "Motion",
+      "answer_hi": "मोशन (Motion)"
+    },
+    {
+      "sentence": "Stamp block in Pen block is used to create a ____ copy of the sprite.",
+      "sentence_hi": "पेन ब्लॉक में स्टैम्प ब्लॉक का उपयोग स्प्राइट की ____ प्रतिलिपि बनाने के लिए किया जाता है।",
+      "answer": "Duplicate",
+      "answer_hi": "डुप्लीकेट (प्रतिलिपि)"
+    },
+    {
+      "sentence": "To change the size of the sprite, use the ____ block.",
+      "sentence_hi": "स्प्राइट का आकार बदलने के लिए ____ ब्लॉक का उपयोग करें।",
+      "answer": "Change by size",
+      "answer_hi": "चेंज साइज़ बाई (Change by size)"
+    },
+    {
+      "sentence": "____ blocks are yellow and control how and when other blocks run.",
+      "sentence_hi": "____ ब्लॉक पीले होते हैं और नियंत्रित करते हैं कि अन्य ब्लॉक कब और कैसे चलेंगे।",
+      "answer": "Control",
+      "answer_hi": "कंट्रोल (Control)"
+    }
+  ],
+  "activities": [
+    {
+      "task": "Write True or False",
+      "task_hi": "सही या गलत बताइए",
+      "items": [
+        {
+          "left": "Translation is a feature of NLP.",
+          "left_hi": "अनुवाद (ट्रांसलेशन) एनएलपी (NLP) की एक विशेषता है।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "You can change the thickness of pen in Scratch.",
+          "left_hi": "आप स्क्रैच में पेन की मोटाई बदल सकते हैं।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "Looks blocks are orange colour-coded.",
+          "left_hi": "लुक्स ब्लॉक नारंगी रंग के होते हैं।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "In Scratch, you can create interactive stories.",
+          "left_hi": "स्क्रैच में आप इंटरैक्टिव कहानियाँ बना सकते हैं।",
+          "right": "True",
+          "right_hi": "सही"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26 12:42"
+}
