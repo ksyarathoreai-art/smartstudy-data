@@ -1,0 +1,192 @@
+{
+  "subject": "computer",
+  "category": "book",
+  "class_name": "Class 5",
+  "chapter_no": 7,
+  "title": "Exploring AI",
+  "title_hi": "एआई (कृत्रिम बुद्धिमत्ता) की खोज",
+  "summary": "This chapter introduces Artificial Intelligence (AI) and explains how machines learn patterns using data, algorithms, and training—a process called machine learning. It compares regular machines with AI machines, describes the three levels of AI (Narrow AI, Broad AI, and General AI), and explains the three main domains of AI: Data Science, Computer Vision (CV), and Natural Language Processing (NLP).",
+  "summary_hi": "यह पाठ कृत्रिम बुद्धिमत्ता (AI) का परिचय देता है और समझाता है कि मशीनें डेटा, एल्गोरिद्म और प्रशिक्षण (ट्रेनिंग) के ज़रिये पैटर्न कैसे सीखती हैं, जिसे मशीन लर्निंग कहते हैं। इसमें सामान्य मशीनों और एआई मशीनों की तुलना, एआई के तीन स्तर (नैरो एआई, ब्रॉड एआई और जनरल एआई) तथा एआई के तीन मुख्य क्षेत्रों—डेटा साइंस, कंप्यूटर विज़न (CV) और नेचुरल लैंग्वेज प्रोसेसिंग (NLP)—को समझाया गया है।",
+  "poem": [],
+  "shabdarth": [
+    {
+      "word": "Artificial Intelligence (AI)",
+      "word_hi": "कृत्रिम बुद्धिमत्ता (AI)",
+      "meaning": "The ability of machines to learn patterns, understand data, and make predictions or decisions on their own.",
+      "meaning_hi": "मशीनों की वह क्षमता जिससे वे पैटर्न सीखकर, डेटा समझकर अपने आप निर्णय या भविष्यवाणी कर सकती हैं।"
+    },
+    {
+      "word": "Machine Learning",
+      "word_hi": "मशीन लर्निंग",
+      "meaning": "The process by which AI learns patterns from data and applies them to make decisions or predictions.",
+      "meaning_hi": "वह प्रक्रिया जिसके द्वारा एआई डेटा से पैटर्न सीखता है और निर्णय या भविष्यवाणी करने के लिए उनका उपयोग करता है।"
+    },
+    {
+      "word": "Data",
+      "word_hi": "डेटा (आँकड़े)",
+      "meaning": "The information—such as pictures, words, numbers, or sounds—given to machines to help them learn.",
+      "meaning_hi": "चित्र, शब्द, संख्याएँ या ध्वनियाँ जैसी जानकारी जो मशीनों को सीखने के लिए दी जाती है।"
+    },
+    {
+      "word": "Algorithms",
+      "word_hi": "एल्गोरिद्म",
+      "meaning": "A set of instructions or rules that help machines find patterns and understand the data they receive.",
+      "meaning_hi": "निर्देशों या नियमों का समूह जो मशीनों को डेटा समझने और उसमें पैटर्न खोजने में मदद करता है।"
+    },
+    {
+      "word": "Training",
+      "word_hi": "प्रशिक्षण (ट्रेनिंग)",
+      "meaning": "The process where machines use data and algorithms together to learn how to perform tasks.",
+      "meaning_hi": "वह प्रक्रिया जिसमें मशीनें डेटा और एल्गोरिद्म का एक साथ उपयोग करके कार्य करना सीखती हैं।"
+    },
+    {
+      "word": "Narrow AI (Weak AI)",
+      "word_hi": "नैरो एआई (सीमित एआई)",
+      "meaning": "AI that focuses on a single specific task, such as voice assistants like Siri or Alexa.",
+      "meaning_hi": "ऐसा एआई जो किसी एक विशेष कार्य पर केंद्रित होता है, जैसे सिरी या एलेक्सा।"
+    },
+    {
+      "word": "Broad AI",
+      "word_hi": "ब्रॉड एआई (व्यापक एआई)",
+      "meaning": "The middle stage between Narrow AI and General AI that can handle multiple related tasks.",
+      "meaning_hi": "नैरो एआई और जनरल एआई के बीच का मध्य चरण जो आपस में जुड़े कई कार्य कर सकता है।"
+    },
+    {
+      "word": "General AI (Strong AI)",
+      "word_hi": "जनरल एआई (सामान्य एआई)",
+      "meaning": "Machines that can think, learn, and perform any intellectual task that a human can do.",
+      "meaning_hi": "ऐसी मशीनें जो इंसान की तरह सोच, सीख और कोई भी बौद्धिक कार्य कर सकें।"
+    },
+    {
+      "word": "Computer Vision (CV)",
+      "word_hi": "कंप्यूटर विज़न (CV)",
+      "meaning": "The AI domain that allows machines to see and understand images and videos, such as face unlock.",
+      "meaning_hi": "एआई का वह क्षेत्र जो मशीनों को चित्र और वीडियो देखने व समझने की क्षमता देता है, जैसे फेस अनलॉक।"
+    },
+    {
+      "word": "Natural Language Processing (NLP)",
+      "word_hi": "नेचुरल लैंग्वेज प्रोसेसिंग (NLP)",
+      "meaning": "The AI domain that enables machines to understand, respond to, and translate human written or spoken language.",
+      "meaning_hi": "एआई का वह क्षेत्र जो मशीनों को मनुष्य की लिखी या बोली गई भाषा समझने, उत्तर देने और अनुवाद करने में सक्षम बनाता है।"
+    }
+  ],
+  "vakya": [],
+  "qa": [
+    {
+      "q": "What is Data Science in AI?",
+      "q_hi": "एआई (AI) में डेटा साइंस क्या है?",
+      "a": "Data Science is the domain where AI uses numbers, text, and other information to find patterns and make decisions. AI systems collect and study large amounts of data. This data is used to make helpful predictions or give suggestions.",
+      "a_hi": "डेटा साइंस वह क्षेत्र है जहाँ एआई पैटर्न खोजने और निर्णय लेने के लिए संख्याओं, टेक्स्ट और अन्य जानकारी का उपयोग करता है। एआई सिस्टम बड़ी मात्रा में डेटा इकट्ठा करके उसका अध्ययन करते हैं, जिसका उपयोग उपयोगी भविष्यवाणियाँ करने या सुझाव देने के लिए किया जाता है।"
+    },
+    {
+      "q": "What are the main differences between regular machines and AI machines?",
+      "q_hi": "सामान्य मशीनों और एआई (AI) मशीनों के बीच मुख्य अंतर क्या हैं?",
+      "a": "1. Regular Machines follow exact step-by-step commands, whereas AI Machines learn from data and improve over time.\n2. Regular Machines can only do what they are programmed to do, whereas AI Machines can adapt and make choices using data.\n3. Regular Machines cannot improve on their own, whereas AI Machines get better over time with experience.",
+      "a_hi": "1. सामान्य मशीनें ठीक चरण-दर-चरण निर्देशों का पालन करती हैं, जबकि एआई मशीनें डेटा से सीखती हैं और समय के साथ बेहतर होती हैं।\n2. सामान्य मशीनें केवल वही कर सकती हैं जिसके लिए उन्हें प्रोग्राम किया गया है, जबकि एआई मशीनें डेटा का उपयोग करके अनुकूलन कर सकती हैं और विकल्प चुन सकती हैं।\n3. सामान्य मशीनें अपने आप सुधार नहीं कर सकतीं, जबकि एआई मशीनें अनुभव के साथ समय पर और बेहतर होती जाती हैं।"
+    },
+    {
+      "q": "While learning AI, Priya reads about a domain where AI uses numbers, text, and other information to find patterns and make decisions. Name the domain.",
+      "q_hi": "एआई सीखते समय प्रिया एक ऐसे क्षेत्र के बारे में पढ़ती है जहाँ एआई पैटर्न खोजने और निर्णय लेने के लिए संख्याओं, टेक्स्ट और अन्य जानकारी का उपयोग करता है। उस क्षेत्र का नाम बताइए।",
+      "a": "The domain Priya is learning about is Data Science.",
+      "a_hi": "प्रिया जिस क्षेत्र के बारे में सीख रही है, वह डेटा साइंस (Data Science) है।"
+    }
+  ],
+  "essays": [],
+  "mcq": [
+    {
+      "q": "The process where machines use data and algorithms to learn tasks is called ____.",
+      "options": [
+        "Artificial Intelligence",
+        "Data Science",
+        "Training"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "AI that can think, learn, and perform tasks like a human is called ____.",
+      "options": [
+        "Broad AI",
+        "General AI",
+        "Narrow AI"
+      ],
+      "answer_index": 1
+    },
+    {
+      "q": "Which AI domain helps machines understand and respond to questions?",
+      "options": [
+        "Computer Vision",
+        "Data Science",
+        "Natural Language Processing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "q": "Regular machines follow exact step-by-step ____.",
+      "options": [
+        "Commands",
+        "Data",
+        "Questions"
+      ],
+      "answer_index": 0
+    }
+  ],
+  "blanks": [
+    {
+      "sentence": "Artificial intelligence that focuses on a single task is called ____.",
+      "sentence_hi": "किसी एक कार्य पर केंद्रित कृत्रिम बुद्धिमत्ता को ____ कहते हैं।",
+      "answer": "Narrow AI",
+      "answer_hi": "नैरो एआई (Narrow AI)"
+    },
+    {
+      "sentence": "____ is the information given to machines to help them learn.",
+      "sentence_hi": "मशीनों को सीखने में मदद करने के लिए दी जाने वाली जानकारी को ____ कहते हैं।",
+      "answer": "Data",
+      "answer_hi": "डेटा (Data)"
+    },
+    {
+      "sentence": "AI systems use data and ____ to learn.",
+      "sentence_hi": "एआई सिस्टम सीखने के लिए डेटा और ____ का उपयोग करते हैं।",
+      "answer": "Algorithms",
+      "answer_hi": "एल्गोरिद्म (Algorithms)"
+    },
+    {
+      "sentence": "____ is the middle stage between Narrow AI and General AI.",
+      "sentence_hi": "नैरो एआई और जनरल एआई के बीच का मध्य चरण ____ है।",
+      "answer": "Broad AI",
+      "answer_hi": "ब्रॉड एआई (Broad AI)"
+    }
+  ],
+  "activities": [
+    {
+      "task": "Write True or False",
+      "task_hi": "सही या गलत बताइए",
+      "items": [
+        {
+          "left": "Natural Language Processing helps AI understand human language.",
+          "left_hi": "नेचुरल लैंग्वेज प्रोसेसिंग एआई को मानव भाषा समझने में मदद करता है।",
+          "right": "True",
+          "right_hi": "सही"
+        },
+        {
+          "left": "Artificial Superintelligence is already used in many smart devices today.",
+          "left_hi": "आर्टिफिशियल सुपरइंटेलिजेंस का उपयोग आज कई स्मार्ट उपकरणों में पहले से ही किया जा रहा है।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "AI is only used in computers and not in everyday gadgets.",
+          "left_hi": "एआई का उपयोग केवल कंप्यूटर में होता है, रोज़मर्रा के उपकरणों में नहीं।",
+          "right": "False",
+          "right_hi": "गलत"
+        },
+        {
+          "left": "Data Science involves studying and analysing large amounts of data.",
+          "left_hi": "डेटा साइंस में बड़ी मात्रा में डेटा का अध्ययन और विश्लेषण शामिल होता है।",
+          "right": "True",
+          "right_hi": "सही"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26 12:42"
+}
