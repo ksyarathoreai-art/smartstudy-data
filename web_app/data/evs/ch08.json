@@ -169,16 +169,16 @@
       "answer_hi": "रनिंग (साधारण)"
     },
     {
-      "sentence": "____ mills use machines to spin thread in large quantities.",
-      "sentence_hi": "____ मिलें बड़ी मात्रा में धागा कातने के लिए मशीनों का उपयोग करती हैं।",
-      "answer": "Textile",
-      "answer_hi": "कपड़ा (टेक्सटाइल)"
+      "sentence": "Textile mills use ____ to spin thread in large quantities.",
+      "sentence_hi": "कपड़ा मिलें बड़ी मात्रा में धागा कातने के लिए ____ का उपयोग करती हैं।",
+      "answer": "machines",
+      "answer_hi": "मशीनों"
     },
     {
-      "sentence": "Embroidery is done using thread and a ____.",
-      "sentence_hi": "कढ़ाई धागे और ____ की मदद से की जाती है।",
-      "answer": "needle",
-      "answer_hi": "सुई"
+      "sentence": "Embroidery is done using ____ and a needle.",
+      "sentence_hi": "कढ़ाई ____ और सुई की मदद से की जाती है।",
+      "answer": "thread",
+      "answer_hi": "धागे"
     },
     {
       "sentence": "The fibre obtained from a plant stem used for making bags and ropes is ____.",
@@ -279,5 +279,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-22 13:33"
+  "updated_at": "2026-12-28 12:02"
 }
